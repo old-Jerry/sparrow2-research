@@ -1,0 +1,16 @@
+<copied from file: /Users/oldjerry/Documents/DJI产品研究/Goggles3/helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate6-post-restore.log>
+=== post-restore health ===
+List of devices attached
+987654321ABCDEF        device usb:34799616X product:e3t_zv902 model:Android_NATIVE_on_E3T_zv902 device:e3t_zv902 transport_id:1
+
+
+1
+acm,adb
+dc5749db-7734-4a6a-a8c1-6ac9cba8e7e2
+null=character device 666 rdev=1:3
+ 1933 sys_perf_monitor
+ 8374 dji_sdrs_agent
+=== internal usb ===
+2-1 2ca3:1020 C5
+usb1 1d6b:0002 xHCI Host Controller
+usb2 1d6b:0003 xHCI Host Controller

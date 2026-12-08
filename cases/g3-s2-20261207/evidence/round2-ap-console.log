@@ -1,0 +1,5 @@
+i:fastboot: download:0004f9a0
+i:fastboot: flash:modem-sparrow-ap
+i:verify secure image ...
+i:begin verify image:ap
+i:verify success.

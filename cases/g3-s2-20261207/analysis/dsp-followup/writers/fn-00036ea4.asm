@@ -1,0 +1,68 @@
+FUNCTION 00036ea4 FUN_00036ea4
+00036ea4 2de9fc47 push {r2,r3,r4,r5,r6,r7,r8,r9,r10,lr}
+00036ea8 2b4d ldr r5,[0x00036f58]
+00036eaa 00f00109 and r9,r0,#0x1
+00036eae 0e46 mov r6,r1
+00036eb0 05eb4910 add.w r0,r5,r9, lsl #0x5
+00036eb4 2a46 mov r2,r5
+00036eb6 00eb0614 add.w r4,r0,r6, lsl #0x4
+00036eba 9719 adds r7,r2,r6
+00036ebc 4ff41c7a mov.w r10,#0x270
+00036ec0 94f87500 ldrb.w r0,[r4,#0x75]
+00036ec4 8046 mov r8,r0
+00036ec6 401c adds r0,r0,#0x1
+00036ec8 c0b2 uxtb r0,r0
+00036eca 84f87500 strb.w r0,[r4,#0x75]
+00036ece 94f87410 ldrb.w r1,[r4,#0x74]
+00036ed2 7034 adds r4,#0x70
+00036ed4 8842 cmp r0,r1
+00036ed6 06d9 bls 0x00036ee6
+00036ed8 7979 ldrb r1,[r7,#0x5]
+00036eda 0120 movs r0,#0x1
+00036edc 40f6f423 movw r3,#0xaf4
+00036ee0 5246 mov r2,r10
+00036ee2 0ef04dfc bl 0x00045780
+00036ee6 04eb0800 add.w r0,r4,r8
+00036eea 8079 ldrb r0,[r0,#0x6]
+00036eec 0128 cmp r0,#0x1
+00036eee 09d1 bne 0x00036f04
+00036ef0 6188 ldrh r1,[r4,#0x2]
+00036ef2 6078 ldrb r0,[r4,#0x1]
+00036ef4 cde90001 strd r0,r1,[sp,#0x0]
+00036ef8 a37b ldrb r3,[r4,#0xe]
+00036efa 3046 mov r0,r6
+00036efc 2278 ldrb r2,[r4,#0x0]
+00036efe 2979 ldrb r1,[r5,#0x4]
+00036f00 dff7e4fe bl 0x00016ccc
+00036f04 09eb4900 add.w r0,r9,r9, lsl #0x1
+00036f08 06eb4601 add.w r1,r6,r6, lsl #0x1
+00036f0c 05eb0010 add.w r0,r5,r0, lsl #0x4
+00036f10 00ebc104 add.w r4,r0,r1, lsl #0x3
+00036f14 607f ldrb r0,[r4,#0x1d]
+00036f16 8046 mov r8,r0
+00036f18 401c adds r0,r0,#0x1
+00036f1a c0b2 uxtb r0,r0
+00036f1c 6077 strb r0,[r4,#0x1d]
+00036f1e 217f ldrb r1,[r4,#0x1c]
+00036f20 1034 adds r4,#0x10
+00036f22 8842 cmp r0,r1
+00036f24 06d9 bls 0x00036f34
+00036f26 7979 ldrb r1,[r7,#0x5]
+00036f28 0120 movs r0,#0x1
+00036f2a 40f60233 movw r3,#0xb02
+00036f2e 5246 mov r2,r10
+00036f30 0ef026fc bl 0x00045780
+00036f34 04eb0800 add.w r0,r4,r8
+00036f38 807b ldrb r0,[r0,#0xe]
+00036f3a 0128 cmp r0,#0x1
+00036f3c 09d1 bne 0x00036f52
+00036f3e 6168 ldr r1,[r4,#0x4]
+00036f40 2078 ldrb r0,[r4,#0x0]
+00036f42 cde90001 strd r0,r1,[sp,#0x0]
+00036f46 6389 ldrh r3,[r4,#0xa]
+00036f48 3046 mov r0,r6
+00036f4a 227a ldrb r2,[r4,#0x8]
+00036f4c 2979 ldrb r1,[r5,#0x4]
+00036f4e dff7e9fc bl 0x00016924
+00036f52 bde8fc87 pop.w {r2,r3,r4,r5,r6,r7,r8,r9,r10,pc}
+

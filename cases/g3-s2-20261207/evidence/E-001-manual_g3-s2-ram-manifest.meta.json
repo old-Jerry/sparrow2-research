@@ -1,0 +1,8 @@
+{
+  "id": "E-001",
+  "file": "E-001-manual_g3-s2-ram-manifest.txt",
+  "sha256": "ebd5813cefcc045d2e616a437ff72fc127a796b04834805e3b6581d26cafba65",
+  "prevHash": "genesis",
+  "tool": "manual_g3-s2-ram-manifest",
+  "ts": "2026-12-07T14:58:57.158Z"
+}

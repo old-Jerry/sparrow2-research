@@ -1,0 +1,8 @@
+.export-local/
+__pycache__/
+*.pyc
+*.gpr
+*.rep/
+*.lock
+*.ulock
+.DS_Store

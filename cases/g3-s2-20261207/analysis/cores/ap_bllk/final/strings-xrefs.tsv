@@ -1,0 +1,3154 @@
+edd	edd	`pGn)	
+10f6	10f6	OHAiA	
+1118	1118	FHAi!	
+1375	1375	FAFHF	
+1411	1411	K{D*FiF	
+1489	1489	K{DiF	
+152f	152f	D(b(F	
+1559	1559	hu)1F	
+15aa	15aa	#F*F0F	
+162d	162d	F)F F	
+168f	168f	&_F F	
+1769	1769	h/F F	
+17a3	17a3	fJF)F F&`NF	
+1c45	1c45	HpGD{	
+1e8e	1e8e	 j8D b F	
+1ef4	1ef4	02:Ud	
+1f00	1f00	+F2F!F@F	
+21c6	21c6	02bUm	
+21f6	21f6	02bUm	
+2212	2212	#\b\cT"T@	00002220:00002096,00002220:00002096,
+2289	2289	FAF F	
+2792	2792	 j(D b	00002770:00000ee0,00002770:00000ee0,
+2ca8	2ca8	bF9FN	
+2cb6	2cb6	RAIAK	
+2ccc	2ccc	bF9FN	
+2cda	2cda	RAIAK	
+2cf0	2cf0	bF9FN	
+2d31	2d31	~}|{zyxwvvutsrqqponnmllkjjihhgffeddccbaa``__^^]]\\[[ZZYYXXWWVVUUUTTSSRRRQQPPPOOONNMMMLLLKKKJJJIIIHHHGGGGFFFEEEDDDDCCCCBBBBAAA	
+2e2f	2e2f	! 3[B	
+32d0	32d0	  Z@G	
+33d0	33d0	'pO@D	
+3444	3444	INFO:BSP_Tick_Init.	0000340e:0000340c,0000340e:0000340c,
+348e	348e	kF2F9F@F	0000347e:00003464,0000347e:00003464,
+34e9	34e9	F%F&F	
+381c	381c	*F1F8F	
+3880	3880	&h F-	00003878:0000383c,00003878:0000383c,
+38b8	38b8	&i8F,	000038b0:0000383c,000038b0:0000383c,
+38d4	38d4	1F8F,	
+38ea	38ea	1F F,	000038ca:0000383c,000038ca:0000383c,
+38fe	38fe	1F@F,	000038ce:0000383c,000038ce:0000383c,
+3914	3914	INFO:invalid s:%d d:%d	00003858:0000383c,00003858:0000383c,
+3d2c	3d2c	ERROR:abl_nego 5141 pack negotiated ability [%d] as tlv fail!	
+3d70	3d70	ERROR:abl_nego 5141 abl push to wlm send fail: %d	
+3e04	3e04	ERROR:abl_nego 5141 nego push cb invalid len (%d/%d)	00003dd4:00003da4,00003dd4:00003da4,
+3e3c	3e3c	ERROR:abl_nego 5141 nego push ack timeout!	00003ddc:00003da4,00003ddc:00003da4,
+3e6c	3e6c	INFO:abl_nego 5141 nego push cb uav nego not done!	00003de6:00003da4,00003de6:00003da4,
+3ea4	3ea4	INFO:abl_nego 5141 recv push ack from dev idx:%d, hash:%x	00003df8:00003da4,00003df8:00003da4,
+3f50	3f50	ERROR:abl_nego 5141 nego query cb invalid len (%d/%d)	00003f10:00003ee0,00003f10:00003ee0,
+3f88	3f88	ERROR:abl_nego 5141 nego query ack timeout!	00003f18:00003ee0,00003f18:00003ee0,
+3fb8	3fb8	INFO:abl_nego 5141 nego query cb result err!	00003f22:00003ee0,00003f22:00003ee0,
+3fe8	3fe8	INFO:abl_nego 5141 recv query ack from dev idx:%d, hash:%x	00003f2e:00003ee0,00003f2e:00003ee0,
+40f4	40f4	ERROR:abl_nego 5141 pack negotiated ability as tlv fail!	000040ce:00004028,000040ce:00004028,
+41a8	41a8	ERROR:abl_nego 5141 nego requet cb invalid len (%d/%d)	0000415e:-,0000415e:-,
+41e4	41e4	ERROR:abl_nego 5141 nego requet ack timeout!	00004166:-,00004166:-,
+4214	4214	INFO:abl_nego 5141 nego requet cb uav nego not done!	00004170:-,00004170:-,
+424c	424c	INFO:abl_nego 5141 recv request ack from dev idx:%d, hash:%x	0000417e:-,0000417e:-,
+428c	428c	INFO:abl_nego 5141 gnd update nego fail:%d	
+43af	43af	1"FXF	
+4444	4444	INFO:amt read nvram %s: %d~%d %d	000043d6:0000432c,000043d6:0000432c,
+446c	446c	ERROR:read amt failiure	
+44d3	44d3	#jF!F0F	
+44f4	44f4	ERROR:load_cust_info fail %d	000044cc:-,000044cc:-,
+458f	458f	F!F0F	
+4620	4620	ERROR:[AMT_WNVM][FAIL]:invalid packet_sn %d, cur=%d, total=%d	00004564:00004518,00004564:00004518,
+4660	4660	INFO:amt write nvram %s: %d~%d %d	000045ec:00004518,000045ec:00004518,
+4728	4728	soft_timer	00004718:000046dc,00004718:000046dc,
+4865	4865	! b`b	
+4878	4878	 a`a F	
+4a38	4a38	ERROR:incomplete IN transfer %s	000049f4:0000498c,000049f4:0000498c,
+4b28	4b28	ERROR:%s: ret %d	00004b18:00004a60,00004b18:00004a60,
+4cf0	4cf0	SFBF0F	
+4e80	4e80	ERROR:request %pK belongs to '%s'	00004da8:00004d88,00004da8:00004d88,
+4ea4	4ea4	ERROR:trying to queue request %p to disabled %s	00004db8:00004d88,00004db8:00004d88,
+4ed4	4ed4	ERROR:%s: failed to kick transfers	00004e64:00004d88,00004e64:00004d88,
+4efc	4efc	ERROR:%s kick busy	00004e70:00004d88,00004e70:00004d88,
+4fa7	4fa7	!jF F	
+502c	502c	ERROR:%s is of Isochronous type	00004f32:00004f14,00004f32:00004f14,
+5050	5050	ERROR:failed to set STALL on %s	00004fb4:00004f14,00004fb4:00004f14,
+5074	5074	ERROR:failed to clear STALL on %s	00005010:00004f14,00005010:00004f14,
+50e7	50e7	AjF F	
+5200	5200	)ICFBF8F	
+5280	5280	ERROR:invalid dwc->maximum_speed (%d)	00005190:00005148,00005190:00005148,
+52ab	52ab	 ERROR:failed to enable %s, ret = %d	
+52d4	52d4	ERROR:failed to enable %s	00005244:00005148,00005244:00005148,
+53a0	53a0	ERROR:failed to put link in Recovery	0000534e:0000530c,0000534e:0000530c,
+53ca	53ca	3UERROR:failed to send remote wakeup	
+5450	5450	QBBa F	
+5535	5535	"; iF!	
+5550	5550	INFO:conf device type(%d): %d	
+55e5	55e5	"9F F	
+563f	563f	"9F F	
+572a	572a	8x`p 	
+57e8	57e8	INFO:hms filter 0x%x level:%x	000057a2:00005778,000057a2:00005778,
+5808	5808	INFO:hms report 0x%x level:%x but inner hms filtered	000057b4:00005778,000057b4:00005778,
+5840	5840	INFO:hms report 0x%x idx %d level %d	000057d2:00005778,000057d2:00005778,
+5917	5917	!#FjF	
+5924	5924	<%u.%03u>	000058ac:0000587c,000058ac:0000587c,
+5930	5930	{IRQ%d}	000058c4:0000587c,000058c4:0000587c,
+5955	5955	F"I("	
+59e8	59e8	INFO:*(ERR0x%x)*:[%s] port init err!	00005972:00005950,00005972:00005950,
+5a10	5a10	INFO:*(ERR)*:[%s] protocl num err!	000059b0:00005950,000059b0:00005950,
+5af9	5af9	"iFR  	
+5b50	5b50	HppGp	
+5bf0	5bf0	link_ap	00005bd0:00007704,00005bd0:00007704,
+5c50	5c50	2FiF(F	00005c32:00007704,00005c32:00007704,
+5c72	5c72	"FiF(F	
+5d8c	5d8c	KNd/>	00005d7e:00005d4c,00005d7e:00005d4c,
+5dbe	5dbe	CH dCH	
+5e7e	5e7e	(x(thx	
+5e85	5e85	t!Hha!H	
+5e8d	5e8d	a!Hmb	
+5ed7	5ed7	aadc reset fail	
+5eec	5eec	ADC trim value is zero	00005e20:00005d4c,00005e20:00005d4c,
+5f18	5f18	adc group%d ch_nrs=%d register ok.	00005ea6:00005d4c,00005ea6:00005d4c,
+6034	6034	 Q8Ho	
+603f	603f	Q)F`c	
+62e0	62e0	INFO:%02x set world time: %llu=>%04d-%02d-%02d %02d:%02d:%02d	000062a6:00006244,000062a6:00006244,
+6392	6392	Y@<SDRAP>[T=sys]cpu_loading=%2f 	
+63b4	63b4	INFO:cpu loading is: %u.%u%%	
+6414	6414	:Lih(h	
+649d	649d	#SF1l0i	
+6504	6504	<SDRAP>[T=FLOW_CTRL]tput=%u level=%u 	
+6534	6534	ERROR:flow_ctrl_%s chnl_idx %d error	
+65a8	65a8	INFO:video %d usb send fail cnt in 3s: %d	
+65ec	65ec	)F0F!	0000665a:-,0000665a:-,
+6641	6641	4)F0F!	
+6668	6668	INFO:|%9s| %9u | %9u | %9u | %9u |	00006618:-,00006618:-,
+66d4	66d4	<SDRAP>[T=sys]sys_heap_free_size_bytes=%u 	
+673b	673b	G hh`	
+676c	676c	INFO:[tsync]recv irq total cnt: %d	
+67d4	67d4	INFO:usb%d connect status: %s	
+68d4	68d4	INFO:world time: %04d-%02d-%02d %02d:%02d:%02d	000068c6:00006868,000068c6:00006868,
+694b	694b	 INFO:system restart, within shell cmd.	
+6a3c	6a3c	INFO:dev_mid test_v3_sync send req fail %d	00006a1e:-,00006a1e:-,
+6a6c	6a6c	INFO:dev_mid test_v3_sync tesk pass!	00006a2a:-,00006a2a:-,
+6bc6	6bc6	h``z'	
+6c57	6c57	ipGpG-	000468e0:-,000468e0:-,
+6cd7	6cd7	a`iAF	
+6cf0	6cf0	../../rtos/platform/bsp_s2/drivers/s2_uart.c	00006cc6:00006c5c,00006cc6:00006c5c,
+6d57	6d57	0:FIF F	
+6d89	6d89	D g0F	
+6da5	6da5	0:FIF F	
+6df1	6df1	apG@!	
+6edb	6edb	2!F@F	
+6fa3	6fa3	 <I2F	
+6fe6	6fe6	R",H1F4	
+708c	708c	Unknow	
+70df	70df	h.CUh.@/@	
+711c	711c	)F0F 	00007154:00007110,00007154:00007110,
+713b	713b	4)F0F 	
+744c	744c	INFO:link:%s,len=[%d, %d],packets is out of range	00007286:0000722c,00007286:0000722c,
+7480	7480	INFO:[%s]:check_pack err pkg_len:%d	00007336:0000722c,00007336:0000722c,
+74a8	74a8	INFO:[%s]:dec pack timeout(%dms)! buf:%d pkg_len:%d	000073e8:0000722c,000073e8:0000722c,
+7510	7510	INFO:*(ERR)*:[%s] dev config err!	00007500:000074e8,00007500:000074e8,
+7570	7570	+F2F9F F	
+7586	7586	+F2F9F F	
+7633	7633	H4!00	
+7871	7871	h*`Jhj`	
+7981	7981	xxxi{	
+79a8	79a8	2FiF(n	000079b4:0000799c,000079b4:0000799c,
+7a08	7a08	ERROR:abl_nego 5141 repeat task err cmd:%d	
+7a58	7a58	zq F(	
+7a9c	7a9c	INFO:abl_nego 5141 send dev_idx:%d cmd:%d to msgq	00007a7e:00007a78,00007a7e:00007a78,
+7c00	7c00	ERROR:abl_nego 5141 push task get dev info fail:%d	
+7c38	7c38	INFO:abl_nego 5141 nego result push to dev id:%d hash:%x	
+7c74	7c74	INFO:abl_nego 5141 dev hash:%x no need push	
+7ca4	7ca4	ERROR:abl_nego 5141 pack negotiated ability [%d] as tlv fail!	
+7e14	7e14	ERROR:abl_nego 5141 query task get dev info fail:%d	
+7e50	7e50	INFO:abl_nego 5141 send query to dev idx:%d hash:%x	
+7e88	7e88	ERROR:abl_nego 5141 pack ability [%d] as tlv fail!	
+801c	801c	ERROR:abl_nego 5141 requet task get dev info fail:%d	
+8054	8054	ERROR:abl_nego 5141 requet task get err dev type:%d	
+8090	8090	INFO:abl_nego 5141 send request to dev_idx:%d hash:%x	
+80c8	80c8	ERROR:abl_nego 5141 pack ability [%d] as tlv fail!	
+8121	8121	e@J8xA	
+8228	8228	DEBUG:%s, %d	0000814c:00008108,0000814c:00008108,
+823c	823c	DEBUG:bulk%d acm->in alloc error	
+836c	836c	DEBUG:%s device 0x%x is existed	00008290:00008260,00008290:00008260,
+8390	8390	DEBUG:%s, %d, init usb%d	000082a4:00008260,000082a4:00008260,
+83ac	83ac	usb%dacm%d	000082d4:00008260,000082d4:00008260,
+83b8	83b8	DEBUG:%s has a wrong name format.	0000834c:00008260,0000834c:00008260,
+8471	8471	 #y,h	
+8488	8488	ERROR:dev %s existed.	00008438:00008408,00008438:00008408,
+84a4	84a4	DEBUG:%s init success, udc_id %d acm_id %d	0000846c:00008408,0000846c:00008408,
+8535	8535	"1F(F	
+85ec	85ec	../../rtos/drivers/usb/cherry-usb/func/usbd_acm.c	
+865e	865e	"F)F0F	00008656:0000864a,00008656:0000864a,
+86a3	86a3	h(F!h	
+86cc	86cc	../../rtos/drivers/usb/cherry-usb/func/usbd_acm.c	0000869c:0000866c,0000869c:0000866c,
+876f	876f	G iFw`iFw	
+87b0	87b0	INFO:reset %s control intf %d.	00008752:0000873c,00008752:0000873c,
+87d4	87d4	INFO:reset %s data intf %d.	0000876c:0000873c,0000876c:0000873c,
+87fc	87fc	ERROR:%s: host sent invalid intf_id %d of %s(%d/%d).	000087a0:0000873c,000087a0:0000873c,
+8870	8870	DEBUG:%s	00008844:00008834,00008844:00008834,
+88ac	88ac	d&DF@F	
+88d9	88d9	F h2F)F	
+88e5	88e5	"!F@F	
+8a3f	8a3f	 WARNING:WARNING: Link handler list contains duplicate item 	
+8bd7	8bd7	 INFO:BUG add_work,func=0x%x 	
+8c6d	8c6d	$'F8F	
+8c78	8c78	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	0002fa44:0002fa08,00009e70:00032b16,00008c56:00008c3c,000217e4:000217c8,000217f4:000217c8,00021818:000217c8,00032cd0:-,00009db4:00009da0,00009dca:00009da0,0002fa44:0002fa08,00009e70:00032b16,00008c56:00008c3c,000217e4:000217c8,000217f4:000217c8,00021818:000217c8,00032cd0:-,00009db4:00009da0,00009dca:00009da0,
+8dd0	8dd0	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00008dc4:00008db0,00008dc4:00008db0,
+8e8d	8e8d	` hA|	
+8ee3	8ee3	 INFO:get local %d ipc dev fail	
+8f5e	8f5e	CFRFXF	
+9031	9031	I("hF	
+9118	9118	*F!F0F	
+9128	9128	INFO:ASSERT!!![%s] Line %u of File %s	0000910a:000090fc,0000910a:000090fc,
+9193	9193	c2F(}	
+9199	9199	F uh}`u	
+9204	9204	3FZF1	
+922b	922b	 &I?h	
+924c	924c	"FQF8F	000091c6:00009154,000091c6:00009154,
+9258	9258	INFO:cmd 0x%02x%02x route to cp ack ret %d	000091f6:00009154,000091f6:00009154,
+928c	928c	<SDRAP>[T=EVENT]CP_IF="[CP_IF]cmd 0x%02x%02x ack, ret %d" 	
+935b	935b	 INFO:get local %d ipc dev fail	
+9400	9400	INFO:%s, %d	
+944b	944b	pRF#}	
+9466	9466	46:.........korw	
+96e0	96e0	INFO:auto test aciton: %04x from %02x%02x	
+9710	9710	INFO:autotest unkonwn cmd !!!	
+9734	9734	INFO:[auto_test] set data barrier cmd:%x	
+9760	9760	INFO:[auto_test]req->perf_dst_topo_id_bitmap error: %x	
+979f	979f	 INFO:0955 v1 perf %d	
+97f4	97f4	 k;FBx	
+986c	986c	ERROR:invalid mac/phy(%d-%d) get para len(%d)	000097f2:000097b8,000097f2:000097b8,
+989c	989c	ERROR:priv[0] is null	00009808:000097b8,00009808:000097b8,
+98bc	98bc	ERROR:data alloc fail	00009856:000097b8,00009856:000097b8,
+98f1	98f1	GAF8F	
+98fc	98fc	9FPF'	
+9934	9934	INFO:save cpnvram info	000098ee:000098d4,000098ee:000098d4,
+9950	9950	INFO:sync cpnvram result: %d	
+9970	9970	ERROR:cp-nvram check crc error	
+99f3	99f3	 INFO:sync info	
+9a08	9a08	INFO:sync result: %d	
+9a8c	9a8c	ERROR:add 0x%x cap failed.	00009a5a:00009a20,00009a5a:00009a20,
+9b4c	9b4c	WARNING:hdvt_wlm basic_info data len out of bounds	00009b10:00009ab0,00009b10:00009ab0,
+9ba2	9ba2	hhah 	00009b92:00009b88,00009b92:00009b88,
+9bad	9bad	D`` F	
+9bbc	9bbc	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009b9a:00009b88,00009b9a:00009b88,
+9c17	9c17	2!F(F	
+9c6f	9c6f	D:FAF F	
+9c82	9c82	jFHF%	
+9ca9	9ca9	2)FHF"	
+9cb8	9cb8	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009c9e:00009c40,00009c9e:00009c40,
+9cf6	9cf6	A``h@	
+9d10	9d10	A``h 	
+9d70	9d70	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009d32:00009d1c,00009d50:00009d1c,00009d32:00009d1c,00009d50:00009d1c,
+9e18	9e18	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009e0c:00009df0,00009e0c:00009df0,
+9e96	9e96	hh)F@	
+9eb4	9eb4	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009e5e:00032b16,00009e5e:00032b16,
+9eff	9eff	2!F(F"	
+9f8a	9f8a	(C``0F	
+9f9c	9f9c	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00009f3c:00009f0c,00009f5c:00009f0c,00009f7c:00009f0c,00009f3c:00009f0c,00009f5c:00009f0c,00009f7c:00009f0c,
+a0b8	a0b8	INFO:ipc init done	0000a04c:00009ff8,0000a04c:00009ff8,
+a0d4	a0d4	INFO:channel init done	
+a0fc	a0fc	INFO:	
+a105	a105	proj: %s	
+a10f	a10f	date: %s	
+a119	a119	time: %s	
+a123	a123	role: %s	
+a12d	a12d	 ver: %d	
+a153	a153	G1hJi	
+a163	a163	G1hIi	
+a17a	a17a	0h@i DD	0000a174:0000a13c,0000a174:0000a13c,
+a192	a192	h` F(	
+a1a5	a1a5	 ;F-h	
+a1bf	a1bf	 Bogomips:%d ns @ %d loops,loops_per_us = %d	
+a2c8	a2c8	59edd00efceca166fd8849e45c6c8a42b710ded8	0000a26a:0000a250,0000a26a:0000a250,
+a2f4	a2f4	2024-09-13 14:10:18	0000a27a:0000a250,0000a27a:0000a250,
+a308	a308	2024-12-11 15:26:20	0000a28a:0000a250,0000a28a:0000a250,
+a320	a320	F:%s snprintf ret error:%d %d %d %d	0000a2a8:0000a250,0000a2a8:0000a250,
+a390	a390	59edd00efceca166fd8849e45c6c8a42b710ded8	0000a35e:0000a348,0000a35e:0000a348,
+a408	a408	INFO:%s call %s ret(%d).	0000a3da:0000a3bc,0000a3da:0000a3bc,
+a424	a424	INFO:%s done(%d).	0000a3ee:0000a3bc,0000a3ee:0000a3bc,
+a465	a465	h(D#M	
+a510	a510	DEBUG:Class request: bRequest 0x%02x intf_num %d	0000a506:-,0000a506:-,
+a560	a560	DEBUG:%s	
+a592	a592	1F F0	
+a638	a638	bulk internal sema	0000a5b2:0000a570,0000a5b2:0000a570,
+a650	a650	DEBUG:%s cqueue error, size = %d!	0000a5f6:0000a570,0000a5f6:0000a570,
+a674	a674	DEBUG:%s alloc zero!	0000a612:0000a570,0000a612:0000a570,
+a68c	a68c	DEBUG:%s alloc failed, size = %d!	0000a62a:0000a570,0000a62a:0000a570,
+a74c	a74c	DEBUG:%s, in ep_addr:0x%x out ep_addr:0x%x	0000a6e0:0000a6b0,0000a6e0:0000a6b0,
+a780	a780	ERROR:bulk%d data->in alloc error	
+a7a4	a7a4	ERROR:bulk%d data->out alloc error	
+a83c	a83c	;F !5	
+a8c8	a8c8	DEBUG:%s device 0x%x is existed	0000a7fc:0000a7cc,0000a7fc:0000a7cc,
+a8ec	a8ec	DEBUG:%s, %d, init udc_id:%d intf_id:%d	0000a80e:0000a7cc,0000a80e:0000a7cc,
+a918	a918	usb%dbulk%d	0000a840:0000a7cc,0000a840:0000a7cc,
+a924	a924	DEBUG:%s has a wrong name format.	0000a8a8:0000a7cc,0000a8a8:0000a7cc,
+a994	a994	DEBUG:%s, dev_id:%d inst_name:%s	0000a968:0000a948,0000a968:0000a948,
+a9bc	a9bc	DEBUG:dev %s existed.	0000a980:0000a948,0000a980:0000a948,
+aa46	aa46	`m*F1F	0000aa40:0000a9d4,0000aa40:0000a9d4,
+ab05	ab05	F9hhh2F	
+ab5c	ab5c	INFO:%s bulk not connected	0000aa78:0000a9d4,0000aa78:0000a9d4,
+ab80	ab80	../../rtos/drivers/usb/cherry-usb/func/f_bulk.c	0000ab2e:0000a9d4,0000ab2e:0000a9d4,
+ac34	ac34	ERROR:intf is null	0000abd4:-,0000abd4:-,
+ac50	ac50	ERROR:%s %d	0000abdc:-,0000abdc:-,
+ac60	ac60	DEBUG:%s USBD_EVENT_ERROR	0000abe2:-,0000abe2:-,
+ac7c	ac7c	DEBUG:%s USBD_EVENT_SOF	0000abee:-,0000abee:-,
+ac98	ac98	DEBUG:%s USBD_EVENT_DISCONNECTED	0000abf4:-,0000abf4:-,
+acbc	acbc	DEBUG:%s USBD_EVENT_RESUME	0000ac00:-,0000ac00:-,
+acdc	acdc	ERROR:%s USBD_EVENT_UNKNOWN %d 	0000ac1a:-,0000ac1a:-,
+ad00	ad00	ERROR:%s USBD_EVENT_UNKNOWN %d	0000ac28:-,0000ac28:-,
+ad9f	ad9f	h"h4h	
+adbb	adbb	 5h#i"h	
+ae0c	ae0c	DEBUG:%s:dev_id = %d, start open:%s	
+ae38	ae38	DEBUG:%s is not binded to gadget driver	
+ae64	ae64	DEBUG:%s allo write pool %d * %d failed!	
+ae90	ae90	DEBUG:%s alloc read pool %d * %d failed!	
+aebc	aebc	ERROR:open %s fail! %d	
+aed8	aed8	DEBUG:open %s success! %d	
+af64	af64	DEBUG:f_data is null	0000af24:0000aef4,0000af24:0000aef4,
+afd5	afd5	F h2F)F	
+b024	b024	DEBUG:data = %p, %d	
+b040	b040	DEBUG:get write block fail	
+b125	b125	 )IjF	
+b148	b148	 I*FI	0000b120:0000b0fc,0000b120:0000b0fc,
+b28a	b28a	)F F+	
+b2ac	b2ac	WARNING:Unhandled CDC Class bRequest 0x%02x	0000b258:0000b240,0000b258:0000b240,
+b334	b334	1F(F(	
+b34c	b34c	center_dev_update_sdr_secu_info	0000b324:0000b318,0000b324:0000b318,
+b509	b509	 iF(s(F	
+b560	b560	;H)F*	
+b7ef	b7ef	 pGpG-	
+b842	b842	)FHF/	
+b85c	b85c	=FHF/	
+ba3c	ba3c	WARNING:[DBG] -> total len err:%u	0000b9fc:0000b9f0,0000b9fc:0000b9f0,
+ba60	ba60	WARNING:[DBG] -> port err:%u	0000ba1e:0000b9f0,0000ba1e:0000b9f0,
+ba80	ba80	WARNING:[DBG] -> len err:%u	0000ba2a:0000b9f0,0000ba2a:0000b9f0,
+bacd	bacd	giF F	
+bd44	bd44	INFO:ch_data_from_cp_usb_send=>usb socket send failed	0000bcf0:0000bb80,0000bcf0:0000bb80,
+bee7	bee7	0BF1F	
+bfbf	bfbf	aga's h	
+c07c	c07c	WARNING:[DBG] -> total len err:%u	0000c03c:0000b9b0,0000c03c:0000b9b0,
+c0a0	c0a0	WARNING:[DBG] -> socket header magic err:%u	0000c04a:0000b9b0,0000c04a:0000b9b0,
+c0d0	c0d0	WARNING:[DBG] -> port err:%u	0000c05e:0000b9b0,0000c05e:0000b9b0,
+c0f0	c0f0	WARNING:[DBG] -> len err:%u	0000c06a:0000b9b0,0000c06a:0000b9b0,
+c299	c299	8``!h	
+c3db	c3db	GERROR:ch_data_to_cp data ptr is null	
+c477	c477	h`b@4	
+c589	c589	 iF v	
+c5b3	c5b3	%%v`i	
+c653	c653	 INFO:ch_data_to_cp_ipc_send=>put data list failed cnt:%u	
+c883	c883	`3Fbh	
+c88d	c88d	:b` hG	
+c948	c948	ERROR:offset %d error, real_len %d!	0000c7a6:0000c6b4,0000c7a6:0000c6b4,
+c970	c970	ERROR:v1 header err %d-%d-%d	0000c822:0000c6b4,0000c822:0000c6b4,
+c990	c990	ERROR:offset err %d-%d	0000c90a:0000c6b4,0000c90a:0000c6b4,
+ca34	ca34	ERROR:ch_init() error in %d	
+ca54	ca54	INFO:ch_init() succeed!	
+cac8	cac8	INFO:stream pkt_len %d real_len %d illegal	0000cab8:0000ca70,0000cab8:0000ca70,
+cb46	cb46	h|iF q F%a	
+cc5f	cc5f	G.p ~	
+cc7c	cc7c	INFO:The first frame of video was sent to APP!	0000cc5c:0000cbf8,0000cc5c:0000cbf8,
+ccd3	ccd3	 iF v	
+ccfb	ccfb	%%v`i	
+ce27	ce27	  w!H!F	
+ce6c	ce6c	INFO:%s: svc_video_usb_sg assign fail, xfer_id: %d	0000cd62:0000cd34,0000cd62:0000cd34,
+ceb4	ceb4	INFO:%s: sg send fail: %d	0000ce3e:0000cd34,0000ce3e:0000cd34,
+cf2b	cf2b	 INFO:ch video gnd init fail, index %d, ret %d	
+d070	d070	(z1\ F	
+d084	d084	INFO:stream des %d-%d-%d, is_reverse %d	0000cfb0:0000cf60,0000cfb0:0000cf60,
+d0b3	d0b3	 INFO:The first frame of video was received from UAV!	
+d0ec	d0ec	INFO:stream header illegal 0x%x	0000cff0:0000cf60,0000cff0:0000cf60,
+d110	d110	INFO:%d lost packet[frm.slice.pkt]: %d.%d.%d ~ %d.%d.%d	0000d010:0000cf60,0000d010:0000cf60,
+d44c	d44c	"F9F@F	
+d62d	d62d	FZ\0:P*	
+d792	d792	3F:FIF F.	
+d857	d857	 (knN	
+d85e	d85e	zD[%s]select:%dHz@%dBit,rs=%fns	
+d940	d940	WARNING:invalid core id:%u	0000d8e2:0000d8c8,0000d8e2:0000d8c8,
+d987	d987	along time no response	
+d9d1	d9d1	H@hpG	
+db38	db38	WARNING:invalid core id:%u	
+db85	db85	H@xpG	
+dbc9	dbc9	H@ypG	
+dc26	dc26	pGHkpG	
+dc6f	dc6f	H@0pG	
+dd40	dd40	WARNING:invalid core id:%u	0000dd18:0000dd10,0000dd18:0000dd10,
+dd87	dd87	atsrs	
+ddd7	ddd7	 INFO:hms: bit map change %#x -> %#x	
+dedd	dedd	IHppG	
+df25	df25	IHqpG	
+e125	e125	F'p`p	
+e142	e142	Q `uS 	
+e1f4	e1f4	INFO:0945 ul max rate change: %d -> %d	0000e1bc:0000e1a4,0000e1bc:0000e1a4,
+e26e	e26e	00hp#	
+e38f	e38f	H+FBF,	
+e442	e442	HCJCLC	
+e44e	e44e	&F)i2F	
+e480	e480	HCJCLC	
+e48c	e48c	&F)i2F	
+e4ca	e4ca	`h(D``(Fp	
+e515	e515	F F*F	
+e51e	e51e	 h(D `(Fp	
+e542	e542	 h(D `(Fp	
+e54f	e54f	`A`pG	
+e71c	e71c	anonymous	0000e716:0000e704,0000e716:0000e704,
+e770	e770	 m*F1F	0000e762:0000e74c,0000e762:0000e74c,
+e7e1	e7e1	%Ew`mEw	
+e81c	e81c	INFO:%s reset interface %s	0000e7da:-,0000e7da:-,
+e83c	e83c	ERROR:%s: host sent invalid intf_id %d of %s(%d).	0000e806:-,0000e806:-,
+e89c	e89c	DEBUG:%s	0000e884:-,0000e884:-,
+e901	e901	%p %s size: %x (%p)	
+e948	e948	secret code	0000e936:0000e918,0000e936:0000e918,
+ea11	ea11	a hEb h	
+ea2c	ea2c	ea%sp	
+ea8c	ea8c	 xBF)x	
+eaa8	eaa8	ERROR:abl_nego 5141 dev abl cmp len err, item:%d size:%d	0000ea60:0000ea34,0000ea60:0000ea34,
+eb39	eb39	F9F0F	
+eb42	eb42	 xBF)x	
+eb5c	eb5c	ERROR:abl_nego 5141 dev abl copy len err, item:%d size:%d	0000eb18:0000eaec,0000eb18:0000eaec,
+ebf9	ebf9	0"F1F	
+ec34	ec34	INFO:abl_nego 5141 cmd_type[%d] ack err:%d	0000ec1e:0000eba0,0000ec1e:0000eba0,
+ec92	ec92	4k`x 	
+ece0	ece0	#FJF-h	
+ecf4	ecf4	INFO:abl_nego 5141 cmd_type[%d] ack err:%d	0000ecde:0000ec68,0000ecde:0000ec68,
+ed7d	ed7d	0"F1F	
+edd8	edd8	INFO:abl_nego 5141 cmd_type[%d] req send fail: %d	0000edbc:0000ed28,0000edbc:0000ed28,
+ee62	ee62	4k x 	
+eedc	eedc	INFO:abl_nego 5141 cmd_type[%d] req malloc fail	0000ee96:0000ee10,0000ee96:0000ee10,
+ef14	ef14	INFO:abl_nego 5141 cmd_type[%d] req send fail: %d	0000eece:0000ee10,0000eece:0000ee10,
+f0d4	f0d4	INFO:abl_nego 5141 recv push from %x%x subcmd:%d	0000f008:0000efe0,0000f008:0000efe0,
+f10f	f10f	 INFO:abl_nego 5141 recv push tag:%d len:%d	
+f140	f140	ERROR:abl_nego 5141 wlm push err ability tag:%d	
+f178	f178	ERROR:abl_nego 5141 push from err dev!	
+f241	f241	G"h@F	
+f2b0	f2b0	INFO:abl_nego 5141 recv query from %x%x subcmd:%d hash:%x	0000f1be:0000f1a4,0000f1be:0000f1a4,
+f2f8	f2f8	ERROR:abl_nego 5141 query invalid subcmd:%d	
+f328	f328	ERROR:abl_nego 5141 query dev_id_hash cannt find:%x	
+f373	f373	 $hK}	
+f3cc	f3cc	INFO:abl_nego 5141 nego request from:%x%x hash:%x	0000f37a:0000f360,0000f37a:0000f360,
+f427	f427	 {}:}	
+f5cc	f5cc	INFO:abl_nego 5141 recv set from %x%x subcmd:%d	0000f420:0000f40c,0000f420:0000f40c,
+f600	f600	ERROR:abl_nego 5141 set ability fail, not init finish	0000f462:0000f40c,0000f462:0000f40c,
+f638	f638	INFO:abl_nego 5141 set tag:%d sub cmd:%d	0000f472:-,0000f472:-,
+f664	f664	ERROR:abl_nego 5141 set invalid subcmd:%d	
+f690	f690	ERROR:abl_nego 5141 set rules tag:%d err:%d	
+f6c0	f6c0	ERROR:abl_nego 5141 query invalid subcmd:%d	0000f56e:-,0000f56e:-,
+f77f	f77f	0pG@i	
+f865	f865	IjF0F	
+fa91	fa91	h 0Sh 2	
+faab	faab	F`h2F 0	
+fad3	fad3	 DJI-SAAK	
+fc37	fc37	 pG4 pG	000458e4:-,000458e4:-,
+fe56	fe56	BX)F F	
+fe6c	fe6c	ERROR:v3_msg recv_mid is not local dev mid, 0x%x	0000fe02:0000fde4,0000fe02:0000fde4,
+fed8	fed8	!F(F 	
+fef9	fef9	!*xhh	
+ff09	ff09	}CF"F	
+ffa8	ffa8	INFO:client [%x] send v1 fail, err=%d,cmdset:%x id:%x	0000ff9a:0000feec,0000ff9a:0000feec,
+10108	10108	BFIF(F	
+101b9	101b9	&JFQF(F	
+102b0	102b0	ERROR:pro_client_sync_req_cb: pro_data is NULL	00010280:0001022c,00010280:0001022c,
+103ff	103ff	~"vJ~bv	
+10421	10421	F"F(F	
+1048f	1048f	F I("	
+10543	10543	c a Fp	
+1057e	1057e	$` a F	
+105d2	105d2	 a Fp	
+10601	10601	};F"F	
+1062d	1062d	y v(z`v(	
+10688	10688	INFO:client [%x] send v3 fail, err=%d,cmdset:%x id:%x	0001067c:000105e8,0001067c:000105e8,
+1088f	1088f	sA}Qs	
+1090c	1090c	ERROR:[%s] pro_data is NULL	000108d6:00010880,000108d6:00010880,
+10ac9	10ac9	}KF"F	
+10b4a	10b4a	 k*FAF	
+10b54	10b54	"FiFHF	
+10bb6	10bb6	ZFQF F	
+10bc6	10bc6	2FQFHF	
+10bf8	10bf8	wireless	00010b7e:00010b70,00010b7e:00010b70,
+10c5c	10c5c	 k*F9F	
+10c66	10c66	"F1F@F	
+10d00	10d00	 k*F1F@	00010cea:00010c8c,00010cea:00010c8c,
+10d0e	10d0e	"FAFHF	
+10e7b	10e7b	")FhF	
+10e9c	10e9c	ERROR:sdr_secret_code_save, sdr_record_read failed	00010e74:00010e50,00010e74:00010e50,
+10f84	10f84	   `(! 7	
+10fd8	10fd8	 h(0 `	
+11088	11088	(h (F	
+11124	11124	 "1FHF	0001111a:0001106e,0001111a:0001106e,
+11152	11152	(h8(N	
+1115c	1115c	 h (I	
+111fe	111fe	8"1FHF	000111f4:00011136,000111f4:00011136,
+11295	11295	"9F0F	
+11326	11326	 "9F0F	0001131e:000112a2,0001131e:000112a2,
+114eb	114eb	@`G(|	
+114f5	114f5	 (tU!!p(	
+1151f	1151f	p2F)x ya	
+1152a	1152a	 qixa	
+1159c	1159c	INFO:length is out of range link:%s,length:%d	000114e0:000114b8,000114e0:000114b8,
+11663	11663	@`G)|	
+1166d	1166d	!)tU""p	
+11693	11693	p2F)x ya	
+1169e	1169e	 qixa	
+11710	11710	INFO:length is out of range link:%s,length:%d	00011658:-,00011658:-,
+117bc	117bc	DEBUG:Class request: bRequest 0x%02x intf_num %d	000117b2:000117a8,000117b2:000117a8,
+1186c	1186c	DEBUG:%s USBD_EVENT_ERROR	0001180e:-,0001180e:-,
+11888	11888	DEBUG:%s USBD_EVENT_SOF	0001181c:-,0001181c:-,
+118a4	118a4	DEBUG:%s USBD_EVENT_DISCONNECTED	00011822:-,00011822:-,
+118c8	118c8	DEBUG:%s USBD_EVENT_RESUME	00011830:-,00011830:-,
+118e8	118e8	ERROR:%s USBD_EVENT_UNKNOWN %d 	0001184c:-,0001184c:-,
+1190c	1190c	ERROR:%s USBD_EVENT_UNKNOWN %d	0001185a:-,0001185a:-,
+11cdf	11cdf	;../../rtos/platform/bsp_s2/drivers/s2_dma.c	
+11d4b	11d4b	H$O!FE	
+11db8	11db8	Init find init table @ 0x%x size = %d	
+11de7	11de7	 %s init done, ret %d, time %d us, index %d	
+11e18	11e18	do_system_init done	
+11ea0	11ea0	WARNING:task %d stack_usage %d, name %s, stack size %d	00011e8c:00011e30,00011e8c:00011e30,
+12069	12069	h1F(d(F	
+1220e	1220e	*FIFXF	
+122bc	122bc	0h)F40	
+1238f	1238f	 INFO:multi signal dev_num %d invalid	
+12565	12565	I[FrF$h	
+125c9	125c9	xbx-I	
+125ee	125ee	0H:FQF	
+12630	12630	ERROR:RS: unsupport rs command :%#x	000125a6:0001257c,000125a6:0001257c,
+12658	12658	INFO:RS: port switch : switch mode = %d	000125b4:0001257c,000125b4:0001257c,
+12688	12688	INFO:RS: route switch host id = %#x	000125dc:-,000125dc:-,
+126b4	126b4	INFO:RS: switch done :link mode = %d, type = %d	0001261a:0001257c,0001261a:0001257c,
+1274c	1274c	ERROR:can't allocate event buffer	00012734:000126e8,00012734:000126e8,
+12783	12783	"RlJ`	
+127a3	127a3	"RmJa	
+12853	12853	c[F`l"F@	
+12a84	12a84	"i Fr	
+12b1c	12b1c	ERROR:this is not a DesignWare USB3 DRD Core	00012986:00012944,00012986:00012944,
+12b52	12b52	3UERROR:failed to setup event buffers	
+12bc0	12bc0	ERROR:Unsupported mode of operation %d	00012b90:00012b80,00012b90:00012b80,
+12bec	12bec	ERROR:failed to initialize gadget	00012bae:00012b80,00012bae:00012b80,
+12ccc	12ccc	ERROR:failed to request irq #%d --> %d	00012c84:00012c64,00012c84:00012c64,
+12d70	12d70	*F!F0F	00012d48:00012d1c,00012d48:00012d1c,
+12de0	12de0	ERROR:Stream event for non-Bulk %s	00012dd4:00012d1c,00012dd4:00012d1c,
+12f8d	12f8d	"!F0F	
+13053	13053	L)F `0F$	
+131ad	131ad	b fai	
+13558	13558	INFO:Set SEL should be 6 bytes, got %d	00013520:00013484,00013520:00013484,
+13644	13644	ERROR:dwc3_ep0_end_control_data fail	0001362e:00012d1c,0001362e:00012d1c,
+137a3	137a3	 +F7h	
+137a9	137a9	GYO@ 	
+138ab	138ab	#:F(F	
+138ec	138ec	INFO:usb%d: conndone speed %d	00013794:00013780,00013794:00013780,
+1391d	1391d	$3UERROR:failed to enable %s	
+139f9	139f9	F)F0F	
+13a48	13a48	ERROR:%s: dep null, ep %p	00013a3a:00013a10,00013a3a:00013a10,
+13af8	13af8	:F)F F	
+13b24	13b24	ERROR:request %pK was not queued to %s	00013b16:00013a90,00013b16:00013a90,
+13b98	13b98	INFO:%s 	00013b58:00013b54,00013b58:00013b54,
+13ba8	13ba8	ERROR:dwc3: invalid parameters	
+13bf3	13bf3	 4h*F	
+13c40	13c40	INFO:%s 	
+13c54	13c54	ERROR:dwc3: missing wMaxPacketSize	
+13c97	13c97	F9F F	
+13d04	13d04	ERROR:%s:send zlp pkt ret=%d	00013ce0:000370e8,00013ce0:000370e8,
+13d35	13d35	F)F F	
+13e43	13e43	F!F(F	
+13f4c	13f4c	ERROR:failed to allocate ctrl request	00013f1a:00013e7c,00013f1a:00013e7c,
+13f74	13f74	ERROR:failed to allocate ep0 trb	00013f24:00013e7c,00013f24:00013e7c,
+13f98	13f98	ERROR:failed to allocate ep0 bounce buffer	00013f2e:00013e7c,00013f2e:00013e7c,
+13fd1	13fd1	"$`d`	
+1400c	1400c	ERROR:failed to allocate OUT endpoints	00013fe4:00013fc8,00013fe4:00013fc8,
+14038	14038	ERROR:failed to allocate IN endpoints	00013ff8:00013fc8,00013ff8:00013fc8,
+14136	14136	`b*H,8	
+141c4	141c4	$`d`_E	
+141dc	141dc	ep%d%s	000140dc:00014060,000140dc:00014060,
+141e8	141e8	INFO:failed to allocate trb pool for %s	00014184:00014060,00014184:00014060,
+14395	14395	e0081	
+14460	14460	ERROR:dwc3_clear_stall_all_ep err!!	00014438:000143a0,00014438:000143a0,
+14627	14627	!jF F	
+1464f	1464f	FAE=F	
+14738	14738	gadget	00014720:000146ec,00014720:000146ec,
+14740	14740	INFO:Configuration mismatch. dr_mode forced to %s	00014726:000146ec,00014726:000146ec,
+14912	14912	3Uutmi	
+14964	14964	!F(F4e	
+14a64	14a64	ERROR:err!!	000149b6:0001492c,000149b6:0001492c,
+14b19	14b19	h hBX0F	
+14b80	14b80	ERROR:UNKNOWN IRQ type %d	00014b34:00014b08,00014b34:00014b08,
+14bbf	14bbf	F!F(F	
+14c39	14c39	F*F F	
+14c55	14c55	F*F F	
+14c71	14c71	F*F F	
+14d27	14d27	G"m)H	
+14dac	14dac	ERROR:wakeup failed --> %d	00014d1c:00014cc0,00014d1c:00014cc0,
+14e74	14e74	ERROR:Reset Timed Out	00014e66:00014e34,00014e66:00014e34,
+14ed4	14ed4	xP o 	
+14ef4	14ef4	ERROR:dwc3_stop_active_transfer err	00014ecc:00014e90,00014ecc:00014e90,
+150af	150af	 utmi	
+150bc	150bc	ERROR:failed to allocate event buffers	00015002:00014f50,00015002:00014f50,
+150e8	150e8	ERROR:failed to initialize core	00015044:00014f50,00015044:00014f50,
+1510c	1510c	ERROR:invalid maximum_speed parameter %d	00015062:00014f50,00015062:00014f50,
+15230	15230	WARNING:hdvt_wlm dynamic_info data len out of bounds	000151c4:00015178,000151c4:00015178,
+15268	15268	ERROR:hdvt_wlm dynamic_info can't get topo_idx %d tput	000151f8:00015178,000151f8:00015178,
+15318	15318	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	000152b2:000152a4,000152b2:000152a4,
+154a9	154a9	"9F F	
+154cd	154cd	b1x*F	
+15504	15504	ERROR:%s: usb_ep%p is null or not connect	000154ea:00015490,000154ea:00015490,
+1558d	1558d	"9F F	
+155b1	155b1	b1x*F	
+1561c	1561c	%` F,`	00015608:000155d8,00015608:000155d8,
+156c1	156c1	F h2F)F	
+1571c	1571c	%` F,`	000156fe:000156dc,000156fe:000156dc,
+15730	15730	DEBUG:%s: %d	0001570e:000156dc,0001570e:000156dc,
+157bd	157bd	b1x*F	
+1580d	1580d	`1i!a	
+15883	15883	Gpk"F	
+15943	15943	 null	
+1594c	1594c	Event(%d) register @ "%s" 	00015936:000158f0,00015936:000158f0,
+15996	15996	`i1(D	
+159f8	159f8	d"!F(F	000159f0:00015970,000159f0:00015970,
+15a7c	15a7c	Event task[%s] freq unmatch event=%d req=%d	000159da:00015970,000159da:00015970,
+15ad9	15ad9	i6h*h	
+15b16	15b16	``!hi	
+15b3c	15b3c	task[%s],freq=%d,div=%d	00015ace:-,00015ace:-,
+15b83	15b83	IBhJ`	
+15c28	15c28	`hCFJFiF	00015c48:00015b9c,00015c48:00015b9c,
+15c38	15c38	jhIFhF	
+15c52	15c52	`hCF:FiF	
+15c62	15c62	jh9FhF	
+15c8b	15c8b	 PLT_EXCEPTION_LOG	
+15d01	15d01	thF!F	
+15e5f	15e5f	FihYb	
+15e87	15e87	i"F1F(F	
+15eac	15eac	ERROR:get protocol %d obj fail	00015e9a:00015e50,00015e9a:00015e50,
+160f0	160f0	ERROR:flow_ctrl_%s chnl_idx %d error	000160a0:00015fe4,00016058:00015fe4,000160a0:00015fe4,00016058:00015fe4,
+161b4	161b4	timeout	00016154:-,00016154:-,
+161bc	161bc	ERROR:flow_ctrl_%s chnl_idx %d error	00016156:-,00016156:-,
+161e7	161e7	 INFO:flow_ctrl_timeout %s timeout, cur %u, last %u, thold %u	
+16246	16246	6I("hF	
+16279	16279	C)` y	
+1632c	1632c	INFO:flow_ctrl start succ	0001630e:00035af0,0001630e:00035af0,
+163db	163db	 INFO:flow_ctrl_msg %s max_num %u min_num %u, rate %u	
+1651f	1651f	 ERROR:flow_ctrl_msg len %d or addr %#x error	
+16550	16550	ERROR:flow_ctrl_msg tag %d not support	0001645c:00016418,0001645c:00016418,
+16580	16580	INFO:flow_ctrl_msg %s usb_max_num %u	000164c4:00016418,000164c4:00016418,
+165a8	165a8	INFO:flow_ctrl_msg %s set timeout %u	000164f6:00016418,000164f6:00016418,
+165f4	165f4	(C``"h	
+166a3	166a3	 STATUS_CHANGE	
+166b4	166b4	ERROR:flow_ctrl_msg send %s fail, ret:%d	00016696:00016634,00016696:00016634,
+167e1	167e1	 `` F	
+168dc	168dc	ERROR:%s %d	000168a8:00016890,000168a8:00016890,
+168ec	168ec	INFO:usb%d%s %d	000168ca:00016890,000168ca:00016890,
+16974	16974	ERROR:no such [%d] sensor	00016952:00016944,00016952:00016944,
+16acc	16acc	 hAjI	
+16b97	16b97	# F)F	
+16bab	16bab	 (knN	
+16c53	16c53	h-hbh	
+16c6b	16c6b	 ERROR:data rcv valid %d-%d-%d	
+16d05	16d05	H@lpG	
+16d6c	16d6c	ERROR:hdvt_wlm get basic info error, arg is null	00016d5e:00016d34,00016d5e:00016d34,
+16e10	16e10	ERROR:signal_quality_rpt error, arg is null	00016de0:00016da4,00016de0:00016da4,
+16fd0	16fd0	dump_memory.log	00016f3c:00016f2c,00016f3c:00016f2c,
+16fe0	16fe0	INFO:request read offset:%x, length: %x	00016f50:00016f2c,00016f50:00016f2c,
+17013	17013	 INFO:request read offset:%x > filesize: %x	
+17088	17088	zv902_gls rc Ver.a	00017082:00017080,00017082:00017080,
+170b1	170b1	HpG|G	
+170ec	170ec	ERROR:chnl_id %d alloc_type %d error	000170de:000170c0,000170de:000170c0,
+171b1	171b1	 8vU xv. 	
+172d0	172d0	ERROR:get_iperf_result_cb timeout!	000172b2:0001716c,000172b2:0001716c,
+174c4	174c4	ERROR:ipc get pri protocol [%d] not support 	00017494:00017480,00017494:00017480,
+174f4	174f4	ERROR:get msg ch fail!	000174ae:00017480,000174ae:00017480,
+1765f	1765f	 pGZ)	
+17667	17667	 pGO)	
+1766f	1766f	 pG7)	
+17677	17677	 pG')	
+17697	17697	H$0pG	
+177d8	177d8	get task name failed	00017782:00017758,00017782:00017758,
+177f0	177f0	get task info failed	00017790:00017758,00017790:00017758,
+17815	17815	Fd4 F	
+17827	17827	`ai!a	
+17a1b	17a1b	 (knN@B	
+17a67	17a67	 (knN	
+17aaf	17aaf	 (knN	
+17ab5	17ab5	HpGht	
+17b40	17b40	INFO:dev_mid mid get topoid (mid:%x, topo id:%d)	00017b00:00017abc,00017b00:00017abc,
+17b74	17b74	ERROR:dev_mid msg is local	00017b1a:00017abc,00017b1a:00017abc,
+17b94	17b94	ERROR:dev_mid git topoid by mid fail, not init	00017b1e:00017abc,00017b1e:00017abc,
+17bc8	17bc8	ERROR:dev_mid mid (0x%x) get topoid fail!	00017b2c:00017abc,00017b2c:00017abc,
+17c50	17c50	INFO:dev_mid mid get topoid (mid:%x, topo id:%d)	00017c1c:00017bf4,00017c1c:00017bf4,
+17c84	17c84	ERROR:dev_mid git topoid by mid fail, not init	00017c32:00017bf4,00017c32:00017bf4,
+17cb8	17cb8	ERROR:dev_mid mid (0x%x) get topoid fail!	00017c3c:00017bf4,00017c3c:00017bf4,
+17df0	17df0	ERROR:sdr_ctrl get dev info fail:%d	00017d8a:00017d44,00017d8a:00017d44,
+17e18	17e18	ERROR:sdr_ctrl get_upload_status fail:%d	00017dda:00017d44,00017dda:00017d44,
+17e78	17e78	ERROR:ipc v1 get pri %d error	00017e66:00017e48,00017e66:00017e48,
+1810c	1810c	ERROR:hdvt_topo find wlm_dev_type fail, with sdr_type:0x%x	000180f8:00018044,000180f8:00018044,
+18151	18151	HpG4q	
+18210	18210	ERROR:[tsync]%s error:%d	
+1822f	1822f	 INFO:[tsync]%s delta glb ssfn = %llu ssfn = %llu	
+182f8	182f8	ERROR:abl_nego 5141 get dev hash:%x fail, line:%d	000182a2:00018264,000182a2:00018264,
+1832c	1832c	ERROR:abl_nego 5141 get dev abl fail, line:%d	000182d0:00018264,000182d0:00018264,
+183c8	183c8	RFAFxh	
+183ea	183ea	xhRFAF	
+18428	18428	ERROR:abl_nego 5141 get uav nego ability err:%d	000183da:000183ac,000183da:000183ac,
+1845c	1845c	ERROR:abl_nego 5141 update uav nego ability err:%d	000183f8:000183ac,000183f8:000183ac,
+184f6	184f6	4h2ICx	
+1853a	1853a	#IP<`h	
+1857c	1857c	INFO:abl_nego 5141 gnd update nego result, peer dev hash:%x	
+185cc	185cc	ERROR:abl_nego 5141 cant find dev by dev id hash:0x%x	
+1871b	1871b	 ERROR:power gpio request failed, port: %d, pin: %d	
+187f0	187f0	gpio_register_chip fail ,%s zz 	00018772:00018758,00018772:00018758,
+18817	18817	 gpio_register_chip fail ,%s exist 	
+18840	18840	gpio_register_chip fail ,gpio id [%d-%d] exist 	000187d8:00018758,000187d8:00018758,
+18940	18940	gpio %d illegal,max=%d min= 0 	0001889a:00018874,0001889a:00018874,
+18967	18967	 gpio %d busy 	
+18978	18978	gpio flag 0x%lx error	000188e4:00018874,000188e4:00018874,
+18990	18990	gpio %d not register	000188f0:00018874,000188f0:00018874,
+18a03	18a03	 `c F	
+18a2d	18a2d	F!F(F	
+18a7d	18a7d	j1FHF	
+18bcc	18bcc	"F)F0F	
+18c67	18c67	j)F0F	
+18c81	18c81	jIF@F	
+18c97	18c97	j1F`l	
+18ca1	18ca1	j)F0F	
+18cab	18cab	j(Fal	
+18cc9	18cc9	hIF`l	
+18cd3	18cd3	hAFHF	
+18ce4	18ce4	ERROR:hashmap is full! cnt:%d cap:%dr	
+18d4f	18d4f	G`}*F!}	
+18d67	18d67	#8F!F	
+18d7c	18d7c	INFO:sender(0x%02X) request clear country code. result: %d	00018d3a:00018d10,00018d3a:00018d10,
+18e61	18e61	G1F@F	
+18e6c	18e6c	INFO:rc battery info=>capacity:%d, percentage:%d, charge:%d	00018e4c:00018dfc,00018e4c:00018dfc,
+18f88	18f88	INFO:pair done len error	
+18fa4	18fa4	INFO:pair done result. %d	
+19074	19074	INFO:req sw sdr id, pair self:0x%x, peer:0x%x	00018fec:00018fc0,00018fec:00018fc0,
+190a4	190a4	INFO:request cancel pair.	00019008:00018fc0,00019008:00018fc0,
+1916c	1916c	INFO:gfsk cfg unexpect len:%d	000190d8:000190c4,000190d8:000190c4,
+191b0	191b0	@PXbknrz	
+19370	19370	INFO:cp version: v%02d.%02d.%02d.%02d	
+19398	19398	INFO:SSSFN(%d) used_freq_set, f=%d, bw=%d, time=%d	
+193d0	193d0	INFO:SSSFN(%d) key is pressed, cp request pair.	
+19404	19404	INFO:SSSFN(%d) state=%d, recv shakehand req	
+19434	19434	INFO:SSSFN(%d) state=%d, idle to connectSSSFN(%d)	
+19468	19468	INFO:SSSFN(%d) state from %d to connect	
+19494	19494	INFO:SSSFN(%d) state=%d, to connect	
+194bc	194bc	INFO:SSSFN(%d) rcv peer_req from gnd=%d	
+194e8	194e8	INFO:SSSFN(%d) reverse uav=%x snd peer_set	
+19518	19518	INFO:SSSFN(%d) uav=%x snd peer_set	
+19540	19540	INFO:SSSFN(%d) rcv peer_set from uav=%d	
+1956c	1956c	INFO:SSSFN(%d) gnd=%x, peer to connect	
+19598	19598	INFO:SSSFN(%d) state=%d, uav peer to connect	
+195cc	195cc	INFO:SSSFN(%d) RRC_FACTORY_MODE_SET	
+195f4	195f4	INFO:SSSFN(%d) assert buffer id: %d 	
+1961c	1961c	INFO: reserve	
+1962c	1962c	INFO:SSSFN(%d) state=%d, start shakehandSSSFN(%d)	
+19664	19664	INFO:SSSFN(%d) state=%d, SSSFN(%d) reset mac to idle	
+1969c	1969c	INFO:SSSFN(%d) state=%d, to peer	
+196c0	196c0	INFO:SSSFN(%d) FACTORY_MODE_SET_REQ: from %d to %d	
+196f8	196f8	INFO:SSSFN(%d) state=%d, connect to out_of_sync	
+1983c	1983c	INFO:SSSFN(%d) P_DIAG_HLC_ACCESS_MEMORY_REQ	
+1986c	1986c	INFO:SSSFN(%d) FACTORY_MODE_REQ, mode=%d	
+19898	19898	INFO:SSSFN(%d) state=%d, to amt	
+198bc	198bc	INFO:SSSFN(%d) state=%d, amt to idle	
+198e4	198e4	INFO:SSSFN(%d) state=%d, to out_of_sync	
+19910	19910	INFO:SSSFN(%d) i frame request change	
+19938	19938	INFO:SSSFN(%d) i frame request: %d	
+19960	19960	INFO:[%d] back_ch[%d]_success	
+19980	19980	INFO:[%d] back_ch[%d]_error	
+199a0	199a0	INFO:phy_arg_1 %x %x %x %x %x %x %x %x %x %x	
+199d0	199d0	INFO:phy_arg_2 %x %x %x %x %x %x %x %x %x %x	
+19a00	19a00	INFO:[%d] peer_start	
+19a18	19a18	INFO:[%d] setting_req	
+19a30	19a30	INFO:[%d] check_setting	
+19a4c	19a4c	INFO:[%d] phy_reset %d	
+19a68	19a68	INFO:send_set %x%x %x%x	
+19a84	19a84	INFO:recv_req %x%x %x	
+19a9c	19a9c	INFO:chek_step[%d] arg_0 %x arg_1 %x	
+19ac4	19ac4	INFO:DL freq:%u DL BW:%u pwr[%u-%u]%u DTX:%u tm[master]:%u	
+19b04	19b04	INFO:[CP_F]gnss cnt:%u	
+19b20	19b20	INFO:cp call reset cp-system	
+19b77	19b77	 INFO:cp request change power table, index: %d	
+19bb4	19bb4	ERROR:%s work add fail!	
+19c50	19c50	INFO:sender(0x%02X) request get country code: %c%c	
+19d24	19d24	INFO:br mode cfg %d	
+19d48	19d48	INFO:wrong param	
+19d84	19d84	ERROR:%s: result = %d, len = %d	00019d6e:00019d5c,00019d6e:00019d5c,
+19e2e	19e2e	`}*F#}OF	
+19f38	19f38	`}+F"}	
+19f94	19f94	INFO:sender(%02X) send v1 cmd: request cmd: %d	00019dde:00019dac,00019dde:00019dac,
+19fcb	19fcb	 INFO:pair cmd =%d, from =0x%x  	
+19ff0	19ff0	INFO:recv 0x062f from 0x%x cmd %d not support	
+1a020	1a020	INFO:stop pair ret: 0x%X	
+1a03c	1a03c	INFO:cancel pair from 0x%x.	
+1a05c	1a05c	INFO:request cancel pair.	
+1a07c	1a07c	INFO:recv 0x062f from 0x%x cmd %d length %d error	
+1a164	1a164	INFO:recv pair cmd 0x%x from 0x%x.	0001a0c6:0001a0b0,0001a0c6:0001a0b0,
+1a193	1a193	 INFO:pair command too fast, skip.	
+1a23b	1a23b	 kx*x	
+1a24a	1a24a	)x3F 	
+1a253	1a253	#8F!F	
+1a264	1a264	INFO:cmd 0x%02x%02x set to cp ret %d	0001a234:0001a834,0001a234:0001a834,
+1a290	1a290	<SDRAP>[T=EVENT]CP_IF="[CP_IF]cmd 0x%02x%02x push, ret %d" 	
+1a3b4	1a3b4	 H"F1F	
+1a3dd	1a3dd	G!F0F	
+1a3f0	1a3f0	reverse cp	0001a3a2:0001a364,0001a3a2:0001a364,
+1a3fc	1a3fc	reboot cp	0001a3a6:0001a364,0001a3a6:0001a364,
+1a408	1a408	INFO:receive r2 cmd, option: %s, sender: %02X	0001a3ac:0001a364,0001a3ce:0001a364,0001a3ac:0001a364,0001a3ce:0001a364,
+1a479	1a479	"0F!F	
+1a48c	1a48c	INFO:v1 sender address: 0x%02X, duss request: %d.	0001a45e:-,0001a45e:-,
+1a541	1a541	 >hcx"x	
+1a54b	1a54b	G;"AF	
+1a578	1a578	INFO:get_secret_code failed	0001a514:0001a4e4,0001a514:0001a4e4,
+1a5a5	1a5a5	FI~ ~	
+1a624	1a624	INFO:[pwr_cfg] get info req msg, version:%d, cmd_type:%d!	0001a5e8:0001a5a0,0001a5e8:0001a5a0,
+1a660	1a660	ERROR:[pwr_cfg] get info req error: data_len=%u	0001a608:0001a5a0,0001a608:0001a5a0,
+1a6f9	1a6f9	 c~"~6h	
+1a706	1a706	!~+F 	
+1a72c	1a72c	INFO:cmd 0x%02x%02x route to cp ret %d	0001a6f2:0001a6bc,0001a6f2:0001a6bc,
+1a75c	1a75c	<SDRAP>[T=EVENT]CP_IF="[CP_IF]cmd 0x%02x%02x send, ret %d" 	
+1a7c8	1a7c8	ERROR:%s: reason = %d	0001a7aa:0001a798,0001a7aa:0001a798,
+1a81d	1a81d	 !h"F	
+1a891	1a891	xbx#I	
+1a8d4	1a8d4	INFO:hd_set_ui_pwr_cfg get req!	
+1a8fc	1a8fc	ERROR:[pwr_cfg] error: data_len=%u	
+1a977	1a977	 INFO:rc_msg_ver %d -> %d	
+1a9ec	1a9ec	ERROR:[pwr_cfg] get req error: data_len=%u, expected:%d	0001a9bc:0001a9a8,0001a9bc:0001a9a8,
+1aa80	1aa80	INFO:hd_user_eirp_pwr_cfg_push get ack! ret code:%d	0001aa50:0001aa2c,0001aa50:0001aa2c,
+1aabc	1aabc	INFO:hd_user_eirp_pwr_cfg_push get wrong ack length:%d!	0001aa78:0001aa2c,0001aa78:0001aa2c,
+1abb8	1abb8	INFO:hd_user_eirp_pwr_cfg_push ret=%d	0001aba6:0001aaf8,0001aba6:0001aaf8,
+1ac3c	1ac3c	ERROR:[pwr_cfg] get rsp error: data_len=%u	0001ac06:0001abe4,0001ac06:0001abe4,
+1ad17	1ad17	payAp	
+1ad8c	1ad8c	INFO:abl_nego 5141 hdvt ack nego rule	0001acde:0001aca0,0001acde:0001aca0,
+1adbb	1adbb	 ERROR:abl_nego 5141 ack rules pack ability [%d] as tlv fail!	
+1aee0	1aee0	INFO:abl_nego 5141 hdvt ack negotiated ability	0001ae3c:0001adfc,0001ae3c:0001adfc,
+1b020	1b020	INFO:abl_nego 5141 hdvt ack origin ability	0001af60:0001af20,0001af60:0001af20,
+1b057	1b057	 ERROR:abl_nego 5141 ack pack origin ability [%d] as tlv fail!	
+1b0b1	1b0b1	5 !hF	
+1b127	1b127	Ca`?h	
+1b180	1b180	add_dev	0001b0c8:0001b098,0001b0c6:0001b098,0001b0c8:0001b098,0001b0c6:0001b098,
+1b18c	1b18c	ERROR:hdvt_dev database is full.	0001b0de:0001b098,0001b0de:0001b098,
+1b1b0	1b1b0	ERROR:hdvt_dev add dev in db err, p_db or p_dev is null	0001b0e6:0001b098,0001b0e6:0001b098,
+1b1ec	1b1ec	INFO:hdvt_dev dev_type %x added [%d] successfully.	0001b12e:0001b098,0001b12e:0001b098,
+1b224	1b224	ERROR:hdvt_dev database No free space found.	0001b148:0001b098,0001b148:0001b098,
+1b2ce	1b2ce	*F!F0F	
+1b387	1b387	#jF)F0F	
+1b398	1b398	Sparrow	0001b380:0001b358,0001b380:0001b358,
+1b524	1b524	INFO:autotest query length %d error	0001b4be:0001b4a4,0001b4be:0001b4a4,
+1b54c	1b54c	INFO:autotest query cmd_type %d not support	0001b4d4:0001b4a4,0001b4d4:0001b4a4,
+1b5d5	1b5d5	!9H#F	
+1b5e0	1b5e0	zu6H)F	
+1b5f8	1b5f8	0H)F$0	
+1b605	1b605	!/J#FH0	
+1b61d	1b61d	!*J#Fl0	
+1b628	1b628	$H)Fl0	
+1b635	1b635	!%J#F	
+1b655	1b655	q h#F	
+1b694	1b694	hdvt client	
+1b6a8	1b6a8	ERROR:%s : %d	
+1b6d4	1b6d4	ERROR:create hdvt thread failed.	
+1b768	1b768	`p`h 	
+1b7b4	1b7b4	ERROR:hdvt_dev del dev (idx:%d) in db err	0001b712:0001b6f8,0001b712:0001b6f8,
+1b7e4	1b7e4	del_dev	0001b73c:0001b6f8,0001b73c:0001b6f8,
+1b7ec	1b7ec	INFO:hdvt_dev dev idx(%u) deleted successfully.	0001b762:0001b6f8,0001b762:0001b6f8,
+1b820	1b820	ERROR:hdvt_dev dev idx(%u) is null	0001b78a:0001b6f8,0001b78a:0001b6f8,
+1b8c5	1b8c5	D@\pG	
+1b94d	1b94d	!ApA`	
+1b970	1b970	ERROR:hdvt_dev db handle is null!	
+1b9a6	1b9a6	)h`h )	
+1b9ec	1b9ec	ERROR:hdvt_dev iter dev info in db, p_db is null	0001b9de:0001b99c,0001b9de:0001b99c,
+1badc	1badc	ERROR:hdvt_dev scan dev info in db, p_db is null	0001ba56:0001ba24,0001ba56:0001ba24,
+1bba0	1bba0	ERROR:abl_nego 5141 invalid msg len:%d	0001bb50:0001bb44,0001bb50:0001bb44,
+1bbcf	1bbcf	 ERROR:abl_nego 5141 err cmd type:%d	
+1bbf8	1bbf8	ERROR:abl_nego 5141 init not done!	0001bb7c:0001bb44,0001bb7c:0001bb44,
+1bc93	1bc93	 ERROR:mid topoid map create fail !!	
+1bd24	1bd24	ERROR:hdvt_topo dev sdr idx is illegal! (%d,%d) %d	0001bcdc:0001bcc0,0001bcdc:0001bcc0,
+1bd5c	1bd5c	INFO:hdvt_topo topo id map update [%s][%d] = %d	0001bd00:0001bcc0,0001bd00:0001bcc0,
+1bd90	1bd90	<SDRAP>[T=EVENT]TOPO_INFO="INFO:topoid [%s][%d]=%d" 	
+1bf2c	1bf2c	INFO:hdvt_topo peer dev conn status change: %d->%d	0001bef2:0001be8c,0001bef2:0001be8c,
+1bf64	1bf64	INFO:hdvt_topo relay conn status change: %d->%d	0001bf10:0001be8c,0001bf10:0001be8c,
+1bfd4	1bfd4	ERROR:hdvt_dev dump dev info in db err, p_db is null	
+1c084	1c084	ERROR:hdvt_notify %s invalid msg	0001c03e:0001c02c,0001c03e:0001c02c,
+1c0b3	1c0b3	 ERROR:hdvt_notify %s %s async notify %s event fail, %d	
+1c0f7	1c0f7	I("hF	
+1c15c	1c15c	ERROR:hdvt_notify msgq create error: %d	0001c11e:0001c0f0,0001c11e:0001c0f0,
+1c188	1c188	ERROR:hdvt_notify task create error: %d	0001c132:0001c0f0,0001c132:0001c0f0,
+1c228	1c228	ERROR:hdvt_notify %s invalid msg	0001c1c8:0001c1b4,0001c1c8:0001c1b4,
+1c257	1c257	 ERROR:hdvt_notify %s %s sync notify %s event to %s fail, %d	
+1c308	1c308	ERROR:hdvt_notify invalid event msg %d	
+1c337	1c337	 ERROR:hdvt_notify %s subscrib %s event fail, %d	
+1c38a	1c38a	 y|Nh	
+1c4da	1c4da	iI_FHF	
+1c584	1c584	ERROR:hdvt_wlm sn register rec invalid size %d/%d	0001c39e:0001c36c,0001c39e:0001c36c,
+1c5b8	1c5b8	ERROR:hdvt_wlm not init on register req	0001c3ac:0001c36c,0001c3ac:0001c36c,
+1c5e4	1c5e4	ERROR:hdvt_dev local dev info not init	0001c3b0:0001c36c,0001c3b0:0001c36c,
+1c614	1c614	ERROR:hdvt_wlm bind_sn_sync send ack fail %d	
+1c644	1c644	ERROR:hdvt_wlm event_prd_sn_sync peer sn update fail %d	
+1c684	1c684	INFO:hdvt_wlm 0984 sn query target sdr id %x is not exist	
+1c764	1c764	ERROR:hdvt_dev find dev in db err, p_db is null	0001c710:0001c6e8,0001c710:0001c6e8,
+1c830	1c830	ERROR:hdvt_dev find dev (with start idx:%d) in db err	0001c7b6:0001c7a0,0001c7b6:0001c7a0,
+1ca00	1ca00	ERROR:hdvt_dev get info param is null	0001c8ea:0001c8a4,0001c8ea:0001c8a4,
+1ca2c	1ca2c	ERROR:hdvt_dev get info type [%x] err! ret:%d	0001c9e6:0001c8a4,0001c9e6:0001c8a4,
+1ca7a	1ca7a	jF1F F	
+1caa0	1caa0	ERROR:hdvt_dev dev info update param is null	0001ca96:0001ca5c,0001ca96:0001ca5c,
+1cb1d	1cb1d	VKFBFQF	
+1cb6c	1cb6c	ERROR:hdvt_dev get dev info in db err, idx:%d, bitmap:0x%x	0001cb0c:0001cad8,0001cb0c:0001cad8,
+1cbac	1cbac	ERROR:hdvt_dev get info type [%d] in database err, %d!	0001cb4a:0001cad8,0001cb4a:0001cad8,
+1cbe8	1cbe8	ERROR:hdvt_dev get dev info in db err, p_db is null	0001cb5c:0001cad8,0001cb5c:0001cad8,
+1cc5f	1cc5f	VRFIF	
+1ccac	1ccac	ERROR:hdvt_dev get dev info in db err, idx:%d, bitmap:0x%x	0001cc50:0001cc20,0001cc50:0001cc20,
+1ccec	1ccec	ERROR:hdvt_dev get dev info [%d] in database err, %d!	0001cc8e:0001cc20,0001cc8e:0001cc20,
+1cd24	1cd24	ERROR:hdvt_dev get dev info in db err, p_db is null	0001cc9e:0001cc20,0001cc9e:0001cc20,
+1cdd4	1cdd4	ERROR:hdvt_dev get dev num in db err, p_db is null	0001cd86:0001cd5c,0001cd86:0001cd5c,
+1ce21	1ce21	H@xpG	
+1cf58	1cf58	INFO:%s fw:0x%x cp:%d hw:%s,from 0x%x 0x%x	0001cf20:0001ce94,0001cf20:0001ce94,
+1d010	1d010	INFO:rcv hms subscribe %d	
+1d09b	1d09b	Gai F	
+1d0a1	1d0a1	GcyiF	
+1d0eb	1d0eb	Gxh,#	
+1d137	1d137	#;J<H	
+1d1c4	1d1c4	ERROR:abl_nego 5141 init ability [%d] define err	0001d0b8:0001d030,0001d0b8:0001d030,
+1d1f8	1d1f8	INFO:abl_nego 5141 init ability difine	0001d0e6:0001d030,0001d0e6:0001d030,
+1d234	1d234	ERROR:abl_nego 5141 create msgq failed!!!	
+1d264	1d264	ERROR:abl_nego 5141 create abl req task failed!!!	0001d18a:-,0001d18a:-,
+1d2a7	1d2a7	%"ODF	
+1d33c	1d33c	loc_sn	0001d2c0:0001d29c,0001d2c0:0001d29c,
+1d344	1d344	INFO:hdvt_dev wait for local sn, retry:%d	0001d2ce:0001d29c,0001d2ce:0001d29c,
+1d374	1d374	INFO:hdvt_dev wait for sdr_id, retry:%d	0001d314:0001d29c,0001d314:0001d29c,
+1d403	1d403	,"F0F	
+1d417	1d417	 INFO:push rar reason change from %d to %d	
+1d48d	1d48d	  p`pE	
+1d52c	1d52c	ERROR:signal_quality_rpt err dev_num: %u	0001d46e:0001d448,0001d46e:0001d448,
+1d558	1d558	ERROR:signal_quality_rpt malloc fail	0001d49e:0001d448,0001d49e:0001d448,
+1d580	1d580	ERROR:signal_quality_rpt find dev %d fail	0001d4ba:0001d448,0001d4ba:0001d448,
+1d5b0	1d5b0	ERROR:signal_quality_rpt get dev %d fail %d	0001d4e0:0001d448,0001d4e0:0001d448,
+1d683	1d683	 ERROR:[pwr_ctrl]->report, dtx:%d tx0:%u tx1:%u pwr_level:%u	
+1d728	1d728	ERROR:hdvt_notify %s invalid module_id %u, event %u	0001d6e2:0001d6cc,0001d6e2:0001d6cc,
+1d76b	1d76b	 INFO:hdvt_notify %s %s register %s event	
+1d7f7	1d7f7	 5hc}"}	
+1d818	1d818	INFO:0945 max rate req cmd type (%d) isnot query	0001d7d6:0001d798,0001d7d6:0001d798,
+1d84f	1d84f	 INFO:0945 cp not report ul max rate	
+1d878	1d878	INFO:0945 query from (%02x%02x), ack max rate: %d	0001d7f2:0001d798,0001d7f2:0001d798,
+1d8df	1d8df	 INFO:abl_nego 5141 nego state change: %d->%d	
+1d921	1d921	IHppG	
+1d977	1d977	#8F1F*F	
+1d98c	1d98c	ERROR:[pwr_ctrl] error: data_len=%u	
+1d9b4	1d9b4	ERROR:[pwr_ctrl]set sdr mode:%u	
+1d9d8	1d9d8	<SDRAP>[T=EVENT]PWR_CTRL="INFO:mode=%u" 	
+1daac	1daac	ERROR:hdvt create ui rpt event failed	
+1dad4	1dad4	ERROR:hdvt create ui rtp task failed!!!	
+1db04	1db04	ERROR:hdvt ui rtp register topo update cb fail!!!	
+1db38	1db38	INFO:hdvt ui rpt start ok	
+1dbd2	1dbd2	;F*FAF	
+1dc24	1dc24	update_dev	0001dbce:0001e04a,0001dbce:0001e04a,
+1dc30	1dc30	ERROR:hdvt_dev update info type [%d] err! ret:%d	0001dbf2:0001e04a,0001dbf2:0001e04a,
+1dc64	1dc64	ERROR:hdvt_dev dev info update param is null	0001dc18:0001e04a,0001dc18:0001e04a,
+1dcc6	1dcc6	jF1F F	
+1dd00	1dd00	ERROR:hdvt_dev dev info update param is null	0001dcf4:0001dc98,0001dcf4:0001dc98,
+1ddf8	1ddf8	ERROR:hdvt_dev update dev info in db err, idx:%d	0001dd6c:0001dd38,0001dd6c:0001dd38,
+1de2c	1de2c	update_dev_in_db	0001dd96:0001dd38,0001dd96:0001dd38,
+1de40	1de40	ERROR:hdvt_dev update info type [%x] in db update err, %d!	0001ddca:0001dd38,0001ddca:0001dd38,
+1de80	1de80	ERROR:hdvt_dev update dev info in db err, p_db is null	0001ddea:0001dd38,0001ddea:0001dd38,
+1df31	1df31	TCF FjFQF	
+1df80	1df80	ERROR:hdvt_dev update dev info in db err, idx:%d	0001def0:0001debc,0001def0:0001debc,
+1dfb4	1dfb4	update_dev_in_db_ext	0001df2c:0001debc,0001df2c:0001debc,
+1dfcc	1dfcc	ERROR:hdvt_dev update dev info [%d] in db update err, %d!	0001df52:0001debc,0001df52:0001debc,
+1e008	1e008	ERROR:hdvt_dev update dev info in db err, p_db is null	0001df72:0001debc,0001df72:0001debc,
+1e118	1e118	ERROR:abl_nego 5142 invalid msg len:%d	
+1e147	1e147	 ERROR:abl_nego 5142 init not done!	
+1e170	1e170	ERROR:abl_nego 5142 invalid msg len:%d/%d	
+1e19c	1e19c	ERROR:abl_nego 5142 invalid cmd_type:%d	
+1e1c8	1e1c8	ERROR:abl_nego 5142 ack fail, ret:%d	
+1e1f3	1e1f3	GDL8!	
+1e314	1e314	ERROR:hdvt_wlm create bind_info event failed!!!	0001e228:0001e1f0,0001e228:0001e1f0,
+1e348	1e348	SN SYNC task	0001e246:0001e1f0,0001e246:0001e1f0,
+1e35c	1e35c	SN PUSH task	0001e27a:0001e1f0,0001e27a:0001e1f0,
+1e370	1e370	ERROR:hdvt_wlm create task failed!!!	0001e296:0001e1f0,0001e296:0001e1f0,
+1e398	1e398	LINK RPT task	0001e29e:0001e1f0,0001e29e:0001e1f0,
+1e3ac	1e3ac	ERROR:hdvt_wlm create link rpt task failed!!!	0001e2b8:0001e1f0,0001e2b8:0001e1f0,
+1e3e8	1e3e8	INFO:hdvt_wlm start ok	0001e2fe:0001e1f0,0001e2fe:0001e1f0,
+1e464	1e464	ERROR:hdvt_wlm pm_read %s failed %d	0001e456:0001e430,0001e456:0001e430,
+1e4f4	1e4f4	ERROR:hdvt_wlm 0984 sn query ack error len:%d request len:%d	0001e4bc:0001e4a0,0001e4bc:0001e4a0,
+1e534	1e534	ERROR:hdvt_wlm 0984 sn query ack error cmd_type:%d	0001e4ca:0001e4a0,0001e4ca:0001e4a0,
+1e56c	1e56c	ERROR:hdvt_wlm 0984 sn query ack error id:0x%x, target:0x%x	0001e4d8:0001e4a0,0001e4d8:0001e4a0,
+1e606	1e606	,k$! F	
+1e728	1e728	wireless	0001e5e8:0001e5ac,0001e5e8:0001e5ac,
+1e734	1e734	INFO:hdvt_wlm 0984 register req cmd:%d, target_sdr_id:0x%x	0001e61a:0001e5ac,0001e61a:0001e5ac,
+1e7b6	1e7b6	 0bx#I	
+1e7ec	1e7ec	ERROR:hdvt_wlm resp error len:%d request len:%d	
+1e820	1e820	ERROR:hdvt_wlm resp error cmd_type:%d	
+1e84c	1e84c	INFO:hdvt_wlm 0984 register resp handle failed: %d	0001e7da:-,0001e7da:-,
+1e93f	1e93f	 ERROR:Overlap with %s: 0x%p, 0x%p	
+1eade	1eade	 hhb`h	
+1eb5a	1eb5a	*x=h`	
+1ebbc	1ebbc	INFO:special app recv 0x0101 with bad checksum or len %d	
+1ebf8	1ebf8	INFO:0101 special app shutter	
+1ec18	1ec18	INFO:0101 special app record	
+1ec40	1ec40	INFO:request i frame: %d. from hostid:0x%02x	
+1ecbf	1ecbf	")F0F	
+1ecd4	1ecd4	<")F0F	
+1ecdf	1ecdf	")F0F	
+1ecf5	1ecf5	")F0F	
+1ed24	1ed24	INFO:hg connect drone type:%d	
+1ee4b	1ee4b	 INFO:to ringbuffer, hg recv 0x0af0 count:%d msg len:%d	
+1eee1	1eee1	" F)F	
+1ef54	1ef54	QFHF*]	0001ef7a:0001ef30,0001ef7a:0001ef30,
+1ef97	1ef97	#5h/I	
+1efad	1efad	"QFHF	
+1f017	1f017	 INFO:double_control_authorith_push: send to 0x%x result %d	
+1f05c	1f05c	INFO:double_control_authorith_push: send to 0x0a00 result %d	0001efbe:0001ef30,0001efbe:0001ef30,
+1f09c	1f09c	INFO:double_control_authorith_push parse fail	0001efda:0001ef30,0001efda:0001ef30,
+1f0cc	1f0cc	INFO:set fly auth now:%d old:%d	0001eff4:0001ef30,0001eff4:0001ef30,
+1f168	1f168	ERROR:ext_fc push msg len unexpect:%d	
+1f190	1f190	ERROR:hg_ext_fc_push_imu_data: SDR_AP_CMD_PUSH_FC_OSD failed	
+1f1d0	1f1d0	<SDRAP>[T=EXT_FC]pitch=%d roll=%d yaw=%d 	
+1f2e9	1f2e9	 8ppx@	
+1f344	1f344	WARNING:hg gfsk local:%d msg:%d	0001f280:0001f20c,0001f280:0001f20c,
+1f368	1f368	WARNING:hg gfsk local check loop cmd:%d	0001f2b8:0001f20c,0001f2b8:0001f20c,
+1f394	1f394	WARNING:hg gfsk remote unknow id:%d	0001f2e4:0001f20c,0001f2e4:0001f20c,
+1f3bc	1f3bc	WARNING:hg gfsk remote:%d msg:%d	0001f30a:0001f20c,0001f30a:0001f20c,
+1f4a5	1f4a5	h+FjF	
+1f4c4	1f4c4	ERROR:hg gfsk msg body too len:%d	0001f40a:0001f3ec,0001f40a:0001f3ec,
+1f4eb	1f4eb	 ERROR:hg gfsk module not init	
+1f50f	1f50f	 INFO:hg gfsk uart send_len:%d	
+1f539	1f539	FU lF	
+1f617	1f617	H0DC\	
+1f63b	1f63b	 ERROR:hg gfsk invalid stick delay stat org:%d cur:%d	
+1f731	1f731	ISF"F	
+1f764	1f764	WARNING:stick monitor not find mcu node	0001f6a2:0001f67c,0001f6a2:0001f67c,
+1f83c	1f83c	ERROR:hg gfsk already start	0001f7b4:0001f798,0001f7b4:0001f798,
+1f860	1f860	HG GFSK UART READ	0001f7d0:0001f798,0001f7d0:0001f798,
+1f878	1f878	ERROR:hg gfsk create task failed!!!	0001f7fe:0001f798,0001f7fe:0001f798,
+1f8a0	1f8a0	ERROR:hg gfsk open uart4 fail	0001f81a:0001f798,0001f81a:0001f798,
+1f8c4	1f8c4	INFO:hg gfsk start ok	0001f822:0001f798,0001f822:0001f798,
+1f975	1f975	 3F-h	
+1fbc8	1fbc8	%aea%	
+1fca7	1fca7	G&!(F	
+1fcf4	1fcf4	INFO:hg gfsk start read data	0001f902:0001f8e0,0001f902:0001f8e0,
+1fd1c	1fd1c	ERROR:hg gfsk msg fail ret:%d o:%d d:%d h:%d	0001f96e:-,0001f96e:-,
+1fd4c	1fd4c	ERROR:hg gfsk unknow cmd_id:%d len:%d	0001f9b6:-,0001f9b6:-,
+1fd74	1fd74	ERROR:hg gfsk send 0x0102 fail:%d cout:%d	0001f9fa:-,0001f9fa:-,
+1fda8	1fda8	ERROR:hg gfsk stat recv:%d handle:%d succ:%d fail:%d call:%d	0001fba6:-,0001fba6:-,
+1fde8	1fde8	ERROR:hg gfsk stat cfg ack:%d	
+1fe08	1fe08	ERROR:stick monitor delay:%d min:%d ave:%d max:%d 	0001fc32:-,0001fc32:-,
+1fe43	1fe43	 ERROR:stick monitor delay:%d %s:%d %s:%d %s:%d	
+1fe7b	1fe7b	 ERROR:stick monitor total:%d 0:%d 5:%d 2:%d 7:%d	
+1fed5	1fed5	&gIXFgM	
+1ff07	1ff07	  p+h	
+1ff68	1ff68	BI&"`	
+20056	20056	.h;F"x	
+2007c	2007c	ERROR:hg gfsk test not support cmd:%d	0001ff0e:0001feb4,0001ff0e:0001feb4,
+200a4	200a4	ERROR:hg gfsk test sub_cmd:%d fail result:%d	0001ff32:0001feb4,0001ff32:0001feb4,
+200d4	200d4	ERROR:hg gfsk test not init	0001ff5e:0001feb4,0001ff88:0001feb4,0001ff5e:0001feb4,0001ff88:0001feb4,
+200f7	200f7	 ERROR:hg gfsk test send gpio fail	
+2011c	2011c	ERROR:hg gfsk test send gpio success	0001ffd4:0001feb4,0001ffd4:0001feb4,
+20144	20144	ERROR:hg gfsk test heatchase gpio fail	0002003a:0001feb4,0002003a:0001feb4,
+20170	20170	ERROR:hg gfsk test heatchase gpio success	0002003e:0001feb4,0002003e:0001feb4,
+2019c	2019c	WARNING:hg heat chase io test result:%d cout:%d	00020054:0001feb4,00020054:0001feb4,
+201d0	201d0	INFO:hg gfsk test sub_cmd:%d success	0002006a:0001feb4,0002006a:0001feb4,
+20233	20233	#)F0F	
+20240	20240	INFO:signal_quality_rpt length %d error	00020212:000201f8,00020212:000201f8,
+202a8	202a8	INFO:hg hms, remote_control_packet is lost %u.	
+20304	20304	INFO:hg hms, wireless disconnected.	
+20364	20364	INFO:hg hms, uav signal interfere.	
+2038c	2038c	INFO:hg hms, uav singal interfere skip.	
+203ec	203ec	INFO:hg hms, uav signal weak.	000203d4:000203b8,000203d4:000203b8,
+2040c	2040c	INFO:hg hms, uav singal weak skip.	000203e0:000203b8,000203e0:000203b8,
+20484	20484	INFO:%s, get dual ctrl auth success	
+204ac	204ac	INFO:%s, get dual ctrl auth retry timeout	
+20520	20520	INFO:get_gnd_sbrkey failed	000204f4:000204d8,000204f4:000204d8,
+20540	20540	INFO:send cp cmd: gnd sbrkey-ind	00020502:000204d8,00020502:000204d8,
+205fc	205fc	INFO:get_gnd_skey type illegal	00020586:00020564,00020586:00020564,
+20620	20620	INFO:get_gnd_skey failed	000205b2:00020564,000205b2:00020564,
+20640	20640	INFO:send cp cmd: gnd skey-ind	000205ca:00020564,000205ca:00020564,
+206f1	206f1	F x2FAF@	
+2071b	2071b	 INFO:[HIGH_TRA]put interval less than 1ms!	
+20794	20794	ERROR:%s error!	00020766:-,00020766:-,
+20848	20848	(h``(y rhy	0002081a:000207b8,00020832:000207b8,0002081a:000207b8,00020832:000207b8,
+2085f	2085f	riy8Far!F	
+208c3	208c3	 INFO:no list for free!!!	
+2092d	2092d	F(`h`	
+20935	20935	`8axa	
+2099c	2099c	INFO:hms list init ok cnt:%d	0002096e:00020918,0002096e:00020918,
+209bc	209bc	INFO:memory request failed	00020982:00020918,00020982:00020918,
+20a19	20a19	 #x6h*x	
+20a48	20a48	INFO:hms recv sub cmd %d from 0x%02x%02x	
+20a81	20a81	!AppG	
+20ab4	20ab4	INFO:err list init failed	
+20d00	20d00	hms err list	00020cf4:00020cf0,00020cf4:00020cf0,
+20d8f	20d8f	 INFO:idx %d id %d index %d	
+20e2b	20e2b	rHy`r	
+20e99	20e99	 ``%s!Fxh@h	
+20eb2	20eb2	xh!F@h 	
+20f3c	20f3c	!Fxh@h	
+20f9b	20f9b	G)F F	
+20fc0	20fc0	INFO:Invalid ep0 maxpacket: %d	
+20fe4	20fe4	INFO:Using ep0 maxpacket: %d	
+21008	21008	INFO:%s %d retval=%d enable device fail	
+21034	21034	INFO:set config #%d	
+2104c	2104c	INFO:can't set config #%d, error %d	
+210e2	210e2	#K9hHs	
+21221	21221	$;H3h;	
+2122f	2122f	G8h!F	
+21243	21243	G9hH{	
+21267	21267	G8hA{	
+212c8	212c8	INFO:connect change status:0x%x	
+212ec	212ec	INFO:connect, try to reset	
+21314	21314	INFO:USB device enable ok, Speed:%s	
+2133c	2133c	INFO:enum failed:%d	
+21354	21354	INFO:enable fail	
+21368	21368	INFO:USB: 	
+21374	21374	ENABLE_FAILED	
+21384	21384	INFO:disconnect	
+21398	21398	INFO:USB: 	
+213a4	213a4	DISCONNECTED	
+213b4	213b4	INFO:thread_run exit %d	
+21423	21423	"!F@F	
+21433	21433	"!F@F	
+21450	21450	INFO:param factory reset req %08x	
+21474	21474	INFO:param factory reset fail step %d, ret = %d	
+214d2	214d2	(zu"9F	000214c0:000214a8,000214c0:000214a8,
+214f8	214f8	INFO:get_uav_sbrkey failed, ret: %d	000214c2:000214a8,000214c2:000214a8,
+21520	21520	INFO:send cp cmd: uav sbrkey-ind index %d, ret: %d	000214e4:000214a8,000214e4:000214a8,
+215e4	215e4	INFO:get_uav_skey type illegal	0002157a:00021558,0002157a:00021558,
+21608	21608	INFO:get_uav_skey failed	000215a0:00021558,000215a0:00021558,
+21628	21628	INFO:send cp cmd: uav skey-ind	000215b8:00021558,000215b8:00021558,
+21750	21750	INFO:pwr init result: %d	0002173e:0002172c,0002173e:0002172c,
+21794	21794	INFO:add SYS_ERROR_STACK check fail, ret=%d.	
+218bf	218bf	%%``h	
+218d9	218d9	F !hF	
+2191f	2191f	#`hiF	
+2193f	2193f	h("hF	
+21974	21974	ipccont open failed ! ret %d	0002195c:00021938,0002195c:00021938,
+219a6	219a6	&zez h 	
+219ae	219ae	jF1F F	
+21adf	21adf	yAu!z	
+21b09	21b09	Id9Ab	
+21c88	21c88	$ PFQqZ	
+21cae	21cae	$ i}QtP	
+21d6e	21d6e	!I("hF 1	
+21e09	21e09	F9Fhj	
+22070	22070	INFO:all ipc service is closed.	
+22094	22094	INFO:auto reset bypass!!	
+220b0	220b0	INFO:halt cp	
+220c0	220c0	INFO:ipc service restart as low power	
+220e8	220e8	INFO:release cp	
+220fc	220fc	INFO:all ipc service is restarted.	
+22124	22124	INFO:ipc 15s timeout, set cp: 0x%x	
+22232	22232	'!``(F	
+2226f	2226f	 INFO:get ping> seq:%d, send_back: %d, time: %dms	
+22300	22300	ERROR:load amt err.	000222d6:-,000222d6:-,
+22318	22318	ERROR:reinit pwr err.	000222e4:-,000222e4:-,
+22330	22330	ERROR:load rf_nvram err.	000222f2:-,000222f2:-,
+223c4	223c4	iF s F	
+22448	22448	iF`s 	
+22480	22480	&F!FhF	
+22556	22556	 h2FIF	
+22565	22565	`!F(h	
+225a9	225a9	F !hF	
+225f5	225f5	# iiF	
+22623	22623	h("hF	
+22658	22658	ipcv1 open failed ! ret %d	00022640:0002261c,00022640:0002261c,
+22693	22693	}%~ h 	
+2269a	2269a	jFIF F	
+22735	22735	y(Fby	
+2280d	2280d	 #F1F	
+22828	22828	Wireless	0002281e:00022834,0002281e:00022834,
+2284e	2284e	*F#F9F0F	000228a6:00022834,000228b0:00022834,000228b6:00022834,000228a6:00022834,000228b0:00022834,000228b6:00022834,
+22860	22860	#F9F0F	
+228b8	228b8	Wireless	0002285e:00022834,0002285e:00022834,
+228ff	228ff	  aiF`a	
+22a3b	22a3b	 jF!y	
+22a48	22a48	$1YXB	
+22a61	22a61	P`jiF	
+22abc	22abc	 { &X	
+22b18	22b18	$1ZP@	
+22d3b	22d3b	a jU"2p	
+22d43	22d43	"rpA"	
+22e07	22e07	L$hHC	
+22e40	22e40	ERROR:iperf send: %d K/s, topoid biamap: 0x%x	
+22f79	22f79	I("hF	
+22fa1	22fa1	 iF q F	
+23043	23043	 ERROR:iperf receive: %d K/s	
+231b2	231b2	zqMCh	
+23212	23212	zqMCp	
+232cc	232cc	INFO:autotest cmd %#x isn't in list	000232c2:0002329c,000232c2:0002329c,
+23360	23360	INFO:hdvt_topo cp report topo_info change, line:%d	00023352:000232f8,00023352:000232f8,
+233e9	233e9	()F F	
+23475	23475	 jF!F	
+2351c	2351c	3F:F!F	000234fa:000234b0,0002353c:000234b0,000234fa:000234b0,0002353c:000234b0,
+23658	23658	ERROR:Fail to create queue!	00023642:000235bc,00023642:000235bc,
+236c8	236c8	jFAF8F	
+236fb	236fb	FAF8F	
+23741	23741	#jF9F(F	
+23781	23781	F9F(F	
+238d3	238d3	h2F F	
+239a7	239a7	!jF8F	
+23b5c	23b5c	ERROR:Fail to create task!	00023b2a:00023a14,00023b2a:00023a14,
+23bef	23bef	 ERROR:Task still alive after self-exitting!	
+23c24	23c24	../../rtos/kernel/kal/freertos/kal_task.c	
+23da9	23da9	F$!hF	
+23dbd	23dbd	#2FiF	
+23f5c	23f5c	ERROR:%s: task can only be joined by others!	00023e70:00023e3c,00023e70:00023e3c,
+23f8c	23f8c	ERROR:%s: current task has already joined to %s!	00023e8a:00023e3c,00023e8a:00023e3c,
+23fc0	23fc0	ERROR:%s: target task has already joined by %s!	00023ea2:00023e3c,00023ea2:00023e3c,
+23ff0	23ff0	ERROR:%s: target task is detached!	00023eb8:00023e3c,00023eb8:00023e3c,
+24017	24017	 ERROR:%s fail to wait join sema when joining %s! ret %d	
+24054	24054	ERROR:%s fail to wait del sema when joining %s! ret %d	00023f24:00023e3c,00023f24:00023e3c,
+2409b	2409b	I("hF	
+24175	24175	GpGERROR:Invaild timer handle input !	
+2423f	2423f	GEF F	
+24254	24254	ERROR:Fail to create kal timer <%s> !	00024238:000241a0,00024238:000241a0,
+24303	24303	 pGHhpG	
+243e5	243e5	"Kh1F	
+2441d	2441d	h*FAFCh0F	
+2445a	2445a	2F9F F	
+2446d	2446d	hKh1F	
+24479	24479	"1F F	
+24510	24510	ERROR:Registering heap %s failed!	000244ec:000244a8,000244ec:000244a8,
+245ea	245ea	*F1F8F	000245e2:000245c6,000245e2:000245c6,
+24628	24628	*F1F8F	00024620:00024604,00024620:00024604,
+24666	24666	*F1F8F	0002465e:00024642,0002465e:00024642,
+246a4	246a4	*F1F8F	0002469c:00024680,0002469c:00024680,
+246f8	246f8	leaf_dev_update_sdr_secu_info	000246cc:-,000246cc:-,
+2478f	2478f	@2I+h	
+247d3	247d3	 INFO:link_route_add input err!  max(%u) <= extern_used(%u)!	
+24818	24818	INFO:%s not init.	00024756:00024718,00024756:00024718,
+2482c	2482c	INFO:lib_route_add input err! table(0x%p)!	00024760:00024718,00024760:00024718,
+248cc	248cc	INFO:ERR!unsupport re-initial	00024882:00024860,00024882:00024860,
+248ef	248ef	 INFO:lib_route_init ok	
+249b0	249b0	INFO:%s not init.	0002492c:0002490c,0002492c:0002490c,
+249c4	249c4	INFO:lib_route_modify input err! table(0x%p)!	00024936:0002490c,00024936:0002490c,
+249f7	249f7	 INFO:lib_route_modify max(%u) <= extern_used(%u)!	
+24a8f	24a8f	L <`i	
+24ac8	24ac8	INFO:%s not init.	00024a6a:00024a30,00024a6a:00024a30,
+24af1	24af1	FOF@F	
+24b84	24b84	INFO:[ERROR]: link obj alloc failed, alloc_num: %d!	00024afc:00024ae0,00024afc:00024ae0,
+24bbf	24bbf	 INFO:link_obj_alloc failed!!!	
+24be0	24be0	INFO:link_obj_init error_no(0x%x)	00024b3e:00024ae0,00024b3e:00024ae0,
+24c04	24c04	INFO:link_init <%d> %s, ret(0x%x)	00024b60:00024ae0,00024b60:00024ae0,
+24cb8	24cb8	INFO:link_host_init device_register ret(0x%x)	00024c84:00024c28,00024c84:00024c28,
+24ce8	24ce8	INFO:link_host_init 0x%.8x ok.	00024c92:00024c28,00024c92:00024c28,
+24ed8	24ed8	=F?hME	
+24ef7	24ef7	I2F$h	
+24f33	24f33	4)F0F	
+24ffa	24ffa	SF:F@	
+250e2	250e2	)c!yAr)h`y	
+25112	25112	"x=h`	
+25127	25127	Gay y	
+25160	25160	ERROR:pro_data alloc fail! %x->%x %x %x	0002510a:00025088,0002510a:00025088,
+2518c	2518c	ERROR:no client! %x->%x %x %x	00025132:00025088,00025132:00025088,
+251b9	251b9	pQxAp	
+25260	25260	INFO:cmd_set = %d, cmd_id = %d	
+252cb	252cb	N!hpx	
+252eb	252eb	 p`(F	
+252f8	252f8	INFO:lib_route_init ret(0x%x)	00025298:00025284,00025298:00025284,
+25318	25318	INFO:link_host_init  link_add_one ret(0x%x)	000252bc:00025284,000252bc:00025284,
+25399	25399	I*F$h	
+25501	25501	51F@F	
+25524	25524	 r8h `	
+255e1	255e1	4)F8F	
+25694	25694	../../rtos/components/link/link_hal_core/link_hal.c	
+25830	25830	INFO:[%s]tx_error:%d	000257fc:00025754,000257fc:00025754,
+258a5	258a5	z3F:F	
+258f6	258f6	bFAF F	
+25915	25915	!CF2F	
+259f9	259f9	G2F F4#	
+25a45	25a45	p@xHppG	
+25a9f	25a9f	 INFO:link_recv_func_alloc failed!!!	
+25b04	25b04	INFO:[%s] setup send entry failed	00025ae4:00025acc,00025ae4:00025acc,
+25b41	25b41	hOFMFy	
+25c1f	25c1f	4AFPF	
+25c4c	25c4c	Op.[config]	
+25c68	25c68	Op.uint32_t	
+25c74	25c74	%s_tx_bytes	
+25c80	25c80	Op.uint32_t	
+25c8c	25c8c	%s_rx_bytes	
+25c98	25c98	Op.uint16_t	
+25ca4	25ca4	%s_tx_packets	
+25cb4	25cb4	Op.uint16_t	
+25cc0	25cc0	%s_rx_packets	
+25cd0	25cd0	Op.uint16_t	
+25cdc	25cdc	%s_tx_errors	
+25cec	25cec	Op.uint16_t	
+25cf8	25cf8	%s_rx_erros	
+25d04	25d04	Op.uint16_t	
+25d10	25d10	%s_recv_route	
+25d20	25d20	Op.uint16_t	
+25d2c	25d2c	%s_send_route	
+25de5	25de5	!+F2F F	
+25df1	25df1	GCF*F#	
+25e04	25e04	2F!F8F	
+25e85	25e85	G`y!y	
+25eb0	25eb0	INFO:link discard pack when send, reason:%d	00025e7c:00025e64,00025e7c:00025e64,
+25f63	25f63	`@`pG	
+25fa1	25fa1	`@`pG	
+25fc5	25fc5	G"F)F0F	
+25fd4	25fd4	ERROR:load ap2lk share info...	00025fc0:00025fb4,00025fc0:00025fb4,
+2605b	2605b	 SBHJERROR:load ap2lk share info in ext ret %d, set default value	
+26134	26134	ERROR:cmd code is not support: %d	000260f2:000260a4,000260f2:000260a4,
+26158	26158	INFO:load amt result: %d	0002611c:000260a4,0002611c:000260a4,
+261bc	261bc	ERROR:load amt err.	00026182:00026174,00026182:00026174,
+261d4	261d4	ERROR:reinit pwr err.	00026196:00026174,00026196:00026174,
+261ec	261ec	ERROR:load rf_nvram err.	000261ac:00026174,000261ac:00026174,
+2620e	2620e	"L"I h	
+2629b	2629b	aSBHJERROR:load key error: %d	
+262fb	262fb	 INFO:load pwr info device_type:(%d) result: %d	
+2635c	2635c	INFO:load rf_nvram result: %d	0002634c:00026334,0002634c:00026334,
+26391	26391	G!F2F+F	
+263a4	263a4	ERROR:load share info...	0002638c:00026380,0002638c:00026380,
+26415	26415	1 b0h	
+26479	26479	J6hch	
+264cc	264cc	INFO:[LOCAL_CMD]%s, cur->timeout: %d, req_cmd_id: 0x%x	00026470:-,00026470:-,
+26584	26584	INFO:[LOCAL_CMD]%s find fail, cmdid: 0x%0x	00026562:0002650c,00026562:0002650c,
+265b8	265b8	<SDRAP>[T=EVENT]LOCAL_CMD="find cmdid: 0x%0x fail" 	
+26653	26653	 INFO:[LOCAL_CMD][capture][RX]local cmd: 0x%04x	
+2668c	2668c	<SDRAP>[T=EVENT]LOCAL_CMD="[LOCAL_CMD][capture][RX]: 0x%04x" 	
+26727	26727	fffffff	
+267ad	267ad	Ho"1F	
+267cf	267cf	"1Fo0	
+26839	26839	H"#1h	
+26875	26875	H&"1F/8	
+2689b	2689b	h8b6#	
+2692e	2692e	WHu#1h	000267e4:000266cc,000267e4:000266cc,
+2695a	2695a	NHa"1Fa8	00026852:000266cc,00026852:000266cc,
+26990	26990	?HI"1F	00026774:000266cc,00026774:000266cc,
+26a7f	26a7f	 SF$h	
+26a97	26a97	 INFO:[local_cmd] error:%d cmd:%x length:%u	
+26afd	26afd	ghljFIF	
+26b98	26b98	INFO:[LOCAL_CMD]%s done	
+26bbd	26bbd	I("hF	
+26c34	26c34	INFO:[LOCAL_CMD]%s init fail	
+26c54	26c54	INFO:[LOCAL_CMD]%s done	
+26cc5	26cc5	z ph{	
+26ce8	26ce8	topo_local_update	00026c78:00026c70,00026c78:00026c70,
+26d50	26d50	(`AiQ	
+26d6f	26d6f	hAy F	
+26d9f	26d9f	 ERROR:local_queue_init ptr is null	
+26e78	26e78	<SDRAP>[T=TEMPERATURE]PA0=%u PA1=%u PA2=%u PA3=%u 	
+26eb9	26eb9	F7O,F	
+26f07	26f07	F*F!F0F	
+26fa0	26fa0	INFO:[log_svc] mem alloc fail	
+26fc4	26fc4	INFO:[log_svc] tx fail, size:%u	
+27001	27001	H:F!F	
+27109	27109	H@8AlA	
+27124	27124	INFO:[log_svc] sync_sem create error!	00027076:00027040,00027076:00027040,
+2714f	2714f	 INFO:[log_svc] lock_sem create error!	
+27178	27178	INFO:[log_svc] task create error!	000270aa:00027040,000270aa:00027040,
+271a8	271a8	INFO:[log_svc] pool init fail	000270e8:00027040,000270e8:00027040,
+271c8	271c8	INFO:[log_svc] device open fail	000270f6:00027040,000270f6:00027040,
+271ec	271ec	INFO:[log_svc] init done	00027104:00027040,00027104:00027040,
+2724d	2724d	IIhHC@	
+27357	27357	 #zbx	
+27373	27373	 #zbx	
+273f8	273f8	INFO:Usage: lsusb [options]...	
+2741c	2741c	INFO:List USB devices	
+27434	27434	INFO:  -v, --verbose	
+2744c	2744c	INFO:      Increase verbosity (show descriptors)	
+27480	27480	INFO:  -t, --tree	
+27494	27494	INFO:      Dump the physical USB device hierachy as a tree	
+274d4	274d4	INFO:  -V, --version	
+274ec	274ec	INFO:      Show version of program	
+27514	27514	INFO:  -h, --help	
+27528	27528	INFO:      Show usage and help	
+27557	27557	 INFO:/: Hub %02u, ports=%u, is roothub	
+27584	27584	INFO:/: Hub %02u, ports=%u, mounted on Hub %02u:Port %u	
+275c4	275c4	INFO:    |__Port %u,Port addr:0x%02x,If %u, Speed:%s	
+27600	27600	INFO:Hub %02u,Port %u,Port addr:0x%02x,VID:PID 0x%04x:0x%04x	
+27685	27685	  vU `vHF	
+276b0	276b0	ERROR:mac_phy_get timeout!	000276a4:00027640,000276a4:00027640,
+27728	27728	Machine "%s" detect!	000276ec:000276d4,000276ec:000276d4,
+2775b	2775b	Id"hF	
+2778c	2778c	soft timer	00027768:00027744,00027768:00027744,
+277bd	277bd	x q(z`qhz	
+27812	27812	0`)`p	00027802:000277ec,00027802:000277ec,
+27848	27848	INFO:Data is short logic package! %d	00027834:00027818,00027834:00027818,
+27924	27924	80aI 9	
+27931	27931	`shK`	
+27960	27960	RH9F 8	00027a5e:00027874,00027a5e:00027874,
+27a2b	27a2b	`NhV`	
+27aaf	27aaf	 INFO:RS: route switch failed, resume normal rti now!	
+27b5e	27b5e	 a`i@	
+27bb6	27bb6	5FEE.h	
+27bcc	27bcc	 a`i@	
+27cb2	27cb2	BFYF8F	
+27d58	27d58	!F:Fd	
+27e0c	27e0c	ERROR:board_initialize fail %d	00027d7a:00027d6c,00027d7a:00027d6c,
+27e30	27e30	INFO:board_initialize success	00027d84:00027d6c,00027d84:00027d6c,
+27e50	27e50	ERROR:protocol_entry_init fail %d	
+27e74	27e74	INFO:protocol_entry_init success	
+27e98	27e98	ERROR:hdvt_hms_init fail %d	
+27eb8	27eb8	INFO:hdvt_hms_init success	
+27ed8	27ed8	ERROR:hg_gfsk_task_start fail %d	
+27efc	27efc	INFO:hg_gfsk_task_start success	
+27f20	27f20	INFO:production security enable!!!	
+27f48	27f48	INFO:enter main loop:>>>>>>>>>>>>>>	
+27f74	27f74	ERROR:init failed: %d	00027df8:-,00027df8:-,
+2802f	2802f	b c`c	
+280f4	280f4	BF9FHF	00028116:000280c0,00028116:000280c0,
+281c3	281c3	FEb(F	
+281eb	281eb	j a z@	
+2827f	2827f	whF9F	
+2828d	2828d	 :FiF	
+28428	28428	^@@^%s	000283ce:00028258,000283ce:00028258,
+28473	28473	L(4`i 	
+284ac	284ac	DEBUG:Class request: bRequest 0x%02x intf_num %d	000284a2:00028498,000284a2:00028498,
+284fb	284fb	%%s`h	
+28514	28514	DEBUG:%s	000284f2:000284e4,000284f2:000284e4,
+28537	28537	hEw`i	
+28550	28550	DEBUG:mfi_enable 	00028546:00028524,00028546:00028524,
+28610	28610	DEBUG:%s USBD_EVENT_ERROR	000285b6:-,000285b6:-,
+2862c	2862c	DEBUG:%s USBD_EVENT_SOF	000285c4:-,000285c4:-,
+28648	28648	DEBUG:%s USBD_EVENT_DISCONNECTED	000285ca:-,000285ca:-,
+2866c	2866c	DEBUG:%s USBD_EVENT_RESUME	000285d6:-,000285d6:-,
+2868c	2868c	ERROR:%s USBD_EVENT_UNKNOWN %d 	000285f0:-,000285f0:-,
+286b0	286b0	ERROR:%s USBD_EVENT_UNKNOWN %d	000285fe:-,000285fe:-,
+28720	28720	WARNING:%s	
+28757	28757	T>hCFA	
+287cc	287cc	DEBUG:%s udc_id:%d eps_in:0x%p eps_out:0x%p	00028766:00028738,00028766:00028738,
+28803	28803	 ERROR:iap2 data->in alloc error	
+28824	28824	ERROR:iap2 data out alloc error	000287ba:00028738,000287ba:00028738,
+288c4	288c4	WARNING:%s intf:%d alt:%d	00028866:-,00028866:-,
+288eb	288eb	 DEBUG:%s	
+288f8	288f8	ERROR:err intf id	
+2892b	2892b	T>hCFA	
+289a0	289a0	DEBUG:%s udc_id:%d eps_in:0x%p eps_out:0x%p	0002893a:0002890c,0002893a:0002890c,
+289d7	289d7	 ERROR:mfi nt data->in alloc error	
+289fc	289fc	ERROR:nt data->out alloc error	0002898e:0002890c,0002898e:0002890c,
+28a80	28a80	WARNING:%s	00028a46:-,00028a46:-,
+28abf	28abf	%%s`hEw	
+28b00	28b00	WARNING:%s	00028a9c:00028a98,00028a9c:00028a98,
+28b17	28b17	 INFO:%s done	
+28cc2	28cc2	9@1CAc	
+28dda	28dda	9@1CAc	
+28e32	28e32	&F%FO	
+28ec3	28ec3	#.J/H	
+28ee4	28ee4	ERROR:temp adc request failed:ret=%d,channel=%d	00028e4e:00028e24,00028e4e:00028e24,
+28f18	28f18	ERROR:analog adc request failed:ret=%d,channel=%d	00028e7e:00028e24,00028e7e:00028e24,
+28f4c	28f4c	ERROR:vol adc request failed:ret=%d,channel=%d	00028eb0:00028e24,00028eb0:00028e24,
+28fe6	28fe6	8F9F`C	
+29043	29043	 cpu_usage_timer	
+290ab	290ab	p`yPp	
+290d8	290d8	ERROR:abl_nego 5141 pack_ability_as_tlv fail %d %d	000290c4:0002909c,000290c4:0002909c,
+29134	29134	*H*F `	
+29142	29142	`yIFf	
+2915d	2915d	!CF"F@l	
+29195	29195	 <hCF	
+291fb	291fb	 INFO:[LOCAL_CMD][capture][TX]local cmd: 0x%04x	
+29230	29230	<SDRAP>[T=EVENT]LOCAL_CMD="[LOCAL_CMD][capture][TX]: 0x%04x" 	
+29285	29285	F3F:F F	
+292a7	292a7	!jF@h	
+292b0	292b0	3F:FiF F	
+292e3	292e3	FU  p	
+2931f	2931f	 &r*F`r	
+293c0	293c0	ERROR:abl_nego 5141 pack wlm comp fail %d %d	
+29405	29405	""b)F Fbb	
+2943c	2943c	 "!F@F	
+2948f	2948f	"iF(F	
+294bf	294bf	"iF0F	
+29543	29543	FH! F	
+2968b	2968b	 PB*D-	
+296c1	296c1	B8F"F	
+296cc	296cc	2F!F8F	000296c6:00029690,000296c6:00029690,
+2970b	2970b	 PB*D-	
+29794	29794	PB``_	
+2985d	2985d	#;p{`s|	
+298e0	298e0	INFO:double_control_authorith_push unexpect id:%#x	00029834:00029820,00029834:00029820,
+29918	29918	INFO:double_control_authorith_push unexpect msg len:%#x	0002983e:00029820,0002983e:00029820,
+299e8	299e8	ERROR:invalid device bLength 0x%02x	0002996c:0002995c,0002996c:0002995c,
+29a10	29a10	ERROR:unexpected descriptor 0x%02x	0002997e:0002995c,0002997e:0002995c,
+29a38	29a38	INFO:Hub Descriptor:	0002998a:0002995c,0002998a:0002995c,
+29a50	29a50	INFO:bLength: 0x%02x             	
+29a74	29a74	INFO:bDescriptorType: 0x%02x     	
+29a98	29a98	INFO:bNbrPorts: 0x%02x           	
+29abc	29abc	INFO:wHubCharacteristics: 0x%04x 	
+29ae0	29ae0	INFO:bPwrOn2PwrGood: 0x%02x      	
+29b04	29b04	INFO:bHubContrCurrent: 0x%02x    	
+29b28	29b28	INFO:DeviceRemovable: 0x%02x     	
+29b4c	29b4c	INFO:PortPwrCtrlMask: 0x%02x     	
+29b88	29b88	'q(x0p	
+29ba6	29ba6	'qhxpp	
+29c04	29c04	topo_peer_update	00029b7a:00029b70,00029b7a:00029b70,
+29c96	29c96	@#"F0F	
+29dc8	29dc8	KF!F0F	
+29e44	29e44	INFO:WARN urb submitted to disabled ep	00029d7e:00029d58,00029d7e:00029d58,
+29e70	29e70	INFO:WARN waiting for error on ep to be cleared	00029d8a:00029d58,00029d8a:00029d58,
+29ea4	29ea4	INFO:ERROR unknown endpoint state for ep	00029d92:00029d58,00029d92:00029d58,
+29ed0	29ed0	INFO:Do not support expand command ring	00029dc2:00029d58,00029dc2:00029d58,
+29efc	29efc	INFO:Ring expansion failed	00029dd6:00029d58,00029dd6:00029d58,
+29f39	29f39	FJFQF(F	
+29f4a	29f4a	[F x)F	
+29fa5	29fa5	F)FhF	
+29fae	29fae	3F:F)FhF	
+2a038	2a038	version: v%d.%d.%d.%d	00029ff8:00029fd4,00029ff8:00029fd4,
+2a054	2a054	lib    name: %s	
+2a068	2a068	commit hash: %s	
+2a07c	2a07c	commit time: %s	
+2a090	2a090	build  time: %s	
+2a12c	2a12c	INFO:link init done	
+2a148	2a148	ERROR:sys service init failed.	
+2a16c	2a16c	INFO:v1 client init done	
+2a188	2a188	ERROR:hdvt service init failed.	
+2a1ac	2a1ac	INFO:hdvt client init done	
+2a1cc	2a1cc	ERROR:storage ext init failed.	
+2a1f0	2a1f0	INFO:security init done	
+2a239	2a239	I*hHh	
+2a24b	2a24b	2Z`*h	
+2a2a5	2a2a5	`0h4O	
+2a313	2a313	d k2i	
+2a49c	2a49c	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0002a480:0002a464,0002a480:0002a464,
+2a5fb	2a5fb	bJFQF	
+2a618	2a618	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0002a5a6:0002a570,0002a5d8:0002a570,0002a5a6:0002a570,0002a5d8:0002a570,
+2a69c	2a69c	../../rtos/kernel/native_os/freertos_mit/Source/timers.c	0002a668:0002a650,0002a668:0002a650,
+2a748	2a748	*F1F F	
+2a85b	2a85b	 ../../rtos/kernel/native_os/freertos_mit/Source/timers.c	
+2a919	2a919	i#F2F	
+2a97b	2a97b	 0` F	
+2aafe	2aafe	-H"F@h	
+2ab31	2ab31	#iF2F	
+2ab9a	2ab9a	;FBF$h	
+2abb7	2abb7	 INFO:read offset: %x, length: %x	
+2abe0	2abe0	WARNING:push data error! retry:%u	
+2ac04	2ac04	INFO:send cycle: %d, %x	
+2acdd	2acdd	xbh<h	
+2ad48	2ad48	INFO: push_local_wlm_dev_id in now ~~	0002ac6c:0002ac60,0002ac6c:0002ac60,
+2ad74	2ad74	INFO:push wlm_local_dev_id = 0x%x, role=%d, conn=%d	
+2adac	2adac	INFO:push wlm_local_dev_id send to [0x%x, 0x%x] faield %d	
+2adec	2adec	ERROR:push_local_wlm_dev_id alloc mem error	
+2ae1c	2ae1c	INFO:push wlm_local_dev_id send to [0x%x, 0x%x] ok %d	
+2ae7d	2ae7d	I&"hF	
+2afa3	2afa3	`(h<!	
+2afc8	2afc8	INFO:push temp to 0x%x, data size:%d ret:%d	0002afba:0002aeb8,0002afba:0002aeb8,
+2b017	2b017	!:F F	
+2b0f3	2b0f3	`;FBF)F0F	
+2b169	2b169	 cx"x	
+2b268	2b268	INFO:ERR: No room for command on command ring	0002b224:0002b1e4,0002b224:0002b1e4,
+2b2d2	2b2d2	0D `(h	
+2b35e	2b35e	%F@F*F	
+2b3a1	2b3a1	DAb h	
+2b3f8	2b3f8	2F)F F	
+2b404	2b404	*F9F F	
+2b4fa	2b4fa	(h!F0`hhp`	
+2b515	2b515	H2FAF	
+2b558	2b558	ERROR:offest len %d %d	0002b4ba:0002b4a4,0002b4ba:0002b4a4,
+2b57c	2b57c	ERROR:read_share_img_for_cp fail %d	
+2b5a4	2b5a4	ERROR:read_share_img_for_cp alloc fail	
+2b6cc	2b6cc	ERROR:abl_nego 5141 gnd update uav nogo result fail :%d	
+2b81c	2b81c	ERROR:abl_nego 5141 query invalid subcmd:%d	
+2b910	2b910	INFO:[REMOTE_AP]len error, recv len %d, pack len %d	
+2b94c	2b94c	INFO:[REMOTE_AP]cmdid check fail, cmd %x	
+2b9eb	2b9eb	phh``(z rhz`r	
+2ba0e	2ba0e	0h bph	
+2ba1f	2ba1f	"`bhF	
+2ba8d	2ba8d	J6hch	
+2bae0	2bae0	INFO:[REMOTE_AP]%s, cur->timeout: %d, req_cmd_id: 0x%x	0002ba84:-,0002ba84:-,
+2bb64	2bb64	INFO:[REMOTE_AP]%s find fail, cmdid: 0x%0x, seq num: %u	
+2bc24	2bc24	INFO:[REMOTE_AP]%s find fail, cmdid: 0x%0x, seq num: %u	
+2bd54	2bd54	INFO:[REMOTE_AP]%s init fail	
+2bd78	2bd78	INFO:[REMOTE_AP]%s done	
+2bdf0	2bdf0	ERROR:abl_nego 5141 invalid msg len:%d	0002bdae:0002bda0,0002bdae:0002bda0,
+2be1f	2be1f	 ERROR:abl_nego 5141 rpc msg recv err cmd type:%d	
+2be54	2be54	ERROR:abl_nego 5141 init not done!	0002bdd4:0002bda0,0002bdd4:0002bda0,
+2bf20	2bf20	INFO:[P2MP_V1]%s send fail, ret: %d	
+2bf48	2bf48	INFO:[P2MP_V1]receive ping bag, sender topoid: %d	
+2c03c	2c03c	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	0002bfec:0002bfd4,0002bffc:0002bfd4,0002bfec:0002bfd4,0002bffc:0002bfd4,
+2c0bd	2c0bd	 <h+F	
+2c0d8	2c0d8	INFO:hdvt client last wakeup tick: %d	0002c08a:-,0002c08a:-,
+2c16f	2c16f	s"F0F	
+2c193	2c193	 INFO:hdvt send bind status %d to wlm	
+2c1f3	2c1f3	x(hC#	
+2c24c	2c24c	INFO:cp ssfn:%d	
+2c290	2c290	INFO:system client last wakeup tick: %d	0002c284:-,0002c284:-,
+2c3a0	2c3a0	startup:%d.%d	
+2c3b4	2c3b4	comm_samv7v0	00027750:00027744,00027750:00027744,
+2c3c4	2c3c4	Board:"%s",System start!	
+2c444	2c444	[ERROR]:find failed	0002c3fc:0002c3e0,0002c3fc:0002c3e0,
+2c460	2c460	INFO:lib_route_add err! !	0002c35a:-,0002c436:0002c3e0,0002c35a:-,0002c436:0002c3e0,
+2c4a5	2c4a5	4)F0F	
+2c500	2c500	INFO:route_check_key err! port(0x%x) addr(0x%x) mask(0x%x)!	0002c4f0:0002c4c8,0002c4f0:0002c4c8,
+2c5b9	2c5b9	41F8F	
+2c603	2c603	@U mF	
+2c776	2c776	*FIF@F	0002c75e:0002c69c,0002c764:0002c69c,0002c76c:0002c69c,0002c75e:0002c69c,0002c764:0002c69c,0002c76c:0002c69c,
+2c7c4	2c7c4	INFO:0102 app shutter	0002c6e8:0002c69c,0002c6e8:0002c69c,
+2c7dc	2c7dc	INFO:0102 app record	0002c722:0002c69c,0002c722:0002c69c,
+2c7fb	2c7fb	 INFO:hdvt dl code rate:%f	
+2c940	2c940	INFO:s2 autotest cmd req case %d	
+2c964	2c964	INFO:s2 autotest result query, ack type %d	
+2c9e4	2c9e4	s JF9F	
+2ca98	2ca98	INFO:autotest get adc vol %dmv	0002ca40:0002c994,0002ca40:0002c994,
+2cabc	2cabc	INFO:autotest get ant switch status %u	0002ca6a:0002c994,0002ca6a:0002c994,
+2cb59	2cb59	 lp(p	
+2cb6c	2cb6c	INFO:receive s2 autotest result len %d	0002cb44:0002cb1c,0002cb44:0002cb1c,
+2cbd0	2cbd0	ERROR:s2 autotest dual auth push data len (%d) err!	
+2cc08	2cc08	INFO:s2 autotest test mode old:%#x new:%#x	
+2ce2c	2ce2c	!i`iA	
+2ce34	2ce34	!a`a!i`iA	
+2cf19	2cf19	pax0F	
+2d187	2d187	 exti	
+2d2e9	2d2e9	H'c`b F	
+2d33f	2d33f	 +F2F	
+2d370	2d370	INFO:iomux reg get fail, port: %d, pin: %d	0002d358:0002d328,0002d358:0002d328,
+2d3f2	2d3f2	:F1F@F	
+2d405	2d405	d!k)C!c	
+2d640	2d640	!`)hO	
+2d7cc	2d7cc	INFO:link_init: link_sz %d; route_sz %d; ret [%d-%d-%d]	0002d7b2:0002d760,0002d7b2:0002d760,
+2d884	2d884	ERROR:Err: %s-%d	0002d84e:0002d80c,0002d84e:0002d80c,
+2d914	2d914	ERROR:Err: %s-%d	0002d8c0:0002d89c,0002d8c0:0002d89c,
+2d940	2d940	*F1F F	
+2d955	2d955	#)F F	
+2d967	2d967	")F F	
+2d9cd	2d9cd	p!~Apa~	
+2da50	2da50	INFO:link test send 0x%02x%02x to 0x%02x%02x, sn: %d	0002da1a:0002d978,0002da1a:0002d978,
+2dad2	2dad2	 u(x@	
+2dadf	2dadf	bhx v	
+2dae5	2dae5	x`v0F	
+2db10	2db10	INFO:link test recv 0x%02x%02x from 0x%02x%02x, sn: %d	0002dabc:0002da90,0002dabc:0002da90,
+2db4c	2db4c	ERROR:pro_data %x, save_info %x	0002db00:0002da90,0002db00:0002da90,
+2dbcb	2dbcb	`(`0`d	
+2dd26	2dd26	3FBF)F	
+2dd3c	2dd3c	ERROR:s2 pm_read %s failed %d	0002dd0e:0002dc7c,0002dd0e:0002dc7c,
+2ddbc	2ddbc	ERROR:s2_pm_read_resp ret code err %d	0002dd76:0002dd64,0002dd76:0002dd64,
+2dde4	2dde4	ERROR:s2_pm_read_resp size err %d	0002dd8a:0002dd64,0002dd8a:0002dd64,
+2de08	2de08	ERROR:s2_pm_read_resp hash err %u %u	0002dda0:0002dd64,0002dda0:0002dd64,
+2df67	2df67	 s2 tc timer	
+2e025	2e025	I(F)`	
+2e044	2e044	tc timer request irq%d failed	0002dfc4:0002dfa4,0002dfc4:0002dfa4,
+2e1a7	2e1a7	;(knN_p	
+2e1af	2e1af	0WARNING:timer_id(%d) division is imprecise	
+2e239	2e239	`pGL@	
+2e3ad	2e3ad	`pG@@	
+2e421	2e421	`pG<@	
+2e4b0	2e4b0	INFO:reset by %s! 	
+2e4d6	2e4d6	pG3151	
+2e588	2e588	`kAh F	
+2e794	2e794	uart%d %d(%d)-%d-%d-%d-%d-%d	0002e77c:0002e6a4,0002e77c:0002e6a4,
+2e858	2e858	:F4F 	
+2e867	2e867	F!I#F@F	
+2ea59	2ea59	H9F2F#F	
+2ea78	2ea78	ERROR:save ap2lk share info...	0002ea52:0002ea44,0002ea52:0002ea44,
+2eaa3	2eaa3	 ERROR:save ap2lk share info in ext ret %d	
+2eb08	2eb08	INFO:save cp-nvram info result: %d	0002eaf8:0002eaf0,0002eaf8:0002eaf0,
+2eb64	2eb64	INFO:add thread failed	0002eb50:0002eb34,0002eb50:0002eb34,
+2ebe8	2ebe8	ZFQF(F	
+2ec14	2ec14	ERROR:hdvt_wlm link report dev num get err:%d	0002ebaa:0002eb84,0002ebaa:0002eb84,
+2ec44	2ec44	ERROR:link report malloc send data fail!	0002ec04:0002eb84,0002ec04:0002eb84,
+2ecbe	2ecbe	JFAF(F	
+2ece8	2ece8	ERROR:link report dev num get err:%d	0002ec90:0002ec70,0002ec90:0002ec70,
+2ed10	2ed10	ERROR:link report dynamic info malloc send data fail!	0002ecd8:0002ec70,0002ecd8:0002ec70,
+2ed90	2ed90	INFO:abl_nego 5141 flight upload ability change:%d->%d	
+2ef04	2ef04	INFO:abl_nego 5141 sdr_dynamic dump:(I:%d,V:%d)golden mode:%d	
+2f02b	2f02b	zAq!{	
+2f078	2f078	data/sdr_sec_record	0002f050:0002f048,0002f094:0002f08c,0002f0d4:0002f0c0,0002f16c:0002f158,0002f050:0002f048,0002f094:0002f08c,0002f0d4:0002f0c0,0002f16c:0002f158,
+2f144	2f144	data/sdr_sec_record	0002f138:0002f0e4,0002f138:0002f0e4,
+2f2e8	2f2e8	ERROR:sdr_secu_info_rpt invalid len %d	0002f1fc:0002f1dc,0002f1fc:0002f1dc,
+2f317	2f317	 WARNING:sdr_secu_info_rpt item num %d > MAX_ITEM_NUM	
+2f350	2f350	ERROR:sdr_secu_info_rpt topoid is self, item num %d invalid	0002f272:0002f1dc,0002f272:0002f1dc,
+2f398	2f398	INFO:hdvt_wlm cp report secu change %d	0002f2dc:0002f1dc,0002f2dc:0002f1dc,
+2f443	2f443	 INFO:[TSYNC] ssfn delta info from cp, %u %lld %lld	
+2f52c	2f52c	INFO:hdvt_topo sdr rpt topo_info bitmap 0x%x	0002f512:0002f484,0002f512:0002f484,
+2f72c	2f72c	INFO:sdr_ctrl 0944 cmd: %d	
+2f74c	2f74c	INFO:sdr_ctrl 0944 cmd: %d %d	
+2f76c	2f76c	INFO:sdr_ctrl 0944 sdr change role=>%d, cmd_id: 0x%02x	
+2f7a8	2f7a8	INFO:sdr_ctrl 0944 target dev:%d, is_conn:%d	
+2f7d8	2f7d8	wireless	
+2f7e8	2f7e8	ERROR:sdr_ctrl 0944 send to uav fail: %d	
+2f881	2f881	"iFz 	
+2f8ec	2f8ec	INFO:sdr_ctrl 0944 sdr change role ack: 0x%02x	0002f83a:0002f814,0002f83a:0002f814,
+2f920	2f920	INFO:sdr_ctrl 0944 sdr change role cmd timeout	0002f858:0002f814,0002f858:0002f814,
+2f954	2f954	INFO:sdr_ctrl 0944 hs upload mode:%d	
+2f97c	2f97c	ERROR:sdr_ctrl 0944 send localcmd fail:%d	
+2f9a8	2f9a8	INFO:sdr_ctrl 0944 change sdr state: %d	
+2f9d4	2f9d4	INFO:sdr_ctrl 0944 sdr change role result=>0x%02x	0002f8c8:-,0002f8c8:-,
+2fbc8	2fbc8	INFO:set secret code info as default.	
+2fc05	2fc05	H"F)F	
+2fc20	2fc20	INFO:read security info	0002fbfa:00015e3e,0002fbfa:00015e3e,
+2fc43	2fc43	 INFO:load security info result: %d	
+2fc7f	2fc7f	G*F9F0F	
+2fc9d	2fc9d	H1F*h	
+2fcc7	2fcc7	 INFO:write security info	
+2fcf0	2fcf0	INFO:add thread failed	
+2fd0c	2fd0c	INFO:save security info result: %d	
+2fdaf	2fdaf	 <h3F	
+2fdcc	2fdcc	INFO:%s, protocol_cmd_push error with code %d	
+2fe3f	2fe3f	N'!h`p	
+2fe51	2fe51	 `` hL	
+2fef9	2fef9	yay0D	
+2ff03	2ff03	yBFay	
+2ff19	2ff19	IHrpG	
+2ffe8	2ffe8	INFO:send area id(%d): %d	
+30049	30049	CJ`pG	
+300d4	300d4	UPEKSAAK	000300a0:0000fa60,000300a0:0000fa60,
+30133	30133	`> H`	
+3013f	3013f	 ERROR:role %d error!	
+301e8	301e8	 x0(C	000301ca:00030192,000301ce:00030192,000301ca:00030192,000301ce:00030192,
+301f2	301f2	 x0(>	000301d2:00030192,000301d6:00030192,000301d2:00030192,000301d6:00030192,
+30208	30208	 x0("	
+30293	30293	 DI*h	
+303c8	303c8	INFO:DAT |%11u |%11u |%11u |%11u |%11u |%11u |%11u |%11u |	
+30408	30408	INFO:V1L |%11u |%11u |%11u |%11u |%11u |%11u |%11u |%11u |	
+30448	30448	INFO:V1H |%11u |%11u |%11u |%11u |%11u |%11u |%11u |%11u |	
+304b4	304b4	ERROR: %s, failed get usb_manage_handle!	000304a0:0003048c,000304a0:0003048c,
+3059c	3059c	INFO:[MA%d] alloc: %3d, ipc: %3d, usb: %3d	0003050c:000304e4,0003050c:000304e4,
+305cc	305cc	<SDRAP>[T=MEM_DESC]MA%u_alloc=%u MA%u_ipc=%u MA%u_usb=%u 	
+30608	30608	INFO:[DUC] alloc: %3d, usb: %3d, ipc: %3d	
+30634	30634	INFO:[DCU] alloc: %3d, ipc: %3d, usb: %3d	
+30660	30660	<SDRAP>[T=MEM_DESC]DUC_alloc=%u DUC_usb=%u DUC_ipc=%u 	
+30698	30698	<SDRAP>[T=MEM_DESC]DCU_alloc=%u DCU_ipc=%u DCU_usb=%u 	
+306d0	306d0	INFO:[UNK] alloc: %3d, emp: %3d, unk:   0	
+306fc	306fc	<SDRAP>[T=MEM_DESC]UNK_alloc=%u UNK_emp=%u 	
+307a8	307a8	INFO:wl send topo idx %d, succ cnt %u|%u, fail cnt %u|%u	00030754:00030728,00030794:00030728,00030754:00030728,00030794:00030728,
+3087b	3087b	`A`pG	
+30893	30893	`A`pG	
+308af	308af	`B`pG	
+308cb	308cb	`B`pG	
+30900	30900	INFO:hdvt_wlm 0984 sn sync status %d->%d	000308f2:000308dc,000308f2:000308dc,
+309d4	309d4	../../rtos/components/debug/exception/exception_handle.c	
+30a18	30a18	HapGx	
+30bfc	30bfc	INFO:soft wdt trig timeout_to_record:%u	
+30f9b	30f9b	q@"Bq	
+31174	31174	<$"0"F	
+311ab	311ab	 INFO:load amt info result: %d	
+311dd	311dd	F(D8D	
+3121a	3121a	4sERROR:im read %u-%u error	
+3126f	3126f	 INFO:save amt info result: %d	
+312a1	312a1	F(D8D	
+312de	312de	4sERROR:im write %u-%u error	
+3131c	3131c	zv902_gls	00031314:00031314,00031314:00031314,
+3133c	3133c	zv902_gls	00001850:00031334,0000186a:00031334,00001850:00031334,0000186a:00031334,
+313a1	313a1	GCF:FIFPF	
+31408	31408	INFO:[sub2g] %s get cmd:%u	
+3142c	3142c	INFO:[sub2g] length error. %u	
+3144c	3144c	INFO:[SUB2G] unknown cmd:%u	
+3146c	3146c	INFO:[sub2g] %s ret:%u	
+31488	31488	INFO:[sub2g] %s sub2g sn status:%u	
+314d0	314d0	(F1F"hUi	
+316ac	316ac	INFO:sys error set:%d	00031692:00031688,00031692:00031688,
+31773	31773	G"F)F0F	
+31798	31798	INFO:%s:%s,from 0x%x 0x%x	00031770:000316f0,00031770:000316f0,
+317f0	317f0	)246<	
+317f6	317f6	@DISWYM[_dhjn|zpt	
+3197c	3197c	sys client	
+319e0	319e0	INFO:%s: %d -> %d	
+319f8	319f8	ERROR:%s work add fail!	
+31a68	31a68	INFO:%s: %d -> %d	00031a30:00031a14,00031a30:00031a14,
+31a80	31a80	ERROR:%s work add fail!	00031a4e:00031a14,00031a4e:00031a14,
+31b27	31b27	FiF8F	
+31b34	31b34	BFiF8F	
+31c49	31c49	"@F!F	
+31c80	31c80	INFO:sender:0x%02X->reboot %d	
+31ca4	31ca4	INFO:air reboot %d	
+31cc0	31cc0	INFO:sender(0x%02X) request power down sparrow system	
+31d8f	31d8f	c,`hc	
+31da7	31da7	 sys_tick	
+31e3c	31e3c	d"!F(F	
+31eca	31eca	BFiF8h	
+31f6f	31f6f	 ../../rtos/kernel/kal/freertos/kal_task.c	
+32058	32058	WARNING:[OMC] PA[%u] temp excced range, raw:%u temp:%u	00032010:-,00032010:-,
+321d8	321d8	INFO:dev_mid test v3 ping target mid: %x, host id: %x %x	00032142:000320e0,00032142:000320e0,
+32218	32218	INFO:dev_mid test_v3_ping send req fail %d	
+32264	32264	INFO:dev_mid test v3 ping ok !	00032250:-,00032250:-,
+32288	32288	INFO:dev_mid test v3 ping fail !	0003225a:-,0003225a:-,
+3233b	3233b	 INFO:dev_mid test v3 sync target mid: %x, host id: %x %x	
+32380	32380	ERROR:dev_mid %s sparrow_add_work fail, ret: %d	
+32460	32460	INFO:dev_mid test v3 push target mid: %x, host id: %x %x	00032416:000323b4,00032416:000323b4,
+3249c	3249c	INFO:dev_mid test_v3_push fail %d	
+324f3	324f3	 (knNh	
+3250b	3250b	pPyHp	
+32527	32527	qHxPq	
+32754	32754	timer_event_enable failed	00032746:-,00032746:-,
+3278c	3278c	system_timer	0003277a:00029058,0003277a:00029058,
+32843	32843	!A`(Fp	
+3284c	3284c	tlsf_add_pool: Memory must be aligned by %u bytes.	000327fc:000327e8,000327fc:000327e8,
+32884	32884	tlsf_add_pool: Memory size must be between %u and %u bytes.	00032812:000327e8,00032812:000327e8,
+32950	32950	INFO:heap %s used %uBytes free %uBytes Max free %uBytes	00032942:000328f8,00032942:000328f8,
+3299f	3299f	`pGXh	
+32a28	32a28	tlsf_create: Memory must be aligned to %u bytes.	000329ee:000329e4,000329ee:000329e4,
+32ae0	32ae0	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00032ab2:00032a98,00032ab2:00032a98,
+32b2f	32b2f	F*F F	
+32b4d	32b4d	F1F0D	
+32bac	32bac	OF.F!F(F	00032b82:00032b3c,00032b9c:00032b3c,00032b82:00032b3c,00032b9c:00032b3c,
+32bda	32bda	BF)FHF	00032b6e:00032b3c,00032b7e:00032b3c,00032b98:00032b3c,00032bb8:00032b3c,00032b6e:00032b3c,00032b7e:00032b3c,00032b98:00032b3c,00032bb8:00032b3c,
+32be8	32be8	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00032ba4:00032b3c,00032ba4:00032b3c,
+32c93	32c93	F)F:F F	
+32d10	32d10	../../rtos/kernel/mmgmt/heap_algo/tlsf/tlsf.c	00032c66:-,00032c66:-,
+32eb8	32eb8	uart %d rx_dma buf alloc failed	00032e40:00032dec,00032e40:00032dec,
+33033	33033	 uart%u	
+330b1	330b1	0*F9F F	
+3315b	3315b	`-IA`	
+33218	33218	INFO:blocking io event create fail %d	000331d4:00033144,000331d4:00033144,
+33249	33249	F !hF	
+332ed	332ed	a2F%w	
+3346e	3346e	 I"F(F	
+3350c	3350c	 iAhA	
+33694	33694	INFO:abl_nego 5141 update peer dev origin abl, hash:%x	00033656:00033578,00033656:00033578,
+33767	33767	G!hbhIi	
+337a3	337a3	 INFO:tick time sync fail	
+337df	337df	H,")F	
+33831	33831	H"F)F	
+3386b	3386b	 +zDF	
+33881	33881	 j})}	
+3390c	3390c	INFO:hdvt_topo cp rpt topo_info type:%d, ver:%d, node_num:%d	00033864:00033848,00033864:00033848,
+33958	33958	ERROR:hdvt_topo hdvt dev info update from topo info fail!	000338f8:-,000338f8:-,
+339d2	339d2	 `hh``	
+339e9	339e9	H"F9F	
+33a1c	33a1c	ERROR:cp request save nvram length error %d	000339b8:00033994,000339b8:00033994,
+33a50	33a50	ERROR:update_cpnvram fail %d	00033a00:00033994,00033a00:00033994,
+33a70	33a70	ERROR:update_cpnvram alloc fail	00033a10:00033994,00033a10:00033994,
+33afb	33afb	"9F@F	
+33b4c	33b4c	update_info_0984	00033a9e:-,00033a9e:-,
+33cb4	33cb4	INFO:dev_mid 5133 route_type:%d mid:(%x,%d) rsv:%x	
+33cf0	33cf0	INFO:dev_mid 5133 topo_id:%d for mid:0x%x, next_mid:0x%x	
+33d2c	33d2c	INFO:dev_mid 5133 cur_mid match fail:%x	
+33d58	33d58	INFO:dev_mid 5133 get topo_id:0x%x for next_mid:0x%x	
+33d94	33d94	INFO:dev_mid mid_topoid_map <mid:0x%x -- topo_id:%d>	
+33de4	33de4	 "8Fi	
+33e04	33e04	 ")F0F	
+3400a	3400a	zu(F|	
+3401c	3401c	ERROR:hdvt_wlm 0984 find sdr_id fail:0x%x	00034000:00033fbc,00034000:00033fbc,
+340b7	340b7	#:FAF	
+34104	34104	ERROR:dev_mid 5130 update dev mid fail!	000340ae:00034060,000340ae:00034060,
+34134	34134	ERROR:dev_mid 5130 add indirect dev err! %d	000340ee:00034060,000340ee:00034060,
+342e0	342e0	ev%ve`	
+34317	34317	 INFO:--usb_aoa_disconnect count=%d	
+34365	34365	p2F#F	
+343a3	343a3	&7F4F	
+34434	34434	gv t]HfL	
+34499	34499	yZFIF	
+344a6	344a6	ZFIF@F	
+3453a	3453a	@#(F4"A	
+345b3	345b3	 INFO:=>vid:0x%x, pid:0x%x	
+345d7	345d7	 INFO:aoa already connected	
+345f8	345f8	INFO:usb aoa interface err:%d	
+34618	34618	INFO:find bulk in:%02x, bulk out:%02x	
+34640	34640	INFO:do not find ep	
+3465c	3465c	INFO:--aoa connected count=%d	
+3467c	3467c	INFO:usb_aoa_alloc_res err	
+3469c	3469c	INFO:--aoa probe	
+346b8	346b8	ERROR:device support protocol %d	
+346dc	346dc	INFO:device do not support protocol %d	
+34708	34708	INFO:AOA_CMD_SEND_STRING:%d err:%d	
+34730	34730	INFO:AOA_CMD_START err:%d	
+34814	34814	INFO:no configuration chosen from %d choice%s	00034806:000347b4,00034806:000347b4,
+348c4	348c4	INFO:======== %d, %s========	0003485a:00034848,0003485a:00034848,
+348e4	348e4	INFO:USB:DEVICE_CONNECTED	
+34900	34900	INFO:usb_conn_cb_device args is null	00034870:00034848,00034870:00034848,
+34928	34928	INFO:USB:DEVICE_DISCONNECTED	
+34948	34948	INFO:device_conn_cb:%d	0003488e:-,0003488e:-,
+349a8	349a8	QFg` F	
+34b2c	34b2c	INFO:%s/%d error!	00034ac0:00034aa8,00034b20:00034aa8,00034ac0:00034aa8,00034b20:00034aa8,
+34b44	34b44	INFO:usb dev deinit!	00034b0e:00034aa8,00034b0e:00034aa8,
+34c14	34c14	INFO:usb_device_start err %d	00034bf8:00034b88,00034bf8:00034b88,
+34cc6	34cc6	:FA\@F	
+34d20	34d20	INFO:%s: id %d	00034ce8:00034cdc,00034ce8:00034cdc,
+34d38	34d38	INFO:%s: id %d %d	
+34f41	34f41	 VI*F	
+34f9d	34f9d	 ?I*F	
+34faa	34faa	+ KFhCA	
+34fe0	34fe0	INFO:too many configurations: %d, using maximum allowed: %d	00034e92:00034e60,00034e92:00034e60,
+35020	35020	INFO:no configurations	00034eb6:00034e60,00034eb6:00034e60,
+3503c	3503c	start	00034f02:00034e60,00034f02:00034e60,
+35044	35044	INFO:unable to read config index %d descriptor/%s: %d	00034f04:00034e60,00034f04:00034e60,
+3507c	3507c	INFO:chopping to %d config(s)	
+350a4	350a4	INFO:unable to read config index %d descriptor/%s	00034f82:00034e60,00034f82:00034e60,
+350d8	350d8	INFO:out of memory	00034fd4:00034e60,00034fd4:00034e60,
+3524b	3524b	"&FAF8F	
+35294	35294	ERROR:%s failed retry:%d	00035278:00035228,00035278:00035228,
+35314	35314	INFO:======== %d, %s========	000352b8:000352b4,0003538a:0003537c,00034b98:00034b88,00034c3e:00034c34,000352b8:000352b4,0003538a:0003537c,00034b98:00034b88,00034c3e:00034c34,
+35338	35338	INFO:usb_host_start err %d	000352f4:000352b4,000352f4:000352b4,
+35358	35358	INFO:usb%d_host_normal_start ok	00035300:000352b4,00035300:000352b4,
+353d8	353d8	INFO:======== %s, %s========	000353be:0003537c,00034c68:00034c34,000353be:0003537c,00034c68:00034c34,
+35435	35435	29F@F	
+3544c	3544c	INFO:usb cb[%d]: 0x%X 0x%X	00035422:00035400,00035422:00035400,
+354e9	354e9	'hx ugu	
+35568	35568	INFO:======== %d, %s========	000354a8:000354a0,000354a8:000354a0,
+3558c	3558c	INFO:usb_manage_init  init OK.	0003555c:000354a0,0003555c:000354a0,
+355e4	355e4	INFO: %s, %d.	000355c2:000355b0,000355c2:000355b0,
+3562c	3562c	INFO: %s, %d.	0003560a:000355f8,0003560a:000355f8,
+35693	35693	!h}JF	
+35738	35738	INFO:hope device mode	000356d0:000356a4,000356d0:000356a4,
+35750	35750	INFO:usb device has already init	000356dc:000356a4,000356dc:000356a4,
+35774	35774	INFO:hope host mode	000356ec:000356a4,000356ec:000356a4,
+3578c	3578c	INFO:usb host has already init	000356f6:000356a4,000356f6:000356a4,
+35814	35814	INFO:======== %d, %s========	000357b4:000357b0,000357b4:000357b0,
+35838	35838	stop usb device	000357d4:000357b0,000357d4:000357b0,
+35848	35848	INFO:%s	000357d6:000357b0,000357f6:000357b0,000357d6:000357b0,000357f6:000357b0,
+35854	35854	stop usb host	000357f4:000357b0,000357f4:000357b0,
+35887	35887	mh5QF	
+35935	35935	iEh0F	
+35a21	35a21	'(L@F&M!	
+35a5f	35a5f	h8DXE	
+35b88	35b88	ERROR:kal_mutex_unlock failed mutex is null !!!	00035b7e:00035b70,00035b7e:00035b70,
+35bdc	35bdc	ERROR:usb_osal_mutex_take failed mutex is null !!!	00035bd2:00035bc0,00035bd2:00035bc0,
+35c44	35c44	ERROR:usb_osal_sem_create failed ret %d!!!	00035c34:00035c18,00035c34:00035c18,
+35c99	35c99	`XhP`	
+35f6c	35f6c	INFO:config %d descriptor has %d excess byte%s, ignoring	00035d1a:00035c80,00035d1a:00035c80,
+35fc4	35fc4	INFO:config %d has no interfaces?	00035e28:00035c80,00035e28:00035c80,
+35fe8	35fe8	INFO:config %d has no interface number %d	00035e56:00035c80,00035e56:00035c80,
+36018	36018	INFO:config %d interface %d has no altsetting %d	00035f3e:00035c80,00035f3e:00035c80,
+3629d	3629d	" `1FXh``	
+362d7	362d7	q O!I	
+3637f	3637f	0`eaj	
+36418	36418	+"%nBC	0003643a:000363f8,0003643a:000363f8,
+3642a	3642a	+"!nPC	
+365b9	365b9	"9F F}`	
+36664	36664	INFO:config 0 descriptor??	00036454:000363f8,00036454:000363f8,
+3668c	3668c	INFO:%s/%d: exit with %d	00036560:000363f8,0003652e:000363f8,00036560:000363f8,0003652e:000363f8,
+366a8	366a8	INFO:Interface #%d referenced by multiple IADs	0003659a:000363f8,0003659a:000363f8,
+36729	36729	 hb(F	
+367eb	367eb	 INFO:usb get desc fail	
+36833	36833	 INFO:usb test mode=>resume	
+3687f	3687f	 INFO:usb test mode=>suspend	
+36990	36990	+Jkh$h	
+369fc	369fc	 r`z@	000369d0:0003692c,000369d0:0003692c,
+36a17	36a17	 bulk	
+36a20	36a20	video	00036964:0003692c,00036964:0003692c,
+36a2c	36a2c	mfi_iap2	00036978:0003692c,00036978:0003692c,
+36a38	36a38	mfi_nt	00036982:0003692c,00036982:0003692c,
+36a44	36a44	ERROR:%s: unknow func_name %s 	0003698e:0003692c,0003698e:0003692c,
+36a7f	36a7f	pC`pG	
+36aa3	36aa3	pC`pG	
+36ac0	36ac0	pGpGpG	0000b286:0000b240,0000b286:0000b240,
+36af2	36af2	"FAF0F	
+36b58	36b58	DEBUG:%s event:%d intf_num:%d intf_alt:%d	00036aea:00036ac8,00036aea:00036ac8,
+36b87	36b87	 DEBUG:%s USBD_EVENT_CONFIGURED	
+36bac	36bac	DEBUG:%s USBD_EVENT_SUSPEND/USBD_EVENT_DISCONNECTED	00036b32:00036ac8,00036b32:00036ac8,
+36c3f	36c3f	hCFJF)F0F	
+36c4d	36c4d	G`G$h	
+36c68	36c68	DEBUG:CDC Class request: interface endpoint handler	00036c2c:00036be4,00036c2c:00036be4,
+36cdb	36cdb	F1F(F	
+36d08	36d08	;F2FAF(F	
+36d8c	36d8c	INFO:%s usb%d already created	00036cd0:00036ca4,00036cd0:00036ca4,
+36dac	36dac	ERROR:%s usbd_alloc_desc failed	00036cec:00036ca4,00036cec:00036ca4,
+36e0c	36e0c	INFO:%s: usb%d	00036df0:00036dd4,00036df0:00036dd4,
+36e50	36e50	INFO:%s: desc: %p, hs_desc %p	00036e3e:00036e24,00036e3e:00036e24,
+36eb0	36eb0	INFO:%s udc_id %d	00036e78:00036e74,00036e78:00036e74,
+36f88	36f88	INFO:%s udc_id:%d ep_addr:0x%x	00036f52:00036f3c,00036f52:00036f3c,
+3707c	3707c	INFO:%s udc_id:%d ep_addr:0x%x	00037030:00036ffc,00037030:00036ffc,
+3713c	3713c	ERROR:%s ep %d not enabled 	00037128:000370e8,00037128:000370e8,
+37181	37181	JL`Am	
+371bc	371bc	ERROR:%s ep %d not enabled 	000371a6:0003727c,000371a6:0003727c,
+37205	37205	`AmL`Am	
+37248	37248	ERROR:%s ep %d not enabled 	00037232:000371e0,00037232:000371e0,
+37281	37281	F.H.MO	
+3728f	3728f	h `Hh``	
+372b3	372b3	##a!u;	
+37344	37344	ERROR:Request buffer too small	000372a6:0003727c,000372f6:0003727c,000372a6:0003727c,000372f6:0003727c,
+37368	37368	DEBUG:EP0 Set zlp	0003732e:0003727c,0003732e:0003727c,
+373df	373df	 DEBUG:EP0 Send zlp	
+37595	37595	r&sfs	
+377a7	377a7	 INFO:bindep udc_id:%d bulk _in_ep:0x%p _out_ep:0x%p	
+3786d	3786d	"Jt@"	
+378c8	378c8	9xQE&	
+3793b	3793b	x2F`x@	
+3796d	3796d	x2F`x@	
+379c3	379c3	x2F`x@	
+379f9	379f9	x2F`x@	
+37a37	37a37	 bulk	
+37a40	37a40	video	000378dc:00037894,000378dc:00037894,
+37a4c	37a4c	mfi_iap2	000378f4:00037894,000378f4:00037894,
+37a58	37a58	mfi_nt	00037900:00037894,00037900:00037894,
+37a64	37a64	ERROR:%s: unknow func_name %s	00037910:00037894,00037910:00037894,
+37b15	37b15	#Fs F	
+37b48	37b48	+F"FPF	
+37b73	37b73	 INFO:bindep udc_id:%d iap2 _in_ep:0x%p _out_ep:0x%p	
+37c9c	37c9c	3F"FXF	
+37cc7	37cc7	 INFO:bindep udc_id:%d nt _in_ep:0x%p _out_ep:0x%p	
+37d31	37d31	()F F	
+37d4e	37d4e	&F)F0F	00037d2e:00037d00,00037d2e:00037d00,
+37d8d	37d8d	  p0 `p	
+37db8	37db8	ERROR:%s: param error	00037d1a:00037d00,00037d1a:00037d00,
+37dd0	37dd0	ERROR:WARNING: usb decriptor format error!!	00037da4:00037d00,00037da4:00037d00,
+37ed7	37ed7	IRFXF	
+37ee8	37ee8	+FZF$h	
+37efb	37efb	 INFO:bindep udc_id:%d video _in_ep:0x%p _out_ep:0x%p 	
+37f97	37f97	h1`@h `	
+37ff7	37ff7	 INFO:read MS OS 2.0 descriptor string	
+38020	38020	INFO:read BOS descriptor string	00037f8c:00037f38,00037f8c:00037f38,
+38047	38047	 ERROR:descriptor <type:%x,index:%x> not found!	
+380df	380df	pC`pG	
+381df	381df	GYF@F	
+381f8	381f8	(INFQ	
+38235	38235	!"F@F	
+3824b	3824b	 DEBUG:udc %d iface %u alt_setting %u	
+38278	38278	INFO:Close endpoint:0x%x type:%u	000381d0:-,000381d0:-,
+382a4	382a4	DEBUG:%s event:%d intf_num:%d intf_alt:%d	00038222:-,00038222:-,
+38330	38330	ERROR:USB_REQUEST_UNKNOW	000382ea:000382d0,000382ea:000382d0,
+3834c	3834c	ERROR:standard request error	000382fa:000382d0,000382fa:000382d0,
+3836c	3836c	ERROR:class request error	00038308:000382d0,00038308:000382d0,
+38388	38388	ERROR:vendor request error	00038324:000382d0,00038324:000382d0,
+383cf	383cf	 ERROR:fill super speed desc failed	
+3842d	3842d	G,F F	
+38448	38448	ERROR:standard device request error	0003841c:000383f8,0003841c:000383f8,
+38470	38470	ERROR:standard intf request error	00038426:000383f8,00038426:000383f8,
+38494	38494	ERROR:standard ep request error	0003843e:000383f8,0003843e:000383f8,
+385ed	385ed	GIFPF	
+3860b	3860b	GIFPF	
+3861c	3861c	ERROR:ep:%02x clear halt	000385e8:0003859c,000385e8:0003859c,
+38638	38638	ERROR:ep:%02x set halt	00038606:0003859c,00038606:0003859c,
+38685	38685	'''''	
+3868b	3868b	''')/)h	
+386e3	386e3	xXF1y	
+386f4	386f4	INFO:read hid report descriptor	000386aa:00038654,000386aa:00038654,
+38744	38744	INFO:%s: hs_desc %p	
+38784	38784	INFO:%s: ss_desc %p	
+38834	38834	3F:F)FHF	
+38854	38854	INFO:get Compat ID	000387d2:000387a0,000387d2:000387a0,
+3886c	3886c	INFO:get Compat id properties	000387e2:000387a0,000387e2:000387a0,
+3888c	3888c	ERROR:unknown vendor code	000387f2:000387a0,000387f2:000387a0,
+388a8	388a8	INFO:GET MS OS 2.0 Descriptor	0003880c:000387a0,0003880c:000387a0,
+38988	38988	PQ"FA	
+3898f	3898f	c)FPF	
+389cf	389cf	 WARNING:update ep0 mps from %d to %d	
+38a00	38a00	DEBUG:%s: slotid %d	00038c68:00038a5c,00038c68:00038a5c,
+38a1c	38a1c	ERROR:%s: reconf ctl endpoint: failed (cc %d) (mps %d => %d)	
+38acd	38acd	q:hRzbq?h	
+38b0d	38b0d	` hAi	
+38b68	38b68	8`yhA	
+38bc7	38bc7	@8a9i	
+38cbb	38cbb	 ../../rtos/drivers/usb/cherry-usb/port/xhci/usb_hc_xhci.c	
+38d04	38d04	DEBUG:%s enq = 0x%p deq = 0x%p	00038b14:00038a5c,00038b14:00038a5c,
+38d28	38d28	DEBUG:%s ctx[0]=0x%x ctx[1]=0x%x length=0x%x	00038be0:00038a5c,00038be0:00038a5c,
+38d5c	38d5c	DEBUG:%s: slotid %d, epid %d	00038c1c:00038a5c,00038c1c:00038a5c,
+38d7c	38d7c	ERROR:%s: reset endpoint: failed (cc %d)	00038c50:00038a5c,00038c50:00038a5c,
+38dac	38dac	ERROR:%s: configure endpoint: failed (cc %d, epstate %d)	00038c8c:00038a5c,00038c8c:00038a5c,
+38e3c	38e3c	DEBUG:%s 	00038df4:00038de8,00038df4:00038de8,
+38ebc	38ebc	DEBUG:%s 	00038e60:00038e4c,00038e60:00038e4c,
+38ecc	38ecc	INFO:Ep=%02x Attr=%02u Mps=%d Interval=%02u Mult=%02u	
+38f28	38f28	DEBUG:%s 	00038f06:00038f04,00038f06:00038f04,
+390bc	390bc	ERROR:No memory to alloc hub class	00038f70:00038f38,00038f70:00038f38,
+390e7	390e7	 INFO:port %u, status:0x%02x, change:0x%02x, LINE:%d	
+39120	39120	/dev/hub%d	0003906a:00038f38,0003906a:00038f38,
+3912c	3912c	INFO:Register HUB Class:%s	00039080:00038f38,00039080:00038f38,
+3915f	3915f	CB`pGP	
+3923c	3923c	INFO:Unregister HUB Class:%s	00039230:-,00039230:-,
+392a1	392a1	FAy#%	
+3933c	3933c	DEBUG:%s	0003931e:0003931c,0003931e:0003931c,
+3937c	3937c	DEBUG:%s 	00039362:00039350,00039362:00039350,
+394dc	394dc	INFO:Device Descriptor:	00039392:0003938c,00039392:0003938c,
+394fc	394fc	INFO:bLength: 0x%02x           	
+39520	39520	INFO:bDescriptorType: 0x%02x   	
+39544	39544	INFO:bcdUSB: 0x%04x            	
+39568	39568	INFO:bDeviceClass: 0x%02x      	
+3958c	3958c	INFO:bDeviceSubClass: 0x%02x   	
+395b0	395b0	INFO:bDeviceProtocol: 0x%02x   	
+395d4	395d4	INFO:bMaxPacketSize0: 0x%02x   	
+395f8	395f8	INFO:idVendor: 0x%04x          	
+3961c	3961c	INFO:idProduct: 0x%04x         	
+39640	39640	INFO:bcdDevice: 0x%04x         	
+39664	39664	INFO:iManufacturer: 0x%02x     	
+39688	39688	INFO:iProduct: 0x%02x          	
+396ac	396ac	INFO:iSerialNumber: 0x%02x     	
+396d0	396d0	INFO:bNumConfigurations: 0x%02x	
+396f4	396f4	INFO:Config Descriptor:	
+39710	39710	INFO:bLength: 0x%02x             	
+39734	39734	INFO:bDescriptorType: 0x%02x     	
+39758	39758	INFO:wTotalLength: 0x%04x        	
+3977c	3977c	INFO:bNumInterfaces: 0x%02x      	
+397a0	397a0	INFO:bConfigurationValue: 0x%02x 	
+397c4	397c4	INFO:iConfiguration: 0x%02x      	
+397e8	397e8	INFO:bmAttributes: 0x%02x        	
+3980c	3980c	INFO:bMaxPower: 0x%02x           	
+39830	39830	INFO:Interface Descriptor:	0003949a:-,0003949a:-,
+39850	39850	INFO:bLength: 0x%02x            	
+39874	39874	INFO:bDescriptorType: 0x%02x    	
+39898	39898	INFO:bInterfaceNumber: 0x%02x   	
+398bc	398bc	INFO:bAlternateSetting: 0x%02x  	
+39998	39998	INFO:bNumEndpoints: 0x%02x      	
+399bc	399bc	INFO:bInterfaceClass: 0x%02x    	
+399e0	399e0	INFO:bInterfaceSubClass: 0x%02x 	
+39a04	39a04	INFO:bInterfaceProtocol: 0x%02x 	
+39a28	39a28	INFO:iInterface: 0x%02x         	
+39a4c	39a4c	INFO:Endpoint Descriptor:	00039918:-,00039918:-,
+39a68	39a68	INFO:bLength: 0x%02x          	
+39a8c	39a8c	INFO:bDescriptorType: 0x%02x  	
+39ab0	39ab0	INFO:bEndpointAddress: 0x%02x 	
+39ad4	39ad4	INFO:bmAttributes: 0x%02x     	
+39af8	39af8	INFO:wMaxPacketSize: 0x%04x   	
+39b1c	39b1c	INFO:bInterval: 0x%02x        	
+39d05	39d05	G1F(F	
+39d78	39d78	../../rtos/drivers/usb/cherry-usb/port/xhci/usb_hc_xhci.c	00039cfc:00039c94,00039d20:00039c94,00039cfc:00039c94,00039d20:00039c94,
+39db4	39db4	ERROR:usb assert %s %d	00039d02:00039c94,00039d26:00039c94,00039d02:00039c94,00039d26:00039c94,
+39ddb	39ddb	#Z`Jh	
+39e41	39e41	 c}"}	
+39e5a	39e5a	 u(x@	
+39e69	39e69	  vU `v	
+39eb4	39eb4	ERROR:pro_data %x, save_info %x	00039ea2:00039e1c,00039ea2:00039e1c,
+39fc0	39fc0	ERROR:[autotest]: invalid para len(%d)	00039f06:00039ed8,00039f06:00039ed8,
+39ff0	39ff0	INFO:v1 cmd delay ping 0x%02x%02x, sn: %d, send tick: %u	00039fa4:00039ed8,00039fa4:00039ed8,
+3a05f	3a05f	& pfp	
+3a0dc	3a0dc	INFO:dev_mid v3_test_trig_cb ok !	
+3a100	3a100	INFO:dev_mid v3_test_trig_cb fail !	
+3a174	3a174	../../rtos/kernel/kal/freertos/kal_kernel.c	0003a16e:0003a168,0003a16e:0003a168,
+3a21c	3a21c	../../rtos/kernel/native_os/freertos_mit/Source/event_groups.c	0003a1c6:0003a1b8,0003a1ec:0003a1b8,0003a1c6:0003a1b8,0003a1ec:0003a1b8,
+3a2c1	3a2c1	`pG  r	
+3a2dc	3a2dc	A`pG0	
+3a3a8	3a3a8	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003a38c:0003a380,0003a38c:0003a380,
+3a467	3a467	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3a553	3a553	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3a5a9	3a5a9	P(k ahk	
+3a60b	3a60b	hA`pG	
+3a650	3a650	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003a62e:0003a620,0003a62e:0003a620,
+3a6cf	3a6cf	6)F0F	
+3a6dc	3a6dc	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003a69c:0003a68c,0003a69c:0003a68c,
+3a732	3a732	!Mhk0	0003a722:0003a718,0003a722:0003a718,
+3a74d	3a74d	a`h)h	
+3a755	3a755	h*hQb)h	
+3a75f	3a75f	1Q`)h	
+3a780	3a780	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003a72a:0003a718,0003a73e:0003a718,0003a72a:0003a718,0003a73e:0003a718,
+3a83b	3a83b	C2a k2i	
+3a880	3a880	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003a7d0:0003a7bc,0003a7fa:0003a7bc,0003a7d0:0003a7bc,0003a7fa:0003a7bc,
+3a987	3a987	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3aa4b	3aa4b	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3ab47	3ab47	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3abc6	3abc6	!h h81	0003abb2:0003ab94,0003abb8:0003ab94,0003abbe:0003ab94,0003abb2:0003ab94,0003abb8:0003ab94,0003abbe:0003ab94,
+3abfc	3abfc	AhIhA`	
+3ac17	3ac17	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3ad1c	3ad1c	DEBUG:%s, in ep_addr:0x%x out ep_addr:0x%x	0003acac:0003ac7c,0003acac:0003ac7c,
+3ad50	3ad50	DEBUG:video%d video->in alloc error	0003acfc:0003ac7c,0003acfc:0003ac7c,
+3ad78	3ad78	DEBUG:video%d data->in alloc error	0003ad08:0003ac7c,0003ad08:0003ac7c,
+3adde	3adde	eq !'q0	
+3ae02	3ae02	"FYF8F	
+3ae78	3ae78	DEBUG:%s, %d, init udc_id:%d intf_id:%d	0003adb6:0003ada0,0003adb6:0003ada0,
+3aea8	3aea8	usb%dvideo%d	0003ade4:0003ada0,0003ade4:0003ada0,
+3aebb	3aebb	 ERROR:%s fail to alloc instance.	
+3aee0	3aee0	DEBUG:%s has a wrong name format.	0003ae46:0003ada0,0003ae46:0003ada0,
+3af04	3af04	DEBUG:%s video->node:0x%p is_empty:%d g_usbd_video_list:0x%p	0003ae6a:0003ada0,0003ae6a:0003ada0,
+3afc4	3afc4	DEBUG:%s g_usbd_video_list is empty	0003af7c:0003af68,0003af7c:0003af68,
+3afec	3afec	DEBUG:%s found f_video	0003af9e:0003af68,0003af9e:0003af68,
+3b008	3b008	DEBUG:%s f_video:0x%p	0003afa6:0003af68,0003afa6:0003af68,
+3b09e	3b09e	`y.h#h	
+3b0f8	3b0f8	INFO:%s reset interface %s	0003b0ae:0003b098,0003b0ae:0003b098,
+3b118	3b118	INFO:activate function %s	
+3b134	3b134	ERROR:%s: host sent invalid intf_id %d of %s(%d).	0003b0e2:0003b098,0003b0e2:0003b098,
+3b1fb	3b1fb	 INFO:%s	
+3b2ed	3b2ed	F!F(F	
+3b3c0	3b3c0	.hyh0F	0003b3f2:0003b3a4,0003b3f2:0003b3a4,
+3b3d6	3b3d6	+F"F6h	
+3b3fb	3b3fb	 INFO:bt_%d,sp:0x%x,lr:0x%x	
+3b440	3b440	3O0h@	
+3b46b	3b46b	&!FhF	
+3b4f7	3b4f7	 INFO:backtrace msp:	
+3b517	3b517	 INFO:backtrace psp task%d:	
+3b59d	3b59d	FjF1FCFHF	
+3b80b	3b80b	 @h@h	
+3b94c	3b94c	ap(x@	
+3ba1d	3ba1d	sS{Pz	
+3bbcf	3bbcf	C9q`xm	
+3bc80	3bc80	cur_timebase < WL_TIMING_BASE_UNKNOW	0003bc2a:0003bbf4,0003bc2a:0003bbf4,
+3bd17	3bd17	 WARNING:[LV] diff error, start:%x end:%x delta:%u, err cnt:%u	
+3bdc4	3bdc4	INFO:abl_nego 5142 wlm nego result recv query ack	0003bd66:-,0003bd66:-,
+3bdfc	3bdfc	ERROR:abl_nego 5142 ack invalid len (%d/%d)!	
+3be2c	3be2c	ERROR:abl_nego 5142 ack invalid msg len:%d/%d	
+3be5c	3be5c	ERROR:abl_nego 5142 invalid cmd_type:%d	
+3bf0c	3bf0c	ERROR:abl_nego 5142 connt find dev sn:%s	
+3bf8c	3bf8c	$N#h/	
+3bfe2	3bfe2	2FiF(F	
+3c028	3c028	INFO:abl_nego 5141 wlm comp ability query recv ack!	0003bf94:0003bf84,0003bf94:0003bf84,
+3c064	3c064	INFO:abl_nego 5141 query ack tag:%d len:%d	0003bfc4:-,0003bfc4:-,
+3c094	3c094	INFO:abl_nego 5141 wlm comp ability query retry %d!	0003bff4:0003bf84,0003bff4:0003bf84,
+3c0cc	3c0cc	INFO:abl_nego 5141 wlm comp ability query retry fail!	
+3c1d8	3c1d8	INFO:abl_nego 5141 wlm comp abl query	0003c10e:0003c104,0003c10e:0003c104,
+3c204	3c204	INFO:abl_nego 5141 wlm comp ability query	
+3c237	3c237	 INFO:abl_nego 5141 wlm comp abl query send fail: %d	
+3c274	3c274	ERROR:abl_nego 5142 query send fail, ret:%d	
+3c2a4	3c2a4	ERROR:abl_nego 5142 query alloc fail	
+3c304	3c304	INFO:abl_nego 5142 push iframe v3:%d	0003c2d0:0003c2cc,0003c2d0:0003c2cc,
+3c330	3c330	INFO:abl_nego 5142 iframe v3 ability change:%d->%d	0003c2ee:0003c2cc,0003c2ee:0003c2cc,
+3c373	3c373	 6O7N	
+3c458	3c458	INFO:hdvt_wlm info report event flag:%x	0003c3a2:-,0003c3a2:-,
+3c484	3c484	INFO:hdvt_wlm 5129 is waiting for topo info rpt	0003c3b4:-,0003c3b4:-,
+3c4b8	3c4b8	INFO:link report basic info err! ret: %d	0003c3e8:-,0003c3e8:-,
+3c4e4	3c4e4	INFO:link report err! ret: %d	0003c436:-,0003c436:-,
+3c51a	3c51a	EM,hn	
+3c634	3c634	INFO:dev_mid 5130 sender(%x,%x)	0003c524:0003c504,0003c524:0003c504,
+3c658	3c658	ERROR:dev_mid 5130 invalid size %d %d	
+3c680	3c680	ERROR:dev_mid 5130 pro_data is NULL	0003c53e:0003c504,0003c53e:0003c504,
+3c6a8	3c6a8	INFO:dev_mid 5130 cmd_type:%d, dev_num:%d	
+3c6d4	3c6d4	ERROR:dev_mid 5130 update mid fail:%d	
+3c6fc	3c6fc	INFO:dev_mid 5130 mid alloc, get mid:0x%x, at i:%d	
+3c734	3c734	ERROR:dev_mid 5130 mid alloc, get mid fail %d	
+3c804	3c804	q}GF0}	
+3c82b	3c82b	Ip}0#1}Q"	
+3c863	3c863	 ERROR:dev_mid 5130 ack get dev_id fail %d	
+3c890	3c890	ERROR:dev_mid 5130 ack data alloc fail	0003c7c8:0003c764,0003c7c8:0003c764,
+3c8c0	3c8c0	ERROR:dev_mid 5130 ack get mid fail %d	
+3c8ec	3c8ec	INFO:dev_mid 5130 ack peer mid(%d,%d) to host(%x,%x)	0003c812:0003c764,0003c812:0003c764,
+3c924	3c924	ERROR:dev_mid 5130 ack send faield %d	0003c848:0003c764,0003c848:0003c764,
+3ca23	3ca23	PsnHF	
+3ca4c	3ca4c	INFO:dev_mid 5133 query mid is not nego!	0003c9c6:0003c94c,0003c9c6:0003c94c,
+3ca78	3ca78	ERROR:dev_mid 5133 query alloc fail!	0003c9d0:0003c94c,0003c9d0:0003c94c,
+3caa4	3caa4	ERROR:dev_mid 5133 query send fail! ret:%d	0003ca34:0003c94c,0003ca34:0003c94c,
+3cb3c	3cb3c	ERROR:dev_mid 5133 query ack len invalid:%d/%d	0003cae6:-,0003cb04:-,0003cae6:-,0003cb04:-,
+3cb70	3cb70	ERROR:dev_mid 5133 query timeout!	0003caec:-,0003caec:-,
+3cbd0	3cbd0	,k ya	0003cbbc:0003cb98,0003cbbc:0003cb98,
+3cbe3	3cbe3	 k}*}+I	
+3cc44	3cc44	ERROR:dev_mid 5133 req invalid size %d %d	0003cbc2:0003cb98,0003cbc2:0003cb98,
+3cc70	3cc70	ERROR:dev_mid 5133 pro_data == NULL	0003cbca:0003cb98,0003cbca:0003cb98,
+3cd80	3cd80	INFO:[%s, %d] sender(%x)	0003ccc8:0003cc9c,0003ccc8:0003cc9c,
+3cd9c	3cd9c	ERROR:wlm_dev_mid_allocate_req invalid size %d %d	
+3cdd0	3cdd0	ERROR:[%s, %d] pro_data == NULL	0003cce0:0003cc9c,0003cce0:0003cc9c,
+3cdf4	3cdf4	INFO:wlm_get_local_dev_id type =%d ver=%d	
+3ce20	3ce20	INFO:get wlm_local_dev_id = 0x%x, role=%d, conn=%d ready=%d	
+3ce60	3ce60	INFO:get wlm_local_dev_id send to 0x%x faield %d	
+3ce94	3ce94	INFO:get wlm_local_dev_id send to 0x%x ok ack=%d	
+3cec9	3cec9	H@xpG	
+3cef3	3cef3	 INFO:wlm joystick mode sw from %d to %d	
+3cf4f	3cf4f	")F8F	
+3cf68	3cf68	INFO:wlm link ctrl %d	
+3cfa3	3cfa3	 INFO:lte connect state sw from %d to %d	
+3d00f	3d00f	 INFO:wlm link mode sw from %d to %d	
+3d0bb	3d0bb	 INFO:wlm liveview mode sw from %d to %d	
+3d19a	3d19a	<kAF F	
+3d260	3d260	INFO:hdvt_wlm info report event flag:%x	0003d13e:0003d0ec,0003d13e:0003d0ec,
+3d28c	3d28c	INFO:hdvt_wlm 0985 is waiting for topo info rpt	0003d14a:0003d0ec,0003d14a:0003d0ec,
+3d2c0	3d2c0	INFO:hdvt_wlm 0985 secu info not receive	0003d15a:0003d0ec,0003d15a:0003d0ec,
+3d2f0	3d2f0	ERROR:hdvt_wlm 0985 hdvt_get_dev_info ERR %d	0003d1c0:0003d0ec,0003d1c0:0003d0ec,
+3d347	3d347	  u3h	
+3d414	3d414	ERROR:local dev info init fail ret:%d	0003d34e:0003d324,0003d34e:0003d324,
+3d440	3d440	ERROR:sn sync register dev chg cb fail!	0003d36a:0003d324,0003d36a:0003d324,
+3d474	3d474	INFO:hdvt_wlm 0984 sn sync event flag:%x	0003d394:0003d324,0003d394:0003d324,
+3d4ec	3d4ec	wireless	0003d4a6:0003d4a0,0003d4a6:0003d4a0,
+3d4f8	3d4f8	ERROR:5101 find wireless link failure	0003d4e0:0003d4a0,0003d4e0:0003d4a0,
+3d6b5	3d6b5	G#FJFAFXF	
+3d6d8	3d6d8	ERROR:hdvt_mid 5151 msg len err: %d	0003d536:0003d524,0003d536:0003d524,
+3d700	3d700	ERROR:hdvt_mid 5151 msg protocol err: %d	0003d546:0003d524,0003d546:0003d524,
+3d730	3d730	ERROR:hdvt_mid 5151 cannt find assign dev, sn:	0003d590:0003d524,0003d590:0003d524,
+3d764	3d764	ERROR:hdvt_mid 5151 fwd v1 malloc err	0003d5c4:0003d524,0003d5c4:0003d524,
+3d790	3d790	ERROR:hdvt_mid 5151 fwd send err:%d	
+3d7b8	3d7b8	ERROR:hdvt_mid 5151 fwd v3 malloc err	0003d63a:0003d524,0003d63a:0003d524,
+3d7e0	3d7e0	ERROR:hdvt_mid 5151 ASSIGN_DEV msg len err: %d	
+3d814	3d814	ERROR:hdvt_mid 5151 fusion msg only support v3	0003d65c:0003d524,0003d65c:0003d524,
+3d84c	3d84c	ERROR:hdvt_mid 5151 fwd fusion msg v3 malloc err	0003d6d0:0003d524,0003d6d0:0003d524,
+3d8eb	3d8eb	x`shh	
+3d93b	3d93b	x`J1y	
+3d983	3d983	~bi!~`	
+3da34	3da34	ERROR:[pwr_ctrl] error: data_len=%u expect len=%u	0003d8a8:0003d880,0003d8a8:0003d880,
+3da68	3da68	ERROR:[pwr_ctrl] error: power level:%u	0003d8ba:0003d880,0003d8ba:0003d880,
+3da94	3da94	WARNING:wlm_power_config_req msg error:%d	
+3dac4	3dac4	INFO:[pwr_ctrl]pwr state change %u => %u	0003d950:0003d880,0003d950:0003d880,
+3daf0	3daf0	<SDRAP>[T=EVENT]PWR_CTRL="INFO:pwr mode change: %u->%u" 	
+3db4d	3db4d	DEx*D	
+3db70	3db70	INFO:abl_nego 5141 tlv parse len err, hope len:%d cur len%d	0003db5e:0003db3c,0003db5e:0003db3c,
+3dbe0	3dbe0	INFO:dev_mid 5121 wlm_v3_route_autotest	0003dbbc:0003dbb4,0003dbbc:0003dbb4,
+3dc10	3dc10	INFO:dev_mid 5121 invalid test operation:%d	
+3dc73	3dc73	#jF)F	
+3dc8c	3dc8c	INFO:dev_mid 5121 ECHO TEST	
+3dcb0	3dcb0	ERROR:dev_mid 5121 v3 echo ack err %d	
+3ddbd	3ddbd	Id"hF	
+3de30	3de30	../../rtos/kernel/native_os/freertos_mit/Source/event_groups.c	0003de02:0003ddf4,0003de14:0003ddf4,0003de02:0003ddf4,0003de14:0003ddf4,
+3dea3	3dea3	  w F8	
+3deac	3deac	../../rtos/kernel/native_os/freertos_mit/Source/event_groups.c	0003de8c:0003de80,0003de8c:0003de80,
+3df74	3df74	../../rtos/kernel/native_os/freertos_mit/Source/event_groups.c	0003defe:0003deec,0003df12:0003deec,0003defe:0003deec,0003df12:0003deec,
+3e026	3e026	RF)F@F	
+3e094	3e094	&hRF)F0F	
+3e0bc	3e0bc	../../rtos/kernel/native_os/freertos_mit/Source/event_groups.c	0003dfde:0003dfc4,0003dff0:0003dfc4,0003e002:0003dfc4,0003e016:0003dfc4,0003dfde:0003dfc4,0003dff0:0003dfc4,0003e002:0003dfc4,0003e016:0003dfc4,
+3e109	3e109	 (p(x	
+3e224	3e224	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e218:0003e1f0,0003e218:0003e1f0,
+3e2c8	3e2c8	KF:F1F@F	
+3e2d8	3e2d8	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e28e:0003e278,0003e2b2:0003e278,0003e28e:0003e278,0003e2b2:0003e278,
+3e343	3e343	c!ha`	
+3e3bc	3e3bc	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e38c:0003e310,0003e37e:0003e310,0003e38c:0003e310,0003e37e:0003e310,
+3e484	3e484	:FYF F	0003e476:0003e3f8,0003e47a:0003e3f8,0003e476:0003e3f8,0003e47a:0003e3f8,
+3e54c	3e54c	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e412:0003e3f8,0003e428:0003e3f8,0003e440:0003e3f8,0003e458:0003e3f8,0003e412:0003e3f8,0003e428:0003e3f8,0003e440:0003e3f8,0003e458:0003e3f8,
+3e609	3e609	k:FIF F	
+3e65c	3e65c	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e59e:0003e588,0003e5b4:0003e588,0003e5cc:0003e588,0003e648:0003e588,0003e59e:0003e588,0003e5b4:0003e588,0003e5cc:0003e588,0003e648:0003e588,
+3e748	3e748	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e6a4:0003e694,0003e6b6:0003e694,0003e6cc:0003e694,0003e72c:0003e694,0003e6a4:0003e694,0003e6b6:0003e694,0003e6cc:0003e694,0003e72c:0003e694,
+3e8ac	3e8ac	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e796:0003e780,0003e7ae:0003e780,0003e7c6:0003e780,0003e796:0003e780,0003e7ae:0003e780,0003e7c6:0003e780,
+3e93a	3e93a	DPIF F	
+3e998	3e998	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e8fa:0003e8e8,0003e912:0003e8e8,0003e97c:0003e8e8,0003e8fa:0003e8e8,0003e912:0003e8e8,0003e97c:0003e8e8,
+3eb30	3eb30	../../rtos/kernel/native_os/freertos_mit/Source/queue.c	0003e9e6:0003e9d0,0003e9f8:0003e9d0,0003ea10:0003e9d0,0003e9e6:0003e9d0,0003e9f8:0003e9d0,0003ea10:0003e9d0,
+3eb9b	3eb9b	hkh"h	
+3ebe0	3ebe0	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003eb7c:0003eb6c,0003eb8c:0003eb6c,0003eb7c:0003eb6c,0003eb8c:0003eb6c,
+3ec98	3ec98	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003ec3c:0003ec1c,0003ec4a:0003ec1c,0003ec3c:0003ec1c,0003ec4a:0003ec1c,
+3ee0c	3ee0c	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003ecec:0003ecd0,0003ecfc:0003ecd0,0003ede0:0003ecd0,0003ed5e:0003ecd0,0003ecec:0003ecd0,0003ecfc:0003ecd0,0003ede0:0003ecd0,0003ed5e:0003ecd0,
+3ef1e	3ef1e	8Mhh b	
+3efc4	3efc4	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003ee6c:0003ee50,0003ee7c:0003ee50,0003ef0c:0003ee50,0003eef6:0003ee50,0003ee6c:0003ee50,0003ee7c:0003ee50,0003ef0c:0003ee50,0003eef6:0003ee50,
+3f02c	3f02c	/M(h D	
+3f07d	3f07d	m0`(h D	
+3f0b4	3f0b4	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003f020:0003f008,0003f020:0003f008,
+3f217	3f217	@;C3a	
+3f26f	3f26f	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3f2e2	3f2e2	`e"m!k	
+3f307	3f307	C*a m c	
+3f313	3f313	a k*i	
+3f35b	3f35b	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3f3a4	3f3a4	(O!k:h	
+3f3bf	3f3bf	a k"N	
+3f3eb	3f3eb	C:a8h	
+3f3f1	3f3f1	k c:i	
+3f48b	3f48b	`2JPk	
+3f494	3f494	1Mhh b	
+3f520	3f520	../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	0003f45e:0003f450,0003f45e:0003f450,
+3f5ed	3f5ed	` kCF/i	
+3f5f8	3f5f8	:C*a0J	
+3f683	3f683	 ../../rtos/kernel/native_os/freertos_mit/Source/tasks.c	
+3f6f7	3f6f7	T3F:FAFHF	
+3f70c	3f70c	../../rtos/kernel/native_os/freertos_mit/Source/timers.c	0003f6e6:0003f6c8,0003f6e6:0003f6c8,
+3f79f	3f79f	 Tmr Svc	
+3f7ac	3f7ac	../../rtos/kernel/native_os/freertos_mit/Source/timers.c	0003f78c:0003f748,0003f78c:0003f748,
+3f829	3f829	" hiF	
+3f841	3f841	#JFiF	
+3f84c	3f84c	../../rtos/kernel/native_os/freertos_mit/Source/timers.c	0003f804:0003f7e8,0003f804:0003f7e8,
+3f89f	3f89f	H*FiF	
+3f96b	3f96b	 3FRFAF	
+3f984	3f984	hh Ch`	0003f97c:0003f8b4,0003f97c:0003f8b4,
+3f99c	3f99c	INFO:Trying to add endpoint 0x%x without dropping it.	0003f93a:0003f8b4,0003f93a:0003f8b4,
+3f9d8	3f9d8	INFO:xHCI %s called with enabled ep %p	0003f952:0003f8b4,0003f952:0003f8b4,
+3fa04	3fa04	INFO:%s: Could not get input context, bad type.	0003f962:0003f8b4,0003f962:0003f8b4,
+3fb4f	3fb4f	!2F8F	
+3fb64	3fb64	 a`a F	
+3fbff	3fbff	7`k9F	
+3fd01	3fd01	#BF1F F	
+3fd47	3fd47	1)F F	
+3fd6c	3fd6c	INFO:Error while assigning device slot ID	
+3fd9c	3fd9c	INFO:Max number of devices this xHCI host supports is %u.	
+3fde0	3fde0	INFO:Could not allocate xHCI USB device data structures	
+3fe73	3fe73	!a`!`(z	
+3fe85	3fe85	AA` F	
+3fe90	3fe90	../../rtos/drivers/usb/cherry-usb/port/xhci/usb_hc_xhci.c	0003fe2c:0003fe1c,0003fe2c:0003fe1c,
+3fecc	3fecc	ERROR:usb assert %s %d	0003fe32:0003fe1c,0003fe32:0003fe1c,
+3ff78	3ff78	DEBUG:%s num_segs %d	0003fefc:0003feec,0003fefc:0003feec,
+3ff94	3ff94	ERROR:%s prev alloc failed	0003ff20:0003feec,0003ff20:0003feec,
+40061	40061	!JF0F	
+4006f	4006f	!JF0F	
+40091	40091	bAb\0	
+4010c	4010c	INFO:Bad Slot ID %d	
+402a2	402a2	2F)FPF	
+402d4	402d4	2F)FPF	
+402f8	402f8	INFO:%s: Could not get input context, bad type.	000401fc:00040170,000401fc:00040170,
+404fc	404fc	INFO:Not enough bandwidth on HS bus for newly activated TT.	000403e4:00040330,000403e4:00040330,
+40540	40540	INFO:Not enough bandwidth. Proposed: %u, Max: %u	000404e6:00040330,000404e6:00040330,
+405f7	405f7	`!hXF	
+4061f	4061f	 h` F	
+40644	40644	INFO:%s: Could not get input context, bad type.	00040634:00040574,00040634:00040574,
+40a28	40a28	INFO:%s: Could not get input context, bad type.	00040900:00040864,00040900:00040864,
+40a5c	40a5c	INFO:Not enough bandwidth	00040942:00040864,00040942:00040864,
+40a7c	40a7c	INFO:Error xhci_configure_endpoint timeout	000409a4:00040864,000409a4:00040864,
+40b28	40b28	INFO:ERROR: unexpected command completion code 0x%x.	00040ade:00040aac,00040ade:00040aac,
+40b60	40b60	INFO:Timeout while waiting for configure endpoint command	00040ae6:00040aac,00040ae6:00040aac,
+40ba4	40ba4	INFO:Not enough bandwidth for new device state.	00040afe:00040aac,00040afe:00040aac,
+40c6f	40c6f	FBI0F	
+40df6	40df6	"F9F@F	
+40e1c	40e1c	INFO:Could not get input context, bad type.	00040de6:00040d80,00040de6:00040d80,
+40f7f	40f7f	GDEBUG:ctx[0]=0x%x	
+40f98	40f98	DEBUG:ctx[1]=0x%x	
+40fac	40fac	DEBUG: ep_type=%d, mps=%d	
+40fc8	40fc8	DEBUG:deq_low=0x%x	
+40fe0	40fe0	DEBUG:deq_high=0x%x	
+40ff8	40ff8	DEBUG:length=0x%x	
+41087	41087	GDEBUG:===input ctx====	
+410a8	410a8	DEBUG:add=0x%x	00041022:0004100c,00041022:0004100c,
+410bc	410bc	DEBUG:del=0x%x	0004102c:0004100c,0004102c:0004100c,
+410d0	410d0	DEBUG:===slot ctx====	00041040:0004100c,00041040:0004100c,
+410e8	410e8	DEBUG:===ep-%d ctx====	00041062:0004100c,00041062:0004100c,
+41104	41104	DEBUG:	
+4115f	4115f	GDEBUG:ctx[0]=0x%x	
+41178	41178	DEBUG: route=0x%x	00041122:00041110,00041122:00041110,
+4118c	4118c	DEBUG:ctx[1]=0x%x	00041132:00041110,00041132:00041110,
+411a0	411a0	DEBUG:ctx[2]=0x%x	0004113c:00041110,0004113c:00041110,
+411b4	411b4	DEBUG: tt-port=0x%x, tt-hub-slot=0x%x	00041144:00041110,00041144:00041110,
+411dc	411dc	DEBUG:ctx[3]=0x%x	
+41209	41209	F:F)F0F	
+41217	41217	`ahA`	
+41458	41458	 66`v`O	
+414ad	414ad	@(a&h	
+414e8	414e8	INFO:%s ep_info %d	000414a6:0004122c,000414a6:0004122c,
+41504	41504	INFO:%s ep_info2 %d	000414ba:0004122c,000414ba:0004122c,
+4151c	4151c	INFO:%s deq %d	000414d0:0004122c,000414d0:0004122c,
+41530	41530	INFO:%s tx_info %d	000414d8:0004122c,000414d8:0004122c,
+415d4	415d4	INFO:ERROR: unexpected command completion code 0x%x.	00041588:00041548,00041588:00041548,
+4160c	4160c	INFO:Timeout while waiting for evaluate context command	00041590:00041548,00041590:00041548,
+4164c	4164c	INFO:WARN: slot not enabled for evaluate context command.	0004159e:00041548,0004159e:00041548,
+41694	41694	INFO:WARN: Max Exit Latency too large	000415c6:00041548,000415c6:00041548,
+41705	41705	%>h@.	
+4179d	4179d	F i@h@	
+417c9	417c9	")F F	
+418fc	418fc	2F!FPF	
+41906	41906	JF!FPF	
+41968	41968	INFO:Slot %u endpoint %u not removed from BW list!	000418ee:00041890,000418ee:00041890,
+41a0c	41a0c	=FEE/h	000419e2:000419a0,000419e2:000419a0,
+41a9b	41a9b	y(F1F	
+41ae9	41ae9	#(F1F	
+41b08	41b08	INFO:unknow udev speed	00041afc:00041a70,00041afc:00041a70,
+41d98	41d98	 0pGp	
+41ddc	41ddc	INFO:Host not halted after %u microseconds.	00041dbe:00041d9c,00041dbe:00041d9c,
+41e6f	41e6f	F(h@(	
+41eec	41eec	@+(FBF#	
+41ef9	41ef9	FDFAF2F(F	
+41f4a	41f4a	(h@(*	
+42061	42061	#2FaF	
+421e6	421e6	)h@)O	
+421f8	421f8	)h@)F	
+422a7	422a7	NINFO:get ext port status invalid parameter	
+422dc	422dc	INFO:USB core suspending device not in U0/U1/U2.	
+42313	42313	 INFO:slot_id is zero	
+4232c	4232c	INFO:Cannot set link state.	
+4234c	4234c	INFO:Can't set compliance mode when port is connected	
+42437	42437	H"FAF	
+4245b	4245b	"AFHF	
+424b8	424b8	ERROR:wait timeout, portsc=0x%x!!!	00042474:00042414,00042474:00042414,
+424e8	424e8	ERROR:only support speed > high speed rc = %d	0004249e:00042414,0004249e:00042414,
+42567	42567	` `qz2	
+425fd	425fd	C!`qx`h@	
+42624	42624	../../rtos/drivers/usb/cherry-usb/port/xhci/usb_hc_xhci.c	00042530:00042518,000425a4:00042518,00042530:00042518,000425a4:00042518,
+42660	42660	ERROR:usb assert %s %d	00042536:00042518,000425a6:00042518,00042536:00042518,000425a6:00042518,
+42680	42680	DEBUG:%s	0004253e:00042518,0004253e:00042518,
+42690	42690	ERROR:%s allocate memory failed size = %d!!!	0004258e:00042518,0004258e:00042518,
+426f8	426f8	DEBUG:%s num_trbs_free %d cycle_state %d enqueue 0x%p	000426ea:000426c0,000426ea:000426c0,
+427a0	427a0	@02F)F@F	
+427b2	427b2	8D c`k	
+42860	42860	DEBUG:%s	000427fc:000427f0,000427fc:000427f0,
+42870	42870	ERROR:%s prev or next is NULL 	00042842:000427f0,00042842:000427f0,
+42b1c	42b1c	micro	00042afc:00042ad0,00042afc:00042ad0,
+42b24	42b24	INFO:ep %#x - rounding interval to %d %sframes	00042b00:00042ad0,00042b00:00042ad0,
+42bf3	42bf3	  enabled,	
+42c04	42c04	 powered,	00042bde:00042bac,00042bde:00042bac,
+42c10	42c10	WARNING:%s port #%d: 0x%08x,%s%s pls %d, speed %d [%s]	00042bdc:00042bac,00042bdc:00042bac,
+42dec	42dec	KF"F9F	
+42f9b	42f9b	@"j@F	
+4308f	4308f	b3F"FAF8F	
+43208	43208	(h8B:	
+432a8	432a8	INFO:%s: Could not get input context, bad type.	00043214:0004311c,00043214:0004311c,
+43360	43360	INFO:Host controller not halted, aborting reset.	00043352:000432e0,00043352:000432e0,
+433de	433de	;F!FXF	
+43444	43444	DEBUG:%s	000433a8:00043398,000433a8:00043398,
+43454	43454	ERROR:%s segments alloc failed	000433f2:00043398,000433f2:00043398,
+43478	43478	ERROR:%s fail	000433fc:00043398,000433fc:00043398,
+43488	43488	ERROR:%s ring init alloc failed	00043414:00043398,00043414:00043398,
+434bb	434bb	yD IF	
+434cf	434cf	c&c`b	
+434e4	434e4	3F!FPF	
+43565	43565	#"F9F@F	
+43691	43691	G h?#	
+43729	43729	 `` F	
+43734	43734	DEBUG:%s cycle_state = %d max_packet = %d	0004364e:00043638,0004364e:00043638,
+43764	43764	DEBUG:%s seg ring trb num %d	00043672:00043638,00043672:00043638,
+43784	43784	DEBUG:%s trbs i %d addr 0x%p 0x%x 0x%x 0x%x 0x%x 	0004368c:00043638,000436b8:00043638,0004368c:00043638,000436b8:00043638,
+437b8	437b8	ERROR:%s bounce_buf alloc failed	000436e6:00043638,000436e6:00043638,
+437dc	437dc	DEBUG:%s trbs i %d addr 0x%p	0004370e:00043638,0004370e:00043638,
+43867	43867	 `` F	
+4387b	4387b	  ` i	
+4389b	4389b	  ` i	
+43971	43971	*x``i	
+4398c	4398c	INFO:Slot ID %d is not assigned to this device	
+43bc4	43bc4	address	
+43bd0	43bd0	context	
+43bdc	43bdc	INFO:Virt dev invalid for slot_id 0x%x!	
+43c08	43c08	INFO:%s: Could not get input context, bad type.	
+43c3c	43c3c	INFO:Error xhci_setup_device timeout	
+43c68	43c68	INFO:Timeout while waiting for setup device command	
+43ca0	43ca0	INFO:Setup ERROR: setup %s command for slot %d.	
+43cd4	43cd4	INFO:Device not responding to setup %s.	
+43d00	43d00	INFO:ERROR: Incompatible device for setup %s command	
+43d6d	43d6d	  f F	
+43d82	43d82	 iAh!	
+43e40	43e40	#FZF9F	
+43e75	43e75	#ZF1F	
+43ed4	43ed4	INFO:Timeout while waiting for stop endpoint command	00043eb4:00043db4,00043eb4:00043db4,
+43fe6	43fe6	+F2F9F F	00043fc4:00043fb2,00043fc4:00043fb2,
+4407c	4407c	*FIFPF	0004406c:00044044,0004406c:00044044,
+441df	441df	'w`&`	
+441f4	441f4	#FJFQF@F	
+4421d	4421d	!SF"F@F	
+44277	44277	!SF"F@F	
+442af	442af	!SF"F@F	
+44301	44301	F`h#i	
+4431d	4431d	F!F*F0F	
+443f8	443f8	@cIF(F	
+44443	44443	`F`8F	
+4445d	4445d	h"F8F	
+44490	44490	INFO:%s: Could not get input context, bad type.	00044480:00044430,00044480:00044430,
+44b32	44b32	b$C4 	
+44c0b	44c0b	P%@Fpg`	
+44c2d	44c2d	RwbVr	
+44c4a	44c4a	ftGd$T	
+44ca2	44ca2	uJTZ7j	
+44cc5	44cc5	ld\EL	
+44ce3	44ce3	n6~UNt^	
+450b9	450b9	Qkkbal	
+45315	45315	wn>Jj	
+45676	45676	k5c|w{	
+458a0	458a0	link_send_raw	
+45948	45948	lib_route_port	00024a6c:00024a30,00024a6c:00024a30,
+45957	45957	lib_route_add_default	
+4596d	4596d	lib_route_add	00024750:00024718,00024750:00024718,
+4597b	4597b	lib_route_modify	00024926:0002490c,00024926:0002490c,
+45a3c	45a3c	get_udc_id	00017d00:00017ce4,00017d00:00017ce4,
+45aa0	45aa0	dwc3_gadget_ep_enable	
+45ab6	45ab6	dwc3_gadget_ep_disable	00013b5c:00013b54,00013b5c:00013b54,
+45acd	45acd	dwc3_gadget_ep_alloc_request	00013a38:00013a10,00013a38:00013a10,
+45aea	45aea	__dwc3_gadget_ep_queue	00004e72:00004d88,00004e72:00004d88,
+45b01	45b01	dwc3_gadget_ep_queue	00013ce2:000370e8,00013ce2:000370e8,
+45b16	45b16	usbd_ep_open	00037032:00036ffc,00037032:00036ffc,
+45b23	45b23	usbd_ep_close	00036f48:00036f3c,00036f48:00036f3c,
+45b31	45b31	usbd_ep_set_req	
+45b41	45b41	usbd_ep_start_write	00037234:000371e0,00037234:000371e0,
+45b55	45b55	usbd_ep_start_queue	0003712a:000370e8,0003712a:000370e8,
+45b69	45b69	usbd_ep_start_read	000371a8:0003727c,000371a8:0003727c,
+45b7c	45b7c	usbd_fill_ss_descriptor	00037d1c:00037d00,00037d1c:00037d00,
+45b94	45b94	usbd_set_interface	0003822e:-,0003822e:-,
+45ba7	45ba7	usbd_class_event_notify_handler	00036b26:00036ac8,00036b34:00036ac8,00036ae0:00036ac8,00036b26:00036ac8,00036b34:00036ac8,00036ae0:00036ac8,
+45bc7	45bc7	usbd_swtich_ss	
+45bd6	45bd6	usbd_swtich_hs	
+45be5	45be5	usbd_desc_register	00036e42:00036e24,00036e42:00036e24,
+45bf8	45bf8	usbd_deinitialize	00036de2:00036dd4,00036de2:00036dd4,
+45c0a	45c0a	usbh_find_class_driver	
+45c21	45c21	usbh_hport_activate_ep0	
+45c39	45c39	usbh_hport_deactivate_ep0	00038f0c:00038f04,00038f0c:00038f04,
+45c53	45c53	usbh_hport_activate_epx	00038e66:00038e4c,00038e66:00038e4c,
+45c6b	45c6b	usbh_enumerate	
+45c7a	45c7a	usbh_release	
+45c87	45c87	bulk_notify_handler	0000ac16:-,0000abfe:-,0000abf2:-,0000abec:-,0000abe0:-,0000ac24:-,0000abd8:-,0000ac16:-,0000abfe:-,0000abf2:-,0000abec:-,0000abe0:-,0000ac24:-,0000abd8:-,
+45ca8	45ca8	usbh_hub_events	
+45cb8	45cb8	usbh_roothub_device_disconnect	
+45cd7	45cd7	usbh_hub_unregister	00039324:0003931c,00039324:0003931c,
+45ceb	45ceb	usbh_hub_release	
+45cfc	45cfc	mfi_notify_handler	000285ec:-,000285d4:-,000285c8:-,000285c2:-,000285b4:-,000285fa:-,000285ec:-,000285d4:-,000285c8:-,000285c2:-,000285b4:-,000285fa:-,
+45d0f	45d0f	dji_video_notify_handler	00011848:-,0001182e:-,00011820:-,0001181a:-,0001180c:-,00011856:-,00011848:-,0001182e:-,00011820:-,0001181a:-,0001180c:-,00011856:-,
+45d28	45d28	usbd_alloc_desc	00036990:0003692c,00036990:0003692c,
+45d38	45d38	usbd_fill_intf_desc	00037912:00037894,00037912:00037894,
+45d4c	45d4c	usbd_create_gadget	00036cd2:00036ca4,00036cee:00036ca4,00036cd2:00036ca4,00036cee:00036ca4,
+45d5f	45d5f	usbd_destroy_gadget	00036e80:00036e74,00036e80:00036e74,
+45d73	45d73	gadget_start	000168a6:00016890,000168c8:00016890,000168a6:00016890,000168c8:00016890,
+45d80	45d80	data_set_alt	0000e7d8:-,0000e808:-,0000e7d8:-,0000e808:-,
+45d8d	45d8d	data_suspend	0000e886:-,0000e886:-,
+45d9a	45d9a	data_put_write_sg	0000aa7a:0000a9d4,0000aa7a:0000a9d4,
+45dac	45dac	bulk_open	
+45db6	45db6	bulk_close	
+45dc1	45dc1	bulk_init	0000a950:0000a948,0000a950:0000a948,
+45dcb	45dcb	bulk_data_bind_ep	0000a6be:0000a6b0,0000a6be:0000a6b0,
+45ddd	45ddd	bulk_dev_init	0000a7f4:0000a7cc,0000a810:0000a7cc,0000a7f4:0000a7cc,0000a810:0000a7cc,
+45deb	45deb	acm_init	00008476:00008408,00008476:00008408,
+45df4	45df4	acm_data_bind_ep	00008122:00008108,00008122:00008108,
+45e05	45e05	acm_set_alt	000087a2:0000873c,000087a2:0000873c,
+45e11	45e11	acm_suspend	00008846:00008834,00008846:00008834,
+45e1d	45e1d	acm_dev_init	00008288:00008260,000082a6:00008260,00008288:00008260,000082a6:00008260,
+45e2a	45e2a	mfi_iap2_bind	00028436:00037894,00028436:00037894,
+45e38	45e38	mfi_nt_bind	0002846a:00037894,0002846a:00037894,
+45e44	45e44	mfi_disable	000284f4:000284e4,000284f4:000284e4,
+45e50	45e50	mfi_iap2_set_alt	
+45e61	45e61	mfi_nt_set_alt	
+45e70	45e70	mfi_set_intf	00028868:-,00028868:-,
+45e7d	45e7d	mfi_suspend	00028a48:-,00028a48:-,
+45e89	45e89	mfi_unbind	00028aa0:00028a98,00028af6:00028a98,00028aa0:00028a98,00028af6:00028a98,
+45e94	45e94	f_mfi_register	
+45ea3	45ea3	f_mfi_unregister	
+45eb4	45eb4	mfi_set_iap2_ep	0002874a:00028738,0002874a:00028738,
+45ec4	45ec4	mfi_set_nt_ep	0002891e:0002890c,0002891e:0002890c,
+45ed2	45ed2	ep_limit_read_put	000154e8:00015490,000154e8:00015490,
+45ee4	45ee4	ep_trans_write_alloc	00015710:000156dc,00015710:000156dc,
+45ef9	45ef9	video_set_alt	0003b0ac:0003b098,0003b0e4:0003b098,0003b0ac:0003b098,0003b0e4:0003b098,
+45f07	45f07	video_get_dev	
+45f15	45f15	video_get_dev_by_interface	0003af7a:0003af68,0003af9c:0003af68,0003afa8:0003af68,0003af7a:0003af68,0003af9c:0003af68,0003afa8:0003af68,
+45f30	45f30	video_bind_ep	0003ac8a:0003ac7c,0003ac8a:0003ac7c,
+45f3e	45f3e	video_dev_init	0003adbc:0003ada0,0003ae6c:0003ada0,0003ae2e:0003ada0,0003adbc:0003ada0,0003ae6c:0003ada0,0003ae2e:0003ada0,
+45fa8	45fa8	usb_hc_malloc_align16z_64KB_inner	00035274:00035228,00035274:00035228,
+45fca	45fca	xhci_hub_reset	00042436:00042414,00042436:00042414,
+45fd9	45fd9	xhci_cmd_submit	00040806:00040790,00040806:00040790,
+45fe9	45fe9	xhci_cmd_epx_submit	0004077e:00040708,0004077e:00040708,
+45ffd	45ffd	xhci_cmd_configure_epx_endpoint	00038c64:00038a5c,00038c64:00038a5c,
+4601d	4601d	xhci_cmd_evaluate_context	
+46037	46037	xhci_cmd_reset_epx_endpoint	00038c1e:00038a5c,00038c1e:00038a5c,
+46053	46053	xhci_controller_configure	
+4606d	4606d	xhci_initialize_ring_info	000426ec:000426c0,000426ec:000426c0,
+46087	46087	xhci_segment_alloc	00043646:00043638,00043670:00043638,0004368e:00043638,000436ba:00043638,000436fe:00043638,000436e8:00043638,00043646:00043638,00043670:00043638,0004368e:00043638,000436ba:00043638,000436fe:00043638,000436e8:00043638,
+4609a	4609a	xhci_link_segments	00042802:000427f0,00042802:000427f0,
+460ad	460ad	xhci_alloc_segments_for_ring	0003fefe:0003feec,0003ff22:0003feec,0003fefe:0003feec,0003ff22:0003feec,
+460ca	460ca	xhci_ring_alloc	000433b0:00043398,000433f4:00043398,000433fe:00043398,00043416:00043398,000433b0:00043398,000433f4:00043398,000433fe:00043398,00043416:00043398,
+460da	460da	xhci_controller_setup	
+460f0	460f0	xhci_inctx_config_ep	00042540:00042518,0004258c:00042518,00042540:00042518,0004258c:00042518,
+46105	46105	room_on_ring	
+46112	46112	xhci_link_rings	
+46122	46122	xhci_ring_expansion	
+46136	46136	prepare_transfer	
+46147	46147	xhci_queue_bulk	
+46157	46157	usbh_device_unmount_done_callback	
+46179	46179	usbh_evts_thread_stop	
+4618f	4618f	usbh_ep0_pipe_reconfigure	
+461a9	461a9	usbh_get_period	00038df6:00038de8,00038df6:00038de8,
+461b9	461b9	usbh_pipe_alloc	
+461c9	461c9	xhci_unmap_td_bounce_buffer	
+461e5	461e5	usbh_epx_pipe_alloc	00038aea:00038a5c,00038b0a:00038a5c,00038bd2:00038a5c,00038c52:00038a5c,00038c8e:00038a5c,00038aea:00038a5c,00038b0a:00038a5c,00038bd2:00038a5c,00038c52:00038a5c,00038c8e:00038a5c,
+461f9	461f9	usbh_pipe_free	00039364:00039350,00039364:00039350,
+46208	46208	usbh_epx_pipe_free	
+4621b	4621b	finish_td	
+46225	46225	process_bulk_intr_td	
+4623a	4623a	handle_tx_event	
+4624a	4624a	USBH_IRQHandler	
+46390	46390	usb_set_configuration	00036562:000363f8,00036530:000363f8,00036562:000363f8,00036530:000363f8,
+463a6	463a6	usb_dev_deinit	00034abe:00034aa8,00034b14:00034aa8,00034abe:00034aa8,00034b14:00034aa8,
+463b5	463b5	host_enum_device	
+46408	46408	xhci_endpoint_init	000414a8:0004122c,000414bc:0004122c,000414c6:0004122c,000414da:0004122c,000414a8:0004122c,000414bc:0004122c,000414c6:0004122c,000414da:0004122c,
+4646c	4646c	check_trb_math	00042e8a:00042c78,00042e8a:00042c78,
+46484	46484	xhci_check_maxpacket	00040636:00040574,00040636:00040574,
+46499	46499	xhci_urb_enqueue	00044140:00044124,00044140:00044124,
+464aa	464aa	xhci_drop_endpoint	
+464bd	464bd	xhci_add_endpoint	0003f8c4:0003f8b4,0003f954:0003f8b4,0003f964:0003f8b4,0003f8c4:0003f8b4,0003f954:0003f8b4,0003f964:0003f8b4,
+464cf	464cf	xhci_zero_in_ctx	00044482:00044430,00044482:00044430,
+464e0	464e0	xhci_reserve_bandwidth	00043216:0004311c,00043216:0004311c,
+464f7	464f7	xhci_configure_endpoint	00040906:00040864,00040906:00040864,
+46520	46520	xhci_check_bandwidth	00040182:00040170,000401fe:00040170,00040182:00040170,000401fe:00040170,
+46535	46535	xhci_reset_bandwidth	
+4654a	4654a	xhci_setup_input_ctx_for_quirk	
+46569	46569	xhci_discover_or_reset_device	
+46598	46598	xhci_free_dev	0004177a:00041758,00041790:00041758,000417d6:00041758,0004177a:00041758,00041790:00041758,000417d6:00041758,
+465b8	465b8	xhci_setup_device	
+465dc	465dc	xhci_update_hub_device	
+4667c	4667c	usb_conn_cb_bulk	
+4668d	4668d	usb_conn_cb_device	00034858:00034848,00034858:00034848,
+466a0	466a0	usb_host_start	000352bc:000352b4,000352bc:000352b4,
+466af	466af	usb_host_stop	00035386:0003537c,000353b6:0003537c,00035386:0003537c,000353b6:0003537c,
+466bd	466bd	usb_device_start	00034b96:00034b88,00034b96:00034b88,
+466ce	466ce	usb_device_stop	00034c3c:00034c34,00034c62:00034c34,00034c3c:00034c34,00034c62:00034c34,
+466de	466de	usb_manage_stop	000357b8:000357b0,000357b8:000357b0,
+466ee	466ee	usb_manage_init	000354ae:000354a0,000354ae:000354a0,
+46720	46720	usb_drv_init	
+4672d	4672d	usb_drv_deinit	00034cec:00034cdc,00034cec:00034cdc,
+4673c	4673c	usb_manage_init0	000355c0:000355b0,000355c0:000355b0,
+4674d	4674d	usb_manage_init1	00035608:000355f8,00035608:000355f8,
+4675e	4675e	show_usb_connect_status	000304a2:0003048c,000304a2:0003048c,
+46776	46776	show_usb_connect_speed	
+4687d	4687d	bsp_init	0000a3dc:0000a3bc,0000a3f0:0000a3bc,0000a3dc:0000a3bc,0000a3f0:0000a3bc,
+46a94	46a94	bsp_get_build_info	0000a2b4:0000a250,0000a2b4:0000a250,
+46c40	46c40	high_traffic_ch_setup_cb	00020768:-,00020768:-,
+46cf4	46cf4	ch_video_gnd_usb_send	0000ce42:0000cd34,0000cd66:0000cd34,0000ce42:0000cd34,0000cd66:0000cd34,
+46dcc	46dcc	dji_pro_v3_client_sync_req_cb	000108d8:00010880,000108d8:00010880,
+46dfc	46dfc	local_cmd_check_req_timeout	00026478:-,00026478:-,
+46e18	46e18	local_cmd_send_init	
+46e3c	46e3c	local_cmd_sync_req_cb	
+46e64	46e64	local_cmd_get_cb_from_list	00026564:0002650c,00026564:0002650c,
+46e7f	46e7f	local_cmd_task_init	
+46f60	46f60	remote_cmd_check_req_timeout	0002ba8c:-,0002ba8c:-,
+46f7d	46f7d	remote_cmd_send_init	
+46fa4	46fa4	remote_cmd_sync_req_cb	
+46fcc	46fcc	remote_cmd_get_cb_from_list	
+46fe8	46fe8	remote_cmd_get_cb_from_array	
+47005	47005	ipc_v1_remote_write	0002277c:00022708,0002277c:00022708,
+4716d	4716d	Qkkbal	
+473c9	473c9	wn>Jj	
+47ebc	47ebc	sparrow system is fault.	000282bc:00028258,000282bc:00028258,
+47ed6	47ed6	`~!@#$^&Dump Data: 	000282c8:00028258,000282c8:00028258,
+47eea	47eea	Dump end	000283d2:00028258,000283d2:00028258,
+47ef4	47ef4	Name: %s_crash.bin	000282e0:00028258,000282e0:00028258,
+47f08	47f08	ipc_v1_write_with_bitmap_pri	
+47f25	47f25	s2_p2mp_ping_v1	
+47f44	47f44	remote_p2mp_ping_req_cb	
+47f98	47f98	test_v3_ping_sync	0003237c:-,0003237c:-,
+48950	48950	s2_link_dyn_add_capture	0002d850:0002d80c,0002d850:0002d80c,
+48968	48968	s2_link_dyn_del_capture	0002d8be:0002d89c,0002d8be:0002d89c,
+48980	48980	dump_dyn_cap_port	
+48ee8	48ee8	hdvt_get_version	0001cf22:0001ce94,0001cf22:0001ce94,
+48ef9	48ef9	sys_get_unique_string	00031754:000316f0,00031754:000316f0,
+48f0f	48f0f	sys_set_power_mode	
+48f22	48f22	sys_set_power_mode_with_ack	00031a32:00031a14,00031a4c:00031a14,00031a32:00031a14,00031a4c:00031a14,
+48f3e	48f3e	2024-12-11	00031722:000316f0,000282fc:00028258,0000a0f4:-,00031722:000316f0,000282fc:00028258,0000a0f4:-,
+48f49	48f49	15:26:32	00031732:000316f0,00028302:00028258,0000a0f0:-,00031732:000316f0,00028302:00028258,0000a0f0:-,
+48f52	48f52	zv902_gls	0000a0f8:-,0000a0f8:-,
+48f5c	48f5c	global_time_sync_forward	
+48f84	48f84	wlm_get_local_dev_id	0003ccb8:0003cc9c,0003ccde:0003cc9c,0003ccb8:0003cc9c,0003ccde:0003cc9c,
+48fa4	48fa4	hd_dynamic_pwr_ctrl	00019bb0:-,00019bb0:-,
+48ff4	48ff4	hdvt_register_event_subscriber	0001d724:-,0001d6e0:0001d6cc,0001d70e:0001d6cc,0001d724:-,0001d6e0:0001d6cc,0001d70e:0001d6cc,
+49013	49013	hdvt_unregister_event_subscriber	
+49034	49034	hdvt_event_notify	0001c040:0001c02c,0001c06c:0001c02c,0001c040:0001c02c,0001c06c:0001c02c,
+49046	49046	hdvt_event_notify_sync	0001c1ca:0001c1b4,0001c20e:0001c1b4,0001c1ca:0001c1b4,0001c20e:0001c1b4,
+4908e	4908e	hd_send_modem_restart	0001a79e:0001a798,0001a79e:0001a798,
+490a4	490a4	hd_modem_restart_ack	00019d62:00019d5c,00019d62:00019d5c,
+492c0	492c0	sub2g_cmd_req	
+4942a	4942a	hdvt_common_init	
+494b0	494b0	send_dual_control_auth_cmd	
+494cb	494cb	hg_rc_led_beep_ctrl_timeout_cb	
+49520	49520	autotest_get_cp_iperf_result	
+495ac	495ac	0123456789ABCDEF@0X	00001610:00000ee0,000015ec:00000ee0,00001610:00000ee0,000015ec:00000ee0,
+495c0	495c0	0123456789abcdef@0x	
+495f0	495f0	0123456789abcdefxp	
+49603	49603	0123456789ABCDEFXP	00002620:00000ee0,00002640:00000ee0,00002620:00000ee0,00002640:00000ee0,
+496ac	496ac	ack_overflow	
+496bc	496bc	req_overflow	
+496cc	496cc	link_monitor_work	
+496e0	496e0	INFO:0xDEADBEEF 0xDEADBEEF 0xDEADBEEF 0xDEADBEEF !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!	00009020:-,00009020:-,
+49734	49734	INFO:EXCEPTION FAULT CRASH HAPPEN, PLEASE USE DUMP_PARSER&TRACE32 TO ANALYSIS!!!	00009018:-,00009018:-,
+49788	49788	fault_dump	
+49794	49794	package_num	
+497a0	497a0	g_seq_num	
+497ac	497ac	g_pushed_cnt	
+497bc	497bc	used_list_cnt	
+497cc	497cc	free_list_cnt	
+497dc	497dc	wait_list_cnt	
+497ec	497ec	INFO:recv_id = 0x%x, recv_index = 0x%x, cmd_set = 0x%x(%d), cmd_id = 0x%x(%d)	
+4983c	4983c	link_unpack_work	
+49850	49850	PLT HOST Protocol	
+49864	49864	INFO:link don't handle pack, recv_id = %d, recv_index = %d, send_id = %d, send_index = %d	00025240:-,00025240:-,
+498c4	498c4	WARNING:WARNING: internal handler table has duplicate handler key: %d %d	00025398:0002534c,00025398:0002534c,
+49910	49910	WARNING:WARNING: external handler table has duplicate handler key: %d %d	00024ef6:00024e90,00024ef6:00024e90,
+4995c	4995c	PLT V1 Protocol	
+4996c	4996c	INFO:route_match_modify OK:addr(0x%x) mask(0x%x), port(0x%x to 0x%x).	0002c5aa:0002c56c,0002c5aa:0002c56c,
+499b8	499b8	INFO:route_match_modify err:addr(0x%x) mask(0x%x), port(0x%x).	0002c5e2:0002c56c,0002c5e2:0002c56c,
+499fc	499fc	INFO:lib_route_add input err! max(%u) < (line_used(%u) + size(%u))!	0002c414:0002c3e0,0002c414:0002c3e0,
+49a44	49a44	INFO:route_line crash err! trans_port(0x%x) addr(0x%x) mask(0x%x)!	00024790:00024718,00024790:00024718,
+49a90	49a90	INFO:soft wdt: timeout:%u, to_record:%u, to_crash:%u, check_freq:%u	00030b78:-,00030b78:-,
+49ad8	49ad8	ERROR:%s: not found udc id	00017d02:00017ce4,00017d02:00017ce4,
+49af8	49af8	ERROR:dwc3: invalid parameters,ep=0x%x,desc=0x%x,desc->bDescriptorType=0x%x	00013c50:-,00013c50:-,
+49b48	49b48	INFO:Setup: bmRequestType 0x%02x, bRequest 0x%02x, wValue 0x%04x, wIndex 0x%04x, wLength 0x%04x	
+49bac	49bac	INFO:    |__Port %u,Port addr:0x%02x,If %u,ClassDriver=%s, Speed:%s	
+49bf4	49bf4	high-speed	00046280:-,00046280:-,
+49c00	49c00	full-speed	0004627c:-,0004627c:-,
+49c0c	49c0c	super-speed	00046288:-,00046288:-,
+49c18	49c18	error-speed	
+49c24	49c24	wireless-speed	
+49c34	49c34	superplus-speed	
+49c44	49c44	low-speed	00046278:-,00046278:-,
+49c54	49c54	INFO:bindep udc_id:%d acm _in_ep:0x%p _out_ep:0x%p _out_eps:0x%p 	0003768c:000374cc,0003768c:000374cc,
+49c98	49c98	DEBUG:%s epid = %d, epaddr = 0x%x eptype = %d, mps = %d, speed = %d, urb = %p	00038aec:00038a5c,00038aec:00038a5c,
+49cfc	49cfc	Super	
+49d08	49d08	INFO:config index %d descriptor too short (expected %i, got %i)	00034f42:00034e60,00034f9e:00034e60,00034f42:00034e60,00034f9e:00034e60,
+49d4c	49d4c	INFO:too many alternate settings for config %d interface %d: %d, using maximum allowed: %d	00035e84:00035c80,00035e84:00035c80,
+49dac	49dac	INFO:too many endpoints for config %d interface %d altsetting %d: %d, using maximum allowed: %d	000362da:00036204,000362da:00036204,
+49e10	49e10	INFO:config %d has too many interfaces: %d, using maximum allowed: %d	00035cf2:00035c80,00035cf2:00035c80,
+49e58	49e58	INFO:config %d interface %d altsetting %d has %d endpoint descriptor%s, different from the interface descriptor's value: %d	0003634a:00036204,0003634a:00036204,
+49ed8	49ed8	INFO:config %d has %d interface%s, different from the descriptor's value: %d	00035e1a:00035c80,00035e1a:00035c80,
+49f28	49f28	INFO:invalid descriptor for config index %d: type = 0x%X, length = %d	00035cca:00035c80,00035cca:00035c80,
+49f70	49f70	INFO:found more Interface Association Descriptors than allocated for in configuration %d	00035dd6:00035c80,00035dd6:00035c80,
+49fcc	49fcc	INFO:config %d interface %d altsetting %d endpoint 0x%X has invalid maxpacket %d, setting to %d	0003618a:0003604c,0003618a:0003604c,
+4a030	4a030	INFO:config %d has an invalid interface number: %d but max is %d	00035d70:00035c80,00035d70:00035c80,
+4a074	4a074	INFO:config %d interface %d altsetting %d bulk endpoint 0x%X has invalid maxpacket %d	000361be:0003604c,000361be:0003604c,
+4a0cc	4a0cc	INFO:config %d has an invalid descriptor of length %d, skipping remainder of the config	00035d34:00035c80,00035d34:00035c80,
+4a128	4a128	INFO:config %d contains an unexpected descriptor of type 0x%X, skipping	00035dde:00035c80,00035dde:00035c80,
+4a174	4a174	INFO:config %d interface %d altsetting %d has an invalid endpoint with address 0x%X, skipping	0003609c:0003604c,0003609c:0003604c,
+4a1d4	4a1d4	INFO:config %d interface %d altsetting %d has a duplicate endpoint with address 0x%X, skipping	000360b0:0003604c,000360b0:0003604c,
+4a238	4a238	INFO:Duplicate descriptor for config %d interface %d altsetting %d, skipping	0003626a:00036204,0003626a:00036204,
+4a288	4a288	INFO:config %d has an invalid interface descriptor of length %d, skipping	00035d54:00035c80,00035d54:00035c80,
+4a2d4	4a2d4	INFO:config %d has an invalid interface association descriptor of length %d, skipping	00035db6:00035c80,00035db6:00035c80,
+4a32c	4a32c	INFO:config %d interface %d altsetting %d has an invalid endpoint descriptor of length %d, skipping	00036094:0003604c,00036094:0003604c,
+4a394	4a394	INFO:config %d interface %d altsetting %d endpoint 0x%X is Bulk; changing to Interrupt	000360fe:0003604c,000360fe:0003604c,
+4a3f0	4a3f0	UNKNOWN	00046274:-,00046274:-,
+4a3f8	4a3f8	usb_enum	
+4a404	4a404	wireless	00046284:-,00009a30:00009a20,00009a4a:00009a20,00046284:-,00009a30:00009a20,00009a4a:00009a20,
+4a410	4a410	super-speed-plus	0004628c:-,0004628c:-,
+4a424	4a424	v0.0.0.0	
+4a430	4a430	DJI RC151	
+4a444	4a444	com.dji.logiclink	
+4a458	4a458	www.dji.com	
+4a464	4a464	stop_dev	00043dc4:00043db4,00043dc4:00043db4,
+4a470	4a470	xhci_event	
+4a47c	4a47c	INFO:%s - ep %#x - Miscalculated tx length, queued %#x (%d), asked for %#x (%d)	00042e8e:00042c78,00042e8e:00042c78,
+4a4d0	4a4d0	INFO:ERR: Reserved TRB counting for unfailable commands failed.	
+4a514	4a514	abort_cmd	
+4a520	4a520	INFO:ERROR: Endpoint drop flag = 0, add flag = 1, and endpoint is not disabled.	00040b0a:00040aac,00040b0a:00040aac,
+4a574	4a574	INFO:ERROR: Incompatible device for endpoint configure command.	00040b14:00040aac,00040b14:00040aac,
+4a5b8	4a5b8	INFO:WARN: xHCI driver setup invalid evaluate context command.	0004159a:00041548,0004159a:00041548,
+4a5fc	4a5fc	INFO:ERROR: Incompatible device for evaluate context command.	000415bc:00041548,000415bc:00041548,
+4a640	4a640	INFO:WARN: invalid context state for evaluate context command.	000415a8:00041548,000415a8:00041548,
+4a684	4a684	INFO:Not enough host controller resources for new device state.	00040af2:00040aac,00040af2:00040aac,
+4a6c8	4a6c8	INFO:WARN: Can't enqueue URB while bulk ep is transitioning to using streams.	00044262:00044124,00044262:00044124,
+4a71c	4a71c	INFO:WARN: Can't enqueue URB while bulk ep is transitioning to not having streams.	0004426a:00044124,0004426a:00044124,
+4a774	4a774	INFO:ERROR: unexpected setup %s command completion code 0x%x.	
+4a7b8	4a7b8	INFO:Not enough host resources, active endpoint contexts = %u	000408e2:00040864,000408e2:00040864,
+4a7fc	4a7fc	config_ep	0004087c:00040864,0004087c:00040864,
+4a808	4a808	xhci gen setup	
+4a818	4a818	alloc_dev	
+4a824	4a824	reset_dev	
+4a830	4a830	usb0bulk10	00046678:-,00046678:-,
+4a83c	4a83c	usb0bulk0	
+4a848	4a848	usb0bulk1	
+4a854	4a854	usb0bulk2	
+4a860	4a860	usb0video3	00046624:-,00046624:-,
+4a86c	4a86c	usb0bulk4	00046630:-,00046630:-,
+4a878	4a878	usb0bulk5	0004663c:-,0004663c:-,
+4a884	4a884	usb0bulk6	00046648:-,00046648:-,
+4a890	4a890	usb0bulk7	00046654:-,00046654:-,
+4a89c	4a89c	usb0bulk8	00046660:-,00046660:-,
+4a8a8	4a8a8	usb0bulk9	0004666c:-,0004666c:-,
+4a8b4	4a8b4	../../rtos/drivers/usb/typec/management/usb_manage.c	00035488:00035470,00035488:00035470,
+4a8ec	4a8ec	usb cb_lock	000354c2:000354a0,000354c2:000354a0,
+4a900	4a900	usb cb_conn	000354ca:000354a0,000354ca:000354a0,
+4a90c	4a90c	video	00046620:-,00046620:-,
+4a914	4a914	urb sema	00036712:00036704,00036712:00036704,
+4a920	4a920	../../rtos/kernel/native_os/freertos_mit/Source/portable/RVDS/ARM_CM7/r0p1/port.c	0003e166:0003e100,0003e12a:0003e100,0003a2ee:0003a2e4,0003a344:0003a328,0003a360:0003a328,0002a9ae:-,0003e166:0003e100,0003e12a:0003e100,0003a2ee:0003a2e4,0003a344:0003a328,0003a360:0003a328,0002a9ae:-,
+4a974	4a974	del_completion	00023a2e:00023a14,00023a2e:00023a14,
+4a984	4a984	join_completion	00023a36:00023a14,00023a36:00023a14,
+4a994	4a994	kal_task_exit_mq	
+4a9a8	4a9a8	KAL task manager	
+4a9bc	4a9bc	wait_list_sem	0003b27e:0003b26c,0003b274:0003b26c,0003b27e:0003b26c,0003b274:0003b26c,
+4a9cc	4a9cc	s2m7 mem	
+4a9d8	4a9d8	dma mem	
+4a9e0	4a9e0	usb_heap	
+4a9ec	4a9ec	##func##	
+4a9f8	4a9f8	peri_wdt0	
+4aa04	4aa04	peri_wdt1	
+4aa10	4aa10	peri_wdt2	
+4aa1c	4aa1c	peri_wdt3	
+4aa28	4aa28	m0_watchdog	
+4aa34	4aa34	button	
+4aa3c	4aa3c	power	
+4aa4c	4aa4c	unknow	
+4aa54	4aa54	uart0	
+4aa5c	4aa5c	uart1	
+4aa64	4aa64	uart4	
+4aa74	4aa74	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/common/component/ability_nego/ability_nego_comm.c	0000ebc6:0000eba0,0000ed54:0000ed28,0000ebc6:0000eba0,0000ed54:0000ed28,
+4aae8	4aae8	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/common/general/general_tools.c	0002dc9e:0002dc7c,0002dc9e:0002dc7c,
+4ab48	4ab48	ch_da	0000b4fa:0000b4f0,0000b4fa:0000b4f0,
+4ab50	4ab50	chda2cp sema	0000b826:0000b7f4,0000b826:0000b7f4,
+4ab60	4ab60	ch_lock	0000b804:0000b7f4,0000b804:0000b7f4,
+4ab68	4ab68	ch_da_to_cp_ipc_start	
+4ab80	4ab80	da_l1c_ipcrecv	
+4ab90	4ab90	da_cp_ipcrecv	
+4aba0	4aba0	da_dsp_ipcrecv	
+4abb0	4abb0	INFO:hs_frm_cp_usb_send error ret=%d type=%d error_cnt= %d ok_cnt=%d !	0000bf32:0000be94,0000bf32:0000be94,
+4abfc	4abfc	INFO:hs from cp type=%d succ=%u, fail=%u, sum_byte=%u, flush_count=%u, at %u tick !	0000bc24:0000bb80,0000bc24:0000bb80,
+4ac54	4ac54	upg_data	
+4ac60	4ac60	down_data	
+4ac6c	4ac6c	data flush timer	
+4ac80	4ac80	INFO:dump_video %d real_len:%d, pkt_len:%d, is_i:%d, clear_cache:%d, frm_idx:%d, slice_idx %d, pkt_idx:%d, slice_end %d, is_last %d, begin:0x%04x, end:0x%04x	00012564:0001248c,00012564:0001248c,
+4ad20	4ad20	ipc_monitor sema	00021d6a:00021d50,00021d6a:00021d50,
+4ad34	4ad34	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/channel/ipc_monitor.c	0002206c:-,00021db6:00021d50,0002206c:-,00021db6:00021d50,
+4ad94	4ad94	ipc_sendbuf	
+4ada0	4ada0	ipc_monitor	00021d62:00021d50,00021d62:00021d50,
+4adac	4adac	ipc_recuperet	
+4adbc	4adbc	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/channel/lv_monitor.c	0003bc26:0003bbf4,0003bc26:0003bbf4,
+4ae1c	4ae1c	ch video	0000cb3a:0000cb30,0000cb3a:0000cb30,
+4ae28	4ae28	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/logsave/logsave_fastdump.c	
+4ae8c	4ae8c	logsync	0002705a:00027040,0002705a:00027040,
+4ae94	4ae94	logtask	
+4ae9c	4ae9c	logevt	00027062:00027040,00027062:00027040,
+4aea4	4aea4	ERROR:[protocol_cmd_change_receiver_routing_continue]malloc copy data fail	00010a36:00010a04,00010a36:00010a04,
+4aef4	4aef4	cb_args sema	00010140:00010128,000107a6:00010780,00010140:00010128,000107a6:00010780,
+4af04	4af04	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/protocol/dji/dji_protocol_send.c	00010cf4:00010c8c,00010cf4:00010c8c,
+4af70	4af70	pro_client	
+4af7c	4af7c	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/protocol/dji/dji_protocol.c	0002509c:00025088,00010b8a:00010b70,0002509c:00025088,00010b8a:00010b70,
+4afe4	4afe4	INFO:[LOCAL_CMD]pack alloc fail, cmdid: 0x%0x, pack len: %d, cmd type: %d	0002919e:00026acc,0002919e:00026acc,
+4b030	4b030	INFO:[LOCAL_CMD]send fail, cmdid: 0x%0x, pack len: %d, cmd type: %d, ret: %d	0002917a:00026acc,0002917a:00026acc,
+4b080	4b080	<SDRAP>[T=EVENT]LOCAL_CMD="local cmd send fail, cmdid: 0x%0x, pack len: %d, cmd type: %d, ret: %d" 	
+4b0e4	4b0e4	local_cmd sync sema	
+4b0f8	4b0f8	lcmd_client req_lock	
+4b110	4b110	local_cmd_recv_task	
+4b124	4b124	INFO:[REMOTE_AP]send fail, cmdid: 0x%0x, pack len: %u, cmd type: %d, seq num: %u, ret: %d	0002bfa2:0002bf7c,0002bfa2:0002bf7c,
+4b180	4b180	INFO:[REMOTE_AP]version check fail, ver is %x but should be %x	
+4b1c4	4b1c4	<SDRAP>[T=EVENT]REMOTE_AP="remote cmd send fail, cmdid: 0x%0x, pack len: %d, cmd type: %d, seq: %u, ret: %d" 	0002bfb8:0002bf7c,0002bfb8:0002bf7c,
+4b234	4b234	remote_cmd sync sema	
+4b24c	4b24c	remote_cmd req_lock	
+4b260	4b260	INFO:%s, dev: %d, pack_len: %d, v1_pack_len: %d, bitmap: %x, recv: %x, seq num: %u	0002277e:00022708,0002277e:00022708,
+4b2b8	4b2b8	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/ipc/src/ipc_channel.c	0000d1f0:0000d200,0000d1f0:0000d200,
+4b318	4b318	INFO:wl recv normal cnt %u|%u, stick cnt %u|%u, headtrack cnt %u|%u	0000683e:00006808,0000683e:00006808,
+4b360	4b360	INFO:[Discard][%s] ret: %d, (M:%02x,C:%02x,%02x)->(M:%02x,C:%02x,%02x), seq: %8d, cmdtype: %2x, msgid: %02x%02x	0001247c:-,0001247c:-,
+4b3d4	4b3d4	INFO:[Discard][%s] ret: %d, %02x->%02x, seq: %8d, cmdtype: %2x, msgid: %02x%02x	0001241a:-,0001241a:-,
+4b428	4b428	ipc v1	
+4b430	4b430	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/ipc/src/ipc_device.c	00021a90:00021a64,00021a90:00021a64,
+4b490	4b490	ipc_v1_open	00047454:-,00047454:-,
+4b49c	4b49c	ipc_cont_open	
+4b4ac	4b4ac	ipc cont	
+4b4b8	4b4b8	DAT_AP_GET_HSDATA	
+4b4cc	4b4cc	DAT_AP_PUT_HSDATA	
+4b4e0	4b4e0	DA_AP_2_L1C	
+4b4ec	4b4ec	LOCAL_CP_2_L1C	
+4b4fc	4b4fc	LOCAL_DSP_2_L1C	
+4b50c	4b50c	DA_AP_F_L1C	
+4b518	4b518	V1_AP_GET_V1CMD	
+4b528	4b528	V1H_AP_PUT_V1CMD	
+4b53c	4b53c	V1L_AP_PUT_V1CMD	
+4b550	4b550	V1HST_AP_PUT_V1CMD	
+4b564	4b564	V1LST_AP_PUT_V1CMD	
+4b578	4b578	CP_PUT_USED_BLOCK	
+4b58c	4b58c	CP_GET_EMPTY_BLOCK	
+4b5a0	4b5a0	BLOCK_RLY_MA1_AP_GET_STREAM	
+4b5bc	4b5bc	MA1_AP_GET_STREAM	
+4b5d0	4b5d0	BLOCK_RLY_MA2_AP_GET_STREAM	
+4b5ec	4b5ec	MA2_AP_GET_STREAM	
+4b600	4b600	BLOCK_RLY_MA3_AP_GET_STREAM	
+4b61c	4b61c	MA3_AP_GET_STREAM	
+4b630	4b630	BLOCK_RLY_MA4_AP_GET_STREAM	
+4b64c	4b64c	MA4_AP_GET_STREAM	
+4b660	4b660	CONT_RLY_TRANSP_CP_2_AP	
+4b678	4b678	LOCAL_L1C_2_CP	
+4b688	4b688	DA_AP_2_CP	
+4b694	4b694	LOCAL_AP_2_CP	
+4b6a4	4b6a4	CONT_RLY_TRANSP_AP_2_CP	
+4b6bc	4b6bc	DA_AP_F_CP	
+4b6c8	4b6c8	LOCAL_AP_F_CP	
+4b6d8	4b6d8	LOCAL_L1C_2_DSP	
+4b6e8	4b6e8	DA_AP_2_DSP	
+4b6f4	4b6f4	DA_AP_F_DSP	
+4b700	4b700	BLOCK_RLY_HS_AP_GET	
+4b714	4b714	BLOCK_RLY_HS_AP_PUT	
+4b728	4b728	alloc_queue sema	00008e12:00008e00,00008e10:00008e00,00008e12:00008e00,00008e10:00008e00,
+4b73c	4b73c	attach_queue sema	000092dc:000092d0,000092da:000092d0,000092dc:000092d0,000092da:000092d0,
+4b750	4b750	tx sema	00026d0a:00026d00,00026d0a:00026d00,
+4b758	4b758	ipcm_irq sema	00022980:00022974,00022980:00022974,
+4b768	4b768	ipcm dev	000228f0:000228e8,000228f0:000228e8,
+4b774	4b774	INFO:%s assert:type=%u info=%s errcode0=%#x errcode1=%#x errcode2=%#x	0000d918:0000d8c8,0000d918:0000d8c8,
+4b7bc	4b7bc	<SDRAP>[T=EVENT]ASSERT="ERROR: %s assert:type=%u info=%s errcode0=%#x errcode1=%#x errcode2=%#x" 	
+4b83c	4b83c	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/shram/cp_ops.c	0000df00:0000def4,0000dba6:0000db9c,0000df00:0000def4,0000dba6:0000db9c,
+4b894	4b894	connected	
+4b8a8	4b8a8	search	
+4b8b8	4b8b8	Unknown	
+4b8c8	4b8c8	L1CErr	
+4b8d0	4b8d0	CpErr	
+4b8d8	4b8d8	DspErr	
+4b8e0	4b8e0	randomAccess	
+4b8f8	4b8f8	softReset	
+4b904	4b904	CpHalt	
+4b90c	4b90c	INFO:flow_ctrl_dump %s status %d alloc_num %u send_num %u level %u timestamp %u, alloc_limit %u send_limit %u	
+4b97c	4b97c	INFO:flow_ctrl_record %s active, timestamp %u, chnl_mask %#x, cfg_mask %#x	00016608:000165d0,00016608:000165d0,
+4b9cc	4b9cc	INFO:flow_ctrl_msg chnl bitmap %#x status %d chnl_mask %#x cfg_mask %#x	000164a0:00016418,000164a0:00016418,
+4ba18	4ba18	INFO:flow_ctrl_dump tput %u total_level %u cfg_mask %#x chnl_mask %#x	
+4ba60	4ba60	<SDRAP>[T=FLOW_CTRL]%s_st=%u %s_alloc=%u %s_send=%u %s_level=%u %s_ts=%u %s_a_lmt=%u %s_s_lmt=%u 	
+4bad4	4bad4	hs data1	
+4baec	4baec	hs data2	
+4bb00	4bb00	DL_DATA	
+4bb08	4bb08	SDR_LOG	
+4bb10	4bb10	IP_DL	
+4bb20	4bb20	IP_UP	
+4bb28	4bb28	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/hdvt_buffer/block_flow_ctrl.c	000162e4:00035af0,000162fe:00035af0,000162e4:00035af0,000162fe:00035af0,
+4bb90	4bb90	download	
+4bb9c	4bb9c	upload	
+4bba4	4bba4	sdr log	
+4bbac	4bbac	flow_ctrl_task	
+4bbbc	4bbbc	flow_ctrl_msgq	
+4bbcc	4bbcc	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/hdvt_buffer/hdvt_buffer.c	00035a54:00035a18,00035a68:00035a18,00035a54:00035a18,00035a68:00035a18,
+4bc30	4bc30	com_pool	
+4bc3c	4bc3c	hs_pool	
+4bc44	4bc44	P2MP_V1	
+4bc5c	4bc5c	DOWNLOAD	
+4bc68	4bc68	LOCAL_CMD	
+4bc78	4bc78	PD_SERVICE	
+4bc84	4bc84	UPGRADE	
+4bc8c	4bc8c	PORT_MANAGE	
+4bc98	4bc98	STORAGE	
+4bca0	4bca0	XFER_FILE	
+4bcac	4bcac	SAMPLE	
+4bcb4	4bcb4	ROUTE	
+4bcbc	4bcbc	CP_IF	
+4bcc4	4bcc4	CPLOG	
+4bccc	4bccc	MCULOG	
+4bcdc	4bcdc	CP_FATAL	
+4bce8	4bce8	SHELL	
+4bcf0	4bcf0	FLOW_CTRL	
+4bcfc	4bcfc	STREAM	
+4bd04	4bd04	SYSTEM	
+4bd0c	4bd0c	MCU_MAIN	
+4bd18	4bd18	ABL_NEGO	
+4bd24	4bd24	REMOTE_AP	
+4bd30	4bd30	SDR_IP	
+4bd38	4bd38	USB_DRIVER	
+4bd44	4bd44	SPI_FLASH_DRIVER	
+4bd58	4bd58	DRIVER	
+4bd60	4bd60	EXT_FC_MGR	
+4bd6c	4bd6c	IPC_MONITOR	
+4bd78	4bd78	STICK_MONITOR	
+4bd88	4bd88	LV_MONITOR	
+4bd98	4bd98	PRODUCT	
+4bdb4	4bdb4	RELAY	
+4bdbc	4bdbc	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/service/backstage/backstage.c	0002ea08:-,0002ea08:-,
+4be1c	4be1c	ERROR:power gpio set direction output failed, port: %d, pin: %d, out_level: %x	000186f0:-,000186f0:-,
+4be70	4be70	INFO:iomux set: port: %d, pin: %d, iomux cfg: 0x%x, last iomux cfg: 0x%x	0002d34a:0002d328,0002d34a:0002d328,
+4bebc	4bebc	ERROR:storage_ext_read filename %d filetype %d offset %d len %d sn %d num %d ret %d	00030dfc:00030d68,00030dfc:00030d68,
+4bf14	4bf14	ERROR:storage_ext_write filename %d filetype %d offset %d len %d sn %d num %d ret %d	0003107c:00030fe8,0003107c:00030fe8,
+4bf6c	4bf6c	INFO:[P2MP_V1]ping_ack: sender_topo_id: %d, receiver_topo_id: %d, ping_send: sender_topo_id: %d, bitmap: %x(not recv ack), res: %d(1:success)	
+4bffc	4bffc	INFO:dev_mid test v3 ping param err: ping_v3 <recv_mid> <recv_id> <recv_type>	000320f2:000320e0,000323c6:000323b4,000320f2:000320e0,000323c6:000323b4,
+4c04c	4c04c	INFO:dev_mid 5133 ack:(%x,%x) cmd_type:%d, dev_mid:%x, dev_num:%d	0003cb16:-,0003cb16:-,
+4c090	4c090	INFO:dev_mid 5133 sender:(%x,%x) cmd_type:%d, dev_mid:%x, dev_num:%d	0003cbe8:0003cb98,0003cbe8:0003cb98,
+4c0d8	4c0d8	INFO:dev_mid 5133 cant find topo_id for mid:0x%x,next_mid:0x%x	
+4c11c	4c11c	main entry	
+4c128	4c128	INFO:[Static][Capture][%s][%c] (M:%02x,C:%02x,%02x)->(M:%02x,C:%02x,%02x), seq: %8d, cmdtype: %2x, msgid: %02x%02x	000070a0:-,000070a0:-,
+4c1a0	4c1a0	INFO:[Static][Capture][%s][%c] %02x->%02x, seq: %8d, cmdtype: %2x, msgid: %02x%02x	00007098:-,00007098:-,
+4c1f8	4c1f8	<SDRAP>[T=EVENT]V1="[Static][Capture][%s][%c] %02x->%02x, seq: %8d, cmdtype: %2x, msgid: %02x%02x" 	0000709c:-,0000709c:-,
+4c25c	4c25c	local?	
+4c264	4c264	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/link_drv_cfg.c	00006e7c:00006e64,00006e7c:00006e64,
+4c2c8	4c2c8	sys service	
+4c2d4	4c2d4	uart1 route	
+4c2e0	4c2e0	ipcv1 route	00027a3e:00027874,00027944:00027874,00027942:00027874,00027a3e:00027874,00027944:00027874,00027942:00027874,
+4c2ec	4c2ec	acm route	
+4c2f8	4c2f8	send_cap_lock	00024de4:00024dc4,00024de4:00024dc4,
+4c308	4c308	recv_cap_lock	00024dda:00024dc4,00024dda:00024dc4,
+4c31c	4c31c	root sys service client	
+4c334	4c334	sys service client	
+4c348	4c348	hdvt client	
+4c35c	4c35c	INFO:RS: route switch success! switch num : %d, new_link_mode : %d, lte_connected : %d	00027a80:00027874,00027a80:00027874,
+4c3b8	4c3b8	INFO:RS: wl route switch: inverted = %d, old link mode = %d, new link mode = %d, type = %d	000125cc:0001257c,000125cc:0001257c,
+4c418	4c418	INFO:[TSYNC] cali ssfn0 from link delta info.  ssfn=[%llu,%llu] delta=%lld, delta_ssfn=%lld	0002efe6:0002ef64,0002efe6:0002ef64,
+4c478	4c478	INFO:[tsync]push 0x68 to requester, glb ts:%llu delta ssfn:%llu	000325ae:00032534,000325ae:00032534,
+4c4bc	4c4bc	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/time_sync.c	00003482:00003464,000034b0:00003464,000034f2:000034d8,00003506:000034d8,00003516:000034d8,0000353c:000034d8,00003482:00003464,000034b0:00003464,000034f2:000034d8,00003506:000034d8,00003516:000034d8,0000353c:000034d8,
+4c51c	4c51c	INFO:SSSFN(%d) AREA_SET, area_id=%d, nation_code=0x%x, [%d, %d] 	
+4c560	4c560	INFO:SSSFN(%d)========= machine=%d, state=%d, runtime=%d =========	0001936c:-,0001936c:-,
+4c5a8	4c5a8	INFO:agc_corse_flag: %04X, agc_corse_result: %04X, apc_flag: %04X, apc_result: %04X, pwr_flag: %04X, pwr_result: %04X, bler_flag: %04X, bler_result: %04X	00019368:-,00019368:-,
+4c644	4c644	INFO:SSSFN(%d) RRC_ACCESS_MEMORY_REQ, mode(0-read,1-write)=%d, MsgId=0x%x	
+4c690	4c690	INFO:hd_user_eirp_pwr_cfg_push timeout, send again, retry cnt remain:%d!	0001aa64:0001aa2c,0001aa64:0001aa2c,
+4c6dc	4c6dc	INFO:[pwr_cfg] eirp_power_tab[%d]: (eirp_power_level:%d, fine_tune_min:%d, fine_tune_max:%d)	0002b190:-,0002b190:-,
+4c73c	4c73c	ERROR:[pwr_cfg] set eirp_pwr_cfg_enable:%d, eirp_pwr_level:%d, eirp_pwr_fine_tune:%d	
+4c794	4c794	INFO:[pwr_cfg] get hd_ui_pwr_cfg_ind from sdr, eirp_pwr_cfg_enable:%d, eirp_pwr_level:%d, eirp_pwr_fine_tune:%d, eirp_power_level_num:%d	0002b16e:0002b12c,0002b16e:0002b12c,
+4c820	4c820	INFO:hdvt_dev dev info change is_local:%d, update_id:%d, func name:%s, change id:0x%x, tick:%llu	0001b8fa:0001b8d0,0001b8fa:0001b8d0,
+4c884	4c884	SN_SYNC	
+4c88c	4c88c	DEV_MID	
+4c894	4c894	PAIR_STATE_CHANGE	
+4c8a8	4c8a8	TOPO_INFO_CHANGE	
+4c8bc	4c8bc	DEV_INFO_CHANGE	
+4c8cc	4c8cc	SN_SYNC_DONE	
+4c8dc	4c8dc	PRJ_DIFF	
+4c8e8	4c8e8	BINDINFO_PUSH	
+4c8f8	4c8f8	SDR_CTRL	
+4c908	4c908	TOPO_MGR	
+4c914	4c914	DEV_MGR	
+4c91c	4c91c	REMOTE_PAIR	
+4c928	4c928	UI_RPT	
+4c930	4c930	LINK_RPT	
+4c93c	4c93c	BINDINFO_RPT	
+4c94c	4c94c	CONN_DEV_RPT	
+4c960	4c960	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/hdvt/common/hd_notify.c	
+4c9cc	4c9cc	evt_msgq	
+4c9d8	4c9d8	event_notify	
+4c9e8	4c9e8	INFO:[pwr_ctrl]pwr_cfg_req->bitmap:%x temp:%u motor(0:off 1:on):%u sdr_mode:%u cam_work_mode:%u d:%u h:%d s:%u cmd:%u scenario:%x factory:%u log_export:%u upgrade:%u activate:%u allow_wifi_access:%u(0:NA 1:off 2:on)	0003d9ac:0003d880,0003d9ac:0003d880,
+4cac4	4cac4	INFO:[pwr_ctrl] get sdr_power_config_cnf msg from SDR, cmd:%u dtx:%u dl_tm[0]:%u dl_tm[1]:%u	0002f016:0002f000,0002f016:0002f000,
+4cb24	4cb24	<SDRAP>[T=PWR]TEMP=%u motor=%u cam_work_mode=%u d=%u h=%d s=%u cmd=%u factory_mode=%u log_export=%u wifi_acess=%u 	
+4cb98	4cb98	INFO:=== cp_role=%d cp state=%d, sdr state=%d, ssfn=%d hw ver=0x%x ===	
+4cbe4	4cbe4	INFO:pair request. get secret code result: %d, ui_idx: %d, update_peer: %d, update_local: %d, send cp result: %d	0001a530:0001a4e4,0001a530:0001a4e4,
+4cc58	4cc58	INFO:gnd session request. get session key result: %d, send cp result: %d	
+4cca4	4cca4	INFO:uav session request. get session key result: %d, send cp result: %d	
+4ccf0	4ccf0	INFO:send cp cmd: pair-start ui_idx %d, update_peer %d, update_local %d	0001a548:0001a4e4,0001a548:0001a4e4,
+4cd3c	4cd3c	INFO:cp push gfsk cfg gls2rc: delay:%d duration:%d rc2gls: delay:%d duration:%d ssfn:%d sdr_band:%d cur_ssfn:%d	0001910e:000190c4,0001910e:000190c4,
+4cdb0	4cdb0	INFO:fw type change request firmware_type:0x%x peer host:%x ret:%d	0001905e:00018fc0,0001905e:00018fc0,
+4cdf8	4cdf8	INFO:sender(0x%02X) request set country code: %c%c, current country code: %c%c	0002ffdc:-,0002ff7a:0002ff60,0002ffdc:-,0002ff7a:0002ff60,
+4ce4c	4ce4c	<SDRAP>[T=EVENT]COUNTRY_CODE="INFO:sender:0x%x set country code=%c%c. org=%c%c" 	
+4cea0	4cea0	<SDRAP>[T=EVENT]COUNTRY_CODE="INFO:sender:0x%x get country code, last=%c%c, cur=%c%c" 	
+4cef8	4cef8	<SDRAP>[T=EVENT]COUNTRY_CODE="INFO:sender:0x%x clear country code, ret:%d" 	
+4cf44	4cf44	INFO:hdvt_wlm 0984 register ack cmd:%d, msg_ver:%d, msg len:%d	
+4cf88	4cf88	INFO:hdvt_wlm 0984 recv register msg_len:%d req cmd:%d msg_ver:%d	0001c3e6:0001c36c,0001c3e6:0001c36c,
+4cfcc	4cfcc	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/hdvt/common/hd_sn_sync.c	
+4d038	4d038	INFO:receive cp amt cmd response: %3x, length: %d, send result: %d	0000922c:00009154,0000922c:00009154,
+4d080	4d080	<SDRAP>[T=EVENT]AMT="[AMT]receive cp response, msgid:%3x seq:%u length: %d" 	
+4d0d0	4d0d0	INFO:hdvt_topo sdr rpt peer node[%d], topo_id:%d, sdr_id:0x%x, sdr_type:0x%x, dev_idx:%d, connect:%d, allow_access:%d, is_peer:%d, sig_level:%d	000338da:-,000338da:-,
+4d164	4d164	INFO:hdvt_topo sdr rpt my_node, topo_id:%d, sdr_id:0x%x, sdr_type:0x%x, dev_idx:%d, connect:%d, allow_access:%d, is_peer:%d, sig_level:%d	
+4d1f0	4d1f0	ERROR:hdvt_topo sdr rpt topo_info invalid len=[%d, %d] node_num:%d, topo size:%d, node_size=%d	0002f4a8:0002f484,0002f4a8:0002f484,
+4d254	4d254	SIDELINK_RC	
+4d264	4d264	PHONE	
+4d278	4d278	BEACON	
+4d280	4d280	MONITOR	
+4d288	4d288	GLASS	
+4d290	4d290	INFO:hdvt_mid 5151 fwd send topoid:%d, protocol:%d dest host id:%x	0003d606:0003d524,0003d606:0003d524,
+4d2d8	4d2d8	INFO:hdvt_mid 5151 fwd send topoid:%d, protocol:%d dest_host_id:%x dest_mid:%x	0003d6b2:0003d524,0003d6b2:0003d524,
+4d32c	4d32c	sn_sync_event	0001e20c:0001e1f0,0001e20c:0001e1f0,
+4d33c	4d33c	ui_rpt	
+4d344	4d344	reprot_event	0001e214:0001e1f0,0001e214:0001e1f0,
+4d354	4d354	ERROR:[AMT_RNVM][FAIL]:send %u package of total %u packages failed for %d times	00008fb6:00008f0c,00008fb6:00008f0c,
+4d3a8	4d3a8	INFO:sender(%02X): receive amt cmd: %3x, length: %u, seq_num: %u	0001b2dc:-,0001b2dc:-,
+4d3ec	4d3ec	ERROR:[AMT_RNVM][FAIL]:ack wrong, cnf_type=%u, sn=%u, received size=%u, cur_packet_index=%u	00008f92:00008f0c,00008f92:00008f0c,
+4d44c	4d44c	<SDRAP>[T=EVENT]AMT="sender(%02X): amt cmd: %3x, length: %u, seq_num: %u" 	0001b2e4:-,0001b2e4:-,
+4d498	4d498	rf_nvram	0000453e:00004518,00004348:0000432c,0000453e:00004518,00004348:0000432c,
+4d4a8	4d4a8	amt.bin	0000453e:00004518,00004348:0000432c,0000453e:00004518,00004348:0000432c,
+4d4b0	4d4b0	INFO:PA temperature report: ch[0] = %d, ch[1] = %d, ch[2] = %d, ch[3] = %d	00026e74:-,00026e74:-,
+4d500	4d500	INFO:chip temperature report: ch[0] = %d, ch[1] = %d, ch[2] = %d, ch[3] = %d, ch[4] = %d	00026e00:00026dcc,00026e00:00026dcc,
+4d55c	4d55c	ERROR:Force assert as CP long time no response, last:%u, cur:%u	0002c0c2:-,0002c0c2:-,
+4d5a0	4d5a0	<SDRAP>[T=TEMPERATURE]CHIP0=%u CHIP1=%u CHIP2=%u CHIP3=%u CHIP4=%u 	00026e70:-,00026e70:-,
+4d5e4	4d5e4	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/hdvt/common/hdvt_entry.c	0002aef8:0002aeb8,0002af4c:0002aeb8,0002af8e:0002aeb8,0002aef8:0002aeb8,0002af4c:0002aeb8,0002af8e:0002aeb8,
+4d650	4d650	ERROR:abl_nego 5141 wlm comp abl query ack invalid len (%d/%d)!	
+4d694	4d694	ERROR:abl_nego 5141 ack pack negotiated ability [%d] as tlv fail!	
+4d6d8	4d6d8	ERROR:abl_nego 5141 query ack pack origin ability [%d] as tlv fail!	
+4d720	4d720	INFO:abl_nego 5141 ability push to wlm recv ack and stop timer!	00007a44:-,00007a44:-,
+4d764	4d764	INFO:abl_nego 5141 ability push to wlm ack timeout and setup timer!	00007a52:-,00007a52:-,
+4d7ac	4d7ac	INFO:abl_nego 5141 wlm comp ver:%d item_num: %d 0985:%d 5129:%d 5141:%d 0985_v1:%d	
+4d804	4d804	INFO:abl_nego 5141 comm_svc dump:(I:%d,V:%d)dual_chnl_v:%d 4d:%d 5d:%d 6d:%d 6d_ssfn:%d iframe_v3:%d	
+4d86c	4d86c	INFO:abl_nego 5141 sdr_comm dump:(I:%d,V:%d)band[0.5M:%d 1.4M:%d 3M:%d 10M:%d 20M:%d 40M:%d 60M:%d 80M:%d] select[band:%d freq:%d] freq[2.4g:%d 5.2:%d 5.8g:%d sub2g:%d ham:%d] tdd4:%d	
+4d928	4d928	INFO:abl_nego 5141 rpc recv push from topoid:%d hash:%x subcmd:%d	0002b684:0002b66c,0002b684:0002b66c,
+4d96c	4d96c	INFO:abl_nego 5141 rpc recv query from topoid:%d hash:%x subcmd:%d	0002b72e:0002b70c,0002b72e:0002b70c,
+4d9b4	4d9b4	INFO:abl_nego 5141 repeat task recv msg, dev idx:%d cmd_type:%d	000079c2:0000799c,000079c2:0000799c,
+4d9f8	4d9f8	INFO:abl_nego 5141 query task peer dev conn:%d nego_abl:%d ori_abl_state:%d	
+4da48	4da48	INFO:abl_nego 5141 ability push to wlm, dev_id_hash:%x wlm_nego_abl:%d, nego_state:%d	00003c42:00003c30,00003c42:00003c30,
+4daa0	4daa0	INFO:abl_nego 5141 send request check uav nego state, conn:%d nego_abl:%d nego_state:%d	
+4dafc	4dafc	ERROR:abl_nego 5141 update nego result err tag:%d abl len:%d, local abl len:%d	
+4db50	4db50	ERROR:abl_nego 5141 update peer ori abl cannt find target dev, hash:%x	00033598:00033578,0000406a:00004028,00033598:00033578,0000406a:00004028,
+4db9c	4db9c	INFO:abl_nego 5141 remote cmd nego request from topoid:%d hash:%x	0002b868:0002b854,0002b868:0002b854,
+4dbe0	4dbe0	/home/build/jenkins/code/S2_AP_FPGA/SOURCE_CODE/sparrow_app_demo/UlcAp/application/hdvt/ability_nego/hd_ability_nego.c	0001acc0:0001aca0,0001ae1e:0001adfc,0001af42:0001af20,00028c06:00028bcc,0000d2ec:0000d2e0,0000d300:0000d2e0,0000d310:0000d2e0,0000d320:0000d2e0,0000d33c:0000d2e0,0000d356:0000d2e0,0000d376:0000d2e0,0000d38e:0000d2e0,0000d3a6:0000d2e0,0001acc0:0001aca0,0001ae1e:0001adfc,0001af42:0001af20,00028c06:00028bcc,0000d2ec:0000d2e0,0000d300:0000d2e0,0000d310:0000d2e0,0000d320:0000d2e0,0000d33c:0000d2e0,0000d356:0000d2e0,0000d376:0000d2e0,0000d38e:0000d2e0,0000d3a6:0000d2e0,
+4dc58	4dc58	sdr_dynamic	
+4dc64	4dc64	comm_svc	
+4dc70	4dc70	abl_nego_repeat_task	
+4dc88	4dc88	sdr_comm	
+4dc94	4dc94	abl_nego_msgq	
+4dca4	4dca4	INFO:double_control_authorith set, gnd id is %d, uav id is %d, gnd device num is %d	
+4dcfc	4dcfc	INFO:double_control_authorith_push msg unexpect len msg_len:%d handle_len:%d	0002987a:00029820,0002987a:00029820,
+4dd4c	4dd4c	INFO:0x1973: recv_count:%d send_fail_count:%d discard_count:%d	0001ef9a:0001ef30,0001ef9a:0001ef30,
+4dd90	4dd90	WARNING:%s, uav device_id is 0 when need to transfer 0x19 0x61 V1 cmd	
+4ddd8	4ddd8	INFO:hdvt stick stick send statistic sdr|lte: success cnt:%u|%u, fail cnt:%u|%u, send success in 3s:%u|%u	
+4de44	4de44	INFO:special app ctrl=>%llu, 0x%02x,0x%02x,0x%02x,0x%02x,0x%02x, 0x%x,0x%x, 0x%02x,0x02%x	
+4dea0	4dea0	INFO:hg gfsk stick c: %d %d %d %d ,,%d %d %d %d %d %d wheel:%d %d %d ssfn:%d	0001fa8e:-,0001fa8e:-,
+4def0	4def0	INFO:hg gfsk stick c: %d %d %d %d ,,%d %d %d %d %d c1:%d %d c2:%d ssfn:%d	0001fb64:-,0001fb64:-,
+4df3c	4df3c	WARNING:hg gfsk lvmonitor touch max cur:%d mcu:%d prx:%d ptx:%d	0001f730:0001f67c,0001f730:0001f67c,
+4df80	4df80	(0~1)	
+4df8c	4df8c	(0~4)	
+4df94	4df94	(0~5)	
+4df9c	4df9c	(5~8)	
+4dfa4	4dfa4	(6~9)	
+4dfac	4dfac	(10~)	
+4dfc4	4dfc4	INFO:s2 autotest receive global reset cmd, 10s later will reset, please wait ...	0002ca0c:0002c994,0002ca0c:0002c994,
+4e018	4e018	ERROR:s2 auto test result len %d is bigger than array size %d!	0002cb3a:0002cb1c,0002cb3a:0002cb1c,
+4e05c	4e05c	INFO:v1 cmd delay ping ack from 0x%02x%02x, sn: %d, recv_tick: %u	00039e46:00039e1c,00039e46:00039e1c,
+4e0a0	4e0a0	INFO:rf_send: %u, ipc_put: %u, iperf_send_len: %u, iperf_recv_len: %u	00017212:0001716c,00017212:0001716c,
+4e0e8	4e0e8	INFO:send_bytes_ap: %llu, send_bytes_cp: %llu, recv_bytes_ap: %llu, recv_bytes_cp: %llu	
+4e144	4e144	gloabl_reset_timer	
+4e158	4e158	INFO:fc osd: rx: %u, tx gls: %u, tx app: %u, tx mcu: %u, tx cp: %u	00006404:-,00006404:-,
+4e1a0	4e1a0	MA MAIN	
+4e1a8	4e1a8	INFO:topo_id_bitmap: %d, set_perf_mode: %d, iperf_node_num: %d, bitmap_split_status: %d	
+4e204	4e204	INFO:mode: %s, boot: %#x, cps: link0 %s %d, link1 %s %d, seq: %d, reverse: %d, upload_status-topo: %d-%d %d-%d %d, block: %dKB, SSSFN:0x%08X ch_st %u-%u-%u-%u-%u	0000e3b8:-,0000e344:0000e29c,0000e3b8:-,0000e344:0000e29c,
+4e2a8	4e2a8	INFO:name|   ap send  |   ap recv  | ipc/hlc get|    rf send | rf receive | ipc/hlc put|  get speed |  put speed |	00030294:00030280,00030294:00030280,
+4e320	4e320	INFO:MA1 |%11u |          * |%11u |%11u |          * |          * |%11u |%11u |	000302c8:00030280,000302c8:00030280,
+4e374	4e374	INFO:MA2 |%11u |          * |%11u |%11u |          * |          * |%11u |%11u |	000302dc:00030280,000302dc:00030280,
+4e3c8	4e3c8	INFO:MA1 |          * |%11u |          * |          * |%11u |%11u |%11u |%11u |	000302f8:00030280,000302f8:00030280,
+4e41c	4e41c	INFO:MA2 |          * |%11u |          * |          * |%11u |%11u |%11u |%11u |	0003030c:00030280,0003030c:00030280,
+4e470	4e470	INFO:RRC |          * |          * |%11u |%11u |%11u |%11u |%11u |%11u |	000302ac:00030280,000302ac:00030280,
+4e4bc	4e4bc	INFO:RPD |          * |          * |%11u |%11u |%11u |%11u |%11u |%11u |	
+4e508	4e508	<SDRAP>[T=cps]cps0=%u cps1=%u cp_seq=%u reverse=%u mem_block=%u ssfn=%u TPUT=%u TPUT1=%u TPUT2=%u TPUT3=%u TPUT4=%u 	
+4e580	4e580	iperf sema	
+4e58c	4e58c	iperf	
+4e5a4	4e5a4	INFO:|link name|tx_packets |rx_packets | tx_errors | rx_errors |	000065e2:000065d4,000065e2:000065d4,
+4e5e8	4e5e8	<SDRAP>[T=LINK_STATE]%s_TX=%u %s_RX=%u %s_TX_ERR=%u %s_RX_ERR=%u 	
+4e630	4e630	S2-CONFIGURED	
+4e640	4e640	CONFIGURED	
+4e64c	4e64c	IOS-APP	
+4e658	4e658	Android	
+4e66c	4e66c	link_tcp_monitors	0004e830:-,0004e830:-,
+4e680	4e680	link_moniter_init	
+4e694	4e694	iwdg_hook_init	
+4e6a4	4e6a4	app_exception_init	
+4e6b8	4e6b8	hms_msg_data	0004e840:-,0004e840:-,
+4e6c8	4e6c8	hms_lite_init	
+4e6d8	4e6d8	soft_wdt_init	
+4e6e8	4e6e8	usbdesc	
+4e6f0	4e6f0	usb_get_desc	
+4e700	4e700	usbsuspend	
+4e70c	4e70c	usbresume	
+4e718	4e718	usb_manage_init0	
+4e72c	4e72c	usb_manage_init1	
+4e740	4e740	os_cpu_usage_init	
+4e754	4e754	init_sys_check	
+4e76c	4e76c	bsp_init	
+4e778	4e778	s2_exception_address_check_ops_register	
+4e7a0	4e7a0	lsusb	
+4e7a8	4e7a8	bsp_version_init	
+4e7bc	4e7bc	app_main_task_init	
+4e7d0	4e7d0	omc_init	
+4e7dc	4e7dc	board_early_init	
+4e86d	4e86d	@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@	
+4e89d	4e89d	          	
+4ea0a	4ea0a	123456789abcde	
+4ec2c	4ec2c	HFcrypt$	
+4ec6b	4ec6b	Tc? KA 	
+4ed0d	4ed0d	9 9)Y	
+4ed19	4ed19	)$Y(9,)	
+4edc8	4edc8	[0qI,	
+4eee5	4eee5	WAPDTCM" 	
+4ef01	4ef01	USBHEAP	
+4ef0f	4ef0f	zCH; pH)i1\L1C	
+4ef26	4ef26	{DS1"r	
+4ef33	4ef33	SHMINFO	
+4ef41	4ef41	`dIOT:s0j	
+4ef4d	4ef4d	ARERAI	
+4ef69	4ef69	VMACHW	
+4ef79	4ef79	RXDFETO	
+4efbf	4efbf	,SRP`	
+4efda	4efda	eSYNC	
+4efe4	4efe4	BUF_CTRL	
+4effc	4effc	LFRM1	
+4f009	4f009	.DEM_S	
+4f012	4f012	0[FTy	
+4f033	4f033	PH[CH1	
+4f042	4f042	HARQ_MNG	
+4f04e	4f04e	RTCFG	
+4f09b	4f09b	mv00.	

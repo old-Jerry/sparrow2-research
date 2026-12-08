@@ -1,0 +1,44 @@
+[
+  {
+    "table_offset": "0x69168",
+    "source": "0x691b8",
+    "destination": "0x20000000",
+    "length": 7172,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 1172,
+    "sha256": "1329e5e74092730e4968a13b8af8b42ab19918c26db95610bdf2345d571e0595",
+    "file": "20000000-1c04-decompress.bin"
+  },
+  {
+    "table_offset": "0x69178",
+    "source": "0x69650",
+    "destination": "0x2006ec00",
+    "length": 3348,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 42,
+    "sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "file": "2006ec00-d14-decompress.bin"
+  },
+  {
+    "table_offset": "0x69188",
+    "source": "0x7307977c",
+    "destination": "0x20001c04",
+    "length": 2540,
+    "handler": "0x4e0",
+    "operation": "copy",
+    "consumed": 2540,
+    "sha256": "fd6797a11c6e1c9b2d7ffc7956187191fe5225876d4cf32f772d1eded0aeb3f1",
+    "file": "20001c04-9ec-copy.bin"
+  },
+  {
+    "table_offset": "0x69198",
+    "source": "0x20001c04",
+    "destination": "0x7307977c",
+    "length": 5104,
+    "handler": "0x47c",
+    "operation": "UNRESOLVED",
+    "error": "(536878084, 536878345, 0, 254)"
+  }
+]

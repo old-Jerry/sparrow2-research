@@ -1,0 +1,61 @@
+{
+  "scope": "valid BLLK/L1C2 chunks; one Thumb instruction decoded at each even source offset; fixed BL/B.W only, includes potential data false positives; no indirect-call completeness claim",
+  "refs": [
+    {
+      "file": "BLLK",
+      "offset": "0x1104",
+      "localVA": "0x1104",
+      "loadVA": "0x71001104",
+      "bytes": "45 f0 9e fa",
+      "target": "0x46644"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x2796",
+      "localVA": "0x2796",
+      "loadVA": "0x71002796",
+      "bytes": "fe f7 86 fc",
+      "target": "0x10a6"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x34c5c",
+      "localVA": "0x34c5c",
+      "loadVA": "0x71034c5c",
+      "bytes": "02 f0 22 f9",
+      "target": "0x36ea4"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x36f00",
+      "localVA": "0x36f00",
+      "loadVA": "0x71036f00",
+      "bytes": "df f7 e4 fe",
+      "target": "0x16ccc"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x36f4e",
+      "localVA": "0x36f4e",
+      "loadVA": "0x71036f4e",
+      "bytes": "df f7 e9 fc",
+      "target": "0x16924"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x44b62",
+      "localVA": "0x44b62",
+      "loadVA": "0x71044b62",
+      "bytes": "f0 f7 6b f8",
+      "target": "0x34c3c"
+    },
+    {
+      "file": "BLLK",
+      "offset": "0x46648",
+      "localVA": "0x46648",
+      "loadVA": "0x71046648",
+      "bytes": "d4 f7 7a fe",
+      "target": "0x1b340"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "table_offset": "0x4c30c",
+    "source": "0x4c4e8",
+    "destination": "0x20000000",
+    "length": 35780,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 10074,
+    "sha256": "dec1fa7a0a007ec6bb7178ea34f3a6a0cb19fbfba32edfe701818deef59547d8",
+    "file": "20000000-8bc4-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c31c",
+    "source": "0x7305b444",
+    "destination": "0x7026ec00",
+    "length": 3348,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 28,
+    "sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "file": "7026ec00-d14-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c32c",
+    "source": "0x7305b460",
+    "destination": "0x7307f400",
+    "length": 24,
+    "handler": "0x4d8",
+    "operation": "copy",
+    "consumed": 24,
+    "sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+    "file": "7307f400-18-copy.bin"
+  },
+  {
+    "table_offset": "0x4c33c",
+    "source": "0x7305b478",
+    "destination": "0x73100000",
+    "length": 246536,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 1934,
+    "sha256": "f8f2130076f5465b8aaaaf6cda28056fab47d36f3cc130ed2bc3bdd593732fa3",
+    "file": "73100000-3c308-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c34c",
+    "source": "0x7305bc08",
+    "destination": "0x73190000",
+    "length": 8048,
+    "handler": "0x4d8",
+    "operation": "copy",
+    "consumed": 8048,
+    "sha256": "8f1492bcf84637c772b03f57610182c78cb7c420480035d406c0984a1c63da2c",
+    "file": "73190000-1f70-copy.bin"
+  },
+  {
+    "table_offset": "0x4c35c",
+    "source": "0x7305db78",
+    "destination": "0x73191f70",
+    "length": 150996,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 2440,
+    "sha256": "02a35269914d243be7f5933cb78dfdb633dad207bb41673affe57f086475598f",
+    "file": "73191f70-24dd4-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c36c",
+    "source": "0x7305e500",
+    "destination": "0x731d0000",
+    "length": 6948,
+    "handler": "0x4d8",
+    "operation": "copy",
+    "consumed": 6948,
+    "sha256": "397a8ca821b8e77b5b316ce9abb58d5d481f74ef4bda925410a8d49e86126ac7",
+    "file": "731d0000-1b24-copy.bin"
+  },
+  {
+    "table_offset": "0x4c37c",
+    "source": "0x73060024",
+    "destination": "0x731d1b24",
+    "length": 9364,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 74,
+    "sha256": "e5aafc9960fd3d9ae1be5d1a2497fb3dbd1d637a41f9d9b5e3f87710157db386",
+    "file": "731d1b24-2494-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c38c",
+    "source": "0x73060070",
+    "destination": "0x733c6000",
+    "length": 14864,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 118,
+    "sha256": "8e06b06010fac7a4fb1f5364fbef545a22a5dcb11db4d1ffbf1224e725efbd3b",
+    "file": "733c6000-3a10-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c39c",
+    "source": "0x730600e8",
+    "destination": "0x731d5c00",
+    "length": 1968,
+    "handler": "0x47c",
+    "operation": "decompress",
+    "consumed": 16,
+    "sha256": "ad03396ba1f4627e67e662a75714170df3466d9aca8a4c3a8485f906fa8ebfe6",
+    "file": "731d5c00-7b0-decompress.bin"
+  },
+  {
+    "table_offset": "0x4c3ac",
+    "source": "0x4ec44",
+    "destination": "0x20008bc4",
+    "length": 538804,
+    "handler": "0x4f4",
+    "operation": "zero",
+    "consumed": 0,
+    "sha256": "f63dfcf4f990ef953e9119ffdc1fdf5b2c9cc8da376e3ce479c4bba73ed916a4",
+    "file": "20008bc4-838b4-zero.bin"
+  }
+]

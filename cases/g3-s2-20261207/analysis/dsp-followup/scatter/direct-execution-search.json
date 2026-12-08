@@ -1,0 +1,13 @@
+{
+  "search": "recognized original L1C Ghidra instructions; physical BLLK aliases excluded; immediate direct branches only",
+  "direct_branches_checked": 30997,
+  "matches": [],
+  "limitations": [
+    "register-indirect branches and dynamically produced code not covered",
+    "marking derived blocks non-executable is analysis input, not evidence of actual hardware protection"
+  ],
+  "valid_source_ranges": [
+    "local BLLK [0,0x4ec44)",
+    "L1C2 [0x73018000,0x730600f8)"
+  ]
+}

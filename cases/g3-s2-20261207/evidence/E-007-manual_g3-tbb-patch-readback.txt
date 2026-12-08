@@ -1,0 +1,2 @@
+<copied from file: /Users/oldjerry/Documents/DJI产品研究/Goggles3/helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate3-patch.log>
+mb 0x6110bcc9 0x57] ] db 0x6110bcc8 80x6110bcc8: 21 57 57 57 57 57 57 35 ] ] 

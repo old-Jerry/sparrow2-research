@@ -1,0 +1,1 @@
+PASS: critical cited bytes, key-slot BSS pointers, pubkey staging pointer, SHA256=8896cacb4d65c8604f14b51e4893054117dbc236f1690a8c71efc6ff90e96ce2

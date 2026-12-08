@@ -1,0 +1,9 @@
+FUNCTION 7301e402 FUN_7301e402
+7301e402 bff36f8f isb #0xf
+7301e406 bff34f8f dsb #0xf
+7301e40a a449 ldr r1,[0x7301e69c]
+7301e40c 0120 movs r0,#0x1
+7301e40e 0968 ldr r1,[r1,#0x0]
+7301e410 8863 str r0,[r1,#0x38]
+7301e412 7047 bx lr
+

@@ -1,0 +1,4459 @@
+FUNCTION 7003a1bc FUN_7003a1bc
+7003a1bc 2de9ff4f push {r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003a1c0 0027 movs r7,#0x0
+7003a1c2 1e46 mov r6,r3
+7003a1c4 0129 cmp r1,#0x1
+7003a1c6 1546 mov r5,r2
+7003a1c8 95b0 sub sp,#0x54
+7003a1ca 8a46 mov r10,r1
+7003a1cc 01d0 beq 0x7003a1d2
+7003a1ce 0120 movs r0,#0x1
+7003a1d0 00e0 b 0x7003a1d4
+7003a1d2 0020 movs r0,#0x0
+7003a1d4 1490 str r0,[sp,#0x50]
+7003a1d6 b5f80090 ldrh.w r9,[r5,#0x0]
+7003a1da 2821 movs r1,#0x28
+7003a1dc b5f804b0 ldrh.w r11,[r5,#0x4]
+7003a1e0 0aa8 add r0,sp,#0x28
+7003a1e2 b5f80280 ldrh.w r8,[r5,#0x2]
+7003a1e6 c8f775fd bl 0x70002cd4
+7003a1ea 01f0a5f8 bl 0x7003b338
+7003a1ee 0024 movs r4,#0x0
+7003a1f0 5fea0a01 movs.w r1,r10
+7003a1f4 4ff0010a mov.w r10,#0x1
+7003a1f8 4ad0 beq 0x7003a290
+7003a1fa 1598 ldr r0,[sp,#0x54]
+7003a1fc d4f786fa bl 0x7000e70c
+7003a200 00b9 cbnz r0,0x7003a204
+7003a202 0124 movs r4,#0x1
+7003a204 1598 ldr r0,[sp,#0x54]
+7003a206 2146 mov r1,r4
+7003a208 fbf7d4f8 bl 0x700353b4
+7003a20c cde900a4 strd r10,r4,[sp,#0x0]
+7003a210 159b ldr r3,[sp,#0x54]
+7003a212 0aa9 add r1,sp,#0x28
+7003a214 2a46 mov r2,r5
+7003a216 fff76efe bl 0x70039ef6
+7003a21a bdf93c00 ldrsh.w r0,[sp,#0x3c]
+7003a21e bdf93a10 ldrsh.w r1,[sp,#0x3a]
+7003a222 bdf93820 ldrsh.w r2,[sp,#0x38]
+7003a226 c010 asrs r0,r0,#0x3
+7003a228 bdf93630 ldrsh.w r3,[sp,#0x36]
+7003a22c c910 asrs r1,r1,#0x3
+7003a22e d210 asrs r2,r2,#0x3
+7003a230 cde90810 strd r1,r0,[sp,#0x20]
+7003a234 bdf93400 ldrsh.w r0,[sp,#0x34]
+7003a238 db10 asrs r3,r3,#0x3
+7003a23a cde90632 strd r3,r2,[sp,#0x18]
+7003a23e bdf93210 ldrsh.w r1,[sp,#0x32]
+7003a242 c010 asrs r0,r0,#0x3
+7003a244 bdf93020 ldrsh.w r2,[sp,#0x30]
+7003a248 bdf92e30 ldrsh.w r3,[sp,#0x2e]
+7003a24c c910 asrs r1,r1,#0x3
+7003a24e cde90410 strd r1,r0,[sp,#0x10]
+7003a252 bdf92c00 ldrsh.w r0,[sp,#0x2c]
+7003a256 d210 asrs r2,r2,#0x3
+7003a258 bdf92a10 ldrsh.w r1,[sp,#0x2a]
+7003a25c db10 asrs r3,r3,#0x3
+7003a25e c010 asrs r0,r0,#0x3
+7003a260 c910 asrs r1,r1,#0x3
+7003a262 cde90232 strd r3,r2,[sp,#0x8]
+7003a266 cde90010 strd r1,r0,[sp,#0x0]
+7003a26a bdf92800 ldrsh.w r0,[sp,#0x28]
+7003a26e 0b22 movs r2,#0xb
+7003a270 1599 ldr r1,[sp,#0x54]
+7003a272 c310 asrs r3,r0,#0x3
+7003a274 42f64500 movw r0,#0x2845
+7003a278 c8f7aafe bl 0x70002fd0
+7003a27c abeb0901 sub.w r1,r11,r9
+7003a280 91fbf8f0 sdiv r0,r1,r8
+7003a284 0124 movs r4,#0x1
+7003a286 0aaa add r2,sp,#0x28
+7003a288 83b2 uxth r3,r0
+7003a28a bdf92800 ldrsh.w r0,[sp,#0x28]
+7003a28e 0be0 b 0x7003a2a8
+7003a290 0021 movs r1,#0x0
+7003a292 0091 str r1,[sp,#0x0]
+7003a294 0191 str r1,[sp,#0x4]
+7003a296 bbe7 b 0x7003a210
+7003a298 32f91410 ldrsh.w r1,[r2,r4,lsl #0x1]
+7003a29c 8142 cmp r1,r0
+7003a29e 01da bge 0x7003a2a4
+7003a2a0 0846 mov r0,r1
+7003a2a2 2746 mov r7,r4
+7003a2a4 641c adds r4,r4,#0x1
+7003a2a6 a4b2 uxth r4,r4
+7003a2a8 9c42 cmp r4,r3
+7003a2aa f5d9 bls 0x7003a298
+7003a2ac 07fb0891 mla r1,r7,r8,r9
+7003a2b0 6ff08104 mvn r4,#0x81
+7003a2b4 8fb2 uxth r7,r1
+7003a2b6 b4ebe00f cmp.w r4,r0, asr #0x3
+7003a2ba 00da bge 0x7003a2be
+7003a2bc c410 asrs r4,r0,#0x3
+7003a2be aa79 ldrb r2,[r5,#0x6]
+7003a2c0 dde91430 ldrd r3,r0,[sp,#0x50]
+7003a2c4 3946 mov r1,r7
+7003a2c6 02f0caff bl 0x7003d25e
+7003a2ca 0021 movs r1,#0x0
+7003a2cc 8046 mov r8,r0
+7003a2ce 1598 ldr r0,[sp,#0x54]
+7003a2d0 fbf74ef8 bl 0x70035370
+7003a2d4 aa79 ldrb r2,[r5,#0x6]
+7003a2d6 0128 cmp r0,#0x1
+7003a2d8 e979 ldrb r1,[r5,#0x7]
+7003a2da 12d0 beq 0x7003a302
+7003a2dc 1598 ldr r0,[sp,#0x54]
+7003a2de 01f027ff bl 0x7003c130
+7003a2e2 a0eb0800 sub.w r0,r0,r8
+7003a2e6 3780 strh r7,[r6,#0x0]
+7003a2e8 2044 add r0,r4
+7003a2ea f060 str r0,[r6,#0xc]
+7003a2ec fcf738fc bl 0x70036b60
+7003a2f0 b060 str r0,[r6,#0x8]
+7003a2f2 2046 mov r0,r4
+7003a2f4 fcf734fc bl 0x70036b60
+7003a2f8 7060 str r0,[r6,#0x4]
+7003a2fa 19b0 add sp,#0x64
+7003a2fc 3846 mov r0,r7
+7003a2fe bde8f08f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc}
+7003a302 1598 ldr r0,[sp,#0x54]
+7003a304 0023 movs r3,#0x0
+7003a306 02f053fb bl 0x7003c9b0
+7003a30a eae7 b 0x7003a2e2
+
+FUNCTION 7003a30c FUN_7003a30c
+7003a30c 2de9f14f push {r0,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003a310 82b0 sub sp,#0x8
+7003a312 0298 ldr r0,[sp,#0x8]
+7003a314 00f0d7ff bl 0x7003b2c6
+7003a318 0090 str r0,[sp,#0x0]
+7003a31a 0298 ldr r0,[sp,#0x8]
+7003a31c 00f0defc bl 0x7003acdc
+7003a320 8146 mov r9,r0
+7003a322 00f01100 and r0,r0,#0x11
+7003a326 0128 cmp r0,#0x1
+7003a328 08d0 beq 0x7003a33c
+7003a32a 4ff00400 mov.w r0,#0x4
+7003a32e 4ff0040b mov.w r11,#0x4
+7003a332 8046 mov r8,r0
+7003a334 05d1 bne 0x7003a342
+7003a336 40f2f237 movw r7,#0x3f2
+7003a33a 04e0 b 0x7003a346
+7003a33c 4ff00000 mov.w r0,#0x0
+7003a340 f5e7 b 0x7003a32e
+7003a342 40f6f617 movw r7,#0x9f6
+7003a346 02f0b7fc bl 0x7003ccb8
+7003a34a c07a ldrb r0,[r0,#0xb]
+7003a34c 0128 cmp r0,#0x1
+7003a34e 00d0 beq 0x7003a352
+7003a350 0320 movs r0,#0x3
+7003a352 0026 movs r6,#0x0
+7003a354 8246 mov r10,r0
+7003a356 3546 mov r5,r6
+7003a358 0298 ldr r0,[sp,#0x8]
+7003a35a 3146 mov r1,r6
+7003a35c 01f020f8 bl 0x7003b3a0
+7003a360 80f82090 strb.w r9,[r0,#0x20]
+7003a364 0446 mov r4,r0
+7003a366 80f80080 strb.w r8,[r0,#0x0]
+7003a36a 4ff47071 mov.w r1,#0x3c0
+7003a36e 80f801b0 strb.w r11,[r0,#0x1]
+7003a372 8781 strh r7,[r0,#0xc]
+7003a374 80f80e80 strb.w r8,[r0,#0xe]
+7003a378 80f80fa0 strb.w r10,[r0,#0xf]
+7003a37c 8782 strh r7,[r0,#0x14]
+7003a37e 0020 movs r0,#0x0
+7003a380 6562 str r5,[r4,#0x24]
+7003a382 2563 str r5,[r4,#0x30]
+7003a384 e562 str r5,[r4,#0x2c]
+7003a386 6563 str r5,[r4,#0x34]
+7003a388 a563 str r5,[r4,#0x38]
+7003a38a a562 str r5,[r4,#0x28]
+7003a38c e563 str r5,[r4,#0x3c]
+7003a38e c4e90610 strd r1,r0,[r4,#0x18]
+7003a392 84f84450 strb.w r5,[r4,#0x44]
+7003a396 d821 movs r1,#0xd8
+7003a398 84f84550 strb.w r5,[r4,#0x45]
+7003a39c 04f14800 add.w r0,r4,#0x48
+7003a3a0 a4f84650 strh.w r5,[r4,#0x46]
+7003a3a4 c8f774fc bl 0x70002c90
+7003a3a8 84f82051 strb.w r5,[r4,#0x120]
+7003a3ac 761c adds r6,r6,#0x1
+7003a3ae a4f82251 strh.w r5,[r4,#0x122]
+7003a3b2 f6b2 uxtb r6,r6
+7003a3b4 a4f82451 strh.w r5,[r4,#0x124]
+7003a3b8 022e cmp r6,#0x2
+7003a3ba a4f82651 strh.w r5,[r4,#0x126]
+7003a3be a4f82851 strh.w r5,[r4,#0x128]
+7003a3c2 a4f82a51 strh.w r5,[r4,#0x12a]
+7003a3c6 c7d3 bcc 0x7003a358
+7003a3c8 0098 ldr r0,[sp,#0x0]
+7003a3ca 0572 strb r5,[r0,#0x8]
+7003a3cc 0098 ldr r0,[sp,#0x0]
+7003a3ce 0570 strb r5,[r0,#0x0]
+7003a3d0 0298 ldr r0,[sp,#0x8]
+7003a3d2 01f091fd bl 0x7003bef8
+7003a3d6 80f8d752 strb.w r5,[r0,#0x2d7]
+7003a3da bde8fe8f pop.w {r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,pc}
+
+FUNCTION 7003a5f8 FUN_7003a5f8
+7003a5f8 2de9f047 push {r4,r5,r6,r7,r8,r9,r10,lr}
+7003a5fc 0126 movs r6,#0x1
+7003a5fe 0c46 mov r4,r1
+7003a600 86b0 sub sp,#0x18
+7003a602 8246 mov r10,r0
+7003a604 4ff01108 mov.w r8,#0x11
+7003a608 00f050ff bl 0x7003b4ac
+7003a60c 0700 movs r7,r0
+7003a60e 40d0 beq 0x7003a692
+7003a610 0546 mov r5,r0
+7003a612 d9f70df9 bl 0x70013830
+7003a616 0228 cmp r0,#0x2
+7003a618 3dd0 beq 0x7003a696
+7003a61a 5046 mov r0,r10
+7003a61c d4f776f8 bl 0x7000e70c
+7003a620 18b1 cbz r0,0x7003a62a
+7003a622 d9f705f9 bl 0x70013830
+7003a626 0128 cmp r0,#0x1
+7003a628 35d0 beq 0x7003a696
+7003a62a 2146 mov r1,r4
+7003a62c 5046 mov r0,r10
+7003a62e faf7b5fd bl 0x7003519c
+7003a632 8046 mov r8,r0
+7003a634 15ea0806 ands.w r6,r5,r8
+7003a638 2fd0 beq 0x7003a69a
+7003a63a 3446 mov r4,r6
+7003a63c 5046 mov r0,r10
+7003a63e 1bf0c4fa bl 0x70055bca
+7003a642 ff28 cmp r0,#0xff
+7003a644 03d0 beq 0x7003a64e
+7003a646 0121 movs r1,#0x1
+7003a648 8140 lsls r1,r0
+7003a64a 2143 orrs r1,r4
+7003a64c ccb2 uxtb r4,r1
+7003a64e 1448 ldr r0,[0x7003a6a0]
+7003a650 90f8041f ldrb.w r1,[r0,#0xf04]
+7003a654 a142 cmp r1,r4
+7003a656 05d0 beq 0x7003a664
+7003a658 3146 mov r1,r6
+7003a65a 80f8044f strb.w r4,[r0,#0xf04]
+7003a65e 5046 mov r0,r10
+7003a660 fbf764f8 bl 0x7003572c
+7003a664 5046 mov r0,r10
+7003a666 d9f79bf8 bl 0x700137a0
+7003a66a 8146 mov r9,r0
+7003a66c 5046 mov r0,r10
+7003a66e d4f74df8 bl 0x7000e70c
+7003a672 cde90050 strd r5,r0,[sp,#0x0]
+7003a676 0722 movs r2,#0x7
+7003a678 3b46 mov r3,r7
+7003a67a cde90464 strd r6,r4,[sp,#0x10]
+7003a67e cde90298 strd r9,r8,[sp,#0x8]
+7003a682 5146 mov r1,r10
+7003a684 42f27470 movw r0,#0x2774
+7003a688 c8f77bfc bl 0x70002f82
+7003a68c 06b0 add sp,#0x18
+7003a68e bde8f087 pop.w {r4,r5,r6,r7,r8,r9,r10,pc}
+7003a692 1125 movs r5,#0x11
+7003a694 bde7 b 0x7003a612
+7003a696 2c46 mov r4,r5
+7003a698 d0e7 b 0x7003a63c
+7003a69a 2c46 mov r4,r5
+7003a69c 2e46 mov r6,r5
+7003a69e cde7 b 0x7003a63c
+
+FUNCTION 7003a6a4 FUN_7003a6a4
+7003a6a4 10b5 push {r4,lr}
+7003a6a6 40f67704 movw r4,#0x877
+7003a6aa 10fb04f0 smulbb r0,r0,r4
+7003a6ae 0c4c ldr r4,[0x7003a6e0]
+7003a6b0 04eb0010 add.w r0,r4,r0, lsl #0x4
+7003a6b4 01eb4104 add.w r4,r1,r1, lsl #0x1
+7003a6b8 04ebc101 add.w r1,r4,r1, lsl #0x3
+7003a6bc 00eb0110 add.w r0,r0,r1, lsl #0x4
+7003a6c0 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003a6c4 01ebc201 add.w r1,r1,r2, lsl #0x3
+7003a6c8 00ebc100 add.w r0,r0,r1, lsl #0x3
+7003a6cc 03eb4301 add.w r1,r3,r3, lsl #0x1
+7003a6d0 01ebc301 add.w r1,r1,r3, lsl #0x3
+7003a6d4 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003a6d8 00f53870 add.w r0,r0,#0x2e0
+7003a6dc 10bd pop {r4,pc}
+
+FUNCTION 7003a6e4 FUN_7003a6e4
+7003a6e4 70b5 push {r4,r5,r6,lr}
+7003a6e6 0025 movs r5,#0x0
+7003a6e8 0646 mov r6,r0
+7003a6ea 2c46 mov r4,r5
+7003a6ec 3046 mov r0,r6
+7003a6ee 2146 mov r1,r4
+7003a6f0 d3f7d2fe bl 0x7000e498
+7003a6f4 08b1 cbz r0,0x7003a6fa
+7003a6f6 6d1c adds r5,r5,#0x1
+7003a6f8 edb2 uxtb r5,r5
+7003a6fa 641c adds r4,r4,#0x1
+7003a6fc e4b2 uxtb r4,r4
+7003a6fe 042c cmp r4,#0x4
+7003a700 f4d3 bcc 0x7003a6ec
+7003a702 2846 mov r0,r5
+7003a704 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003a708 FUN_7003a708
+7003a708 0148 ldr r0,[0x7003a710]
+7003a70a 807b ldrb r0,[r0,#0xe]
+7003a70c 7047 bx lr
+
+FUNCTION 7003a714 FUN_7003a714
+7003a714 0148 ldr r0,[0x7003a71c]
+7003a716 90f80b0f ldrb.w r0,[r0,#0xf0b]
+7003a71a 7047 bx lr
+
+FUNCTION 7003a720 FUN_7003a720
+7003a720 0148 ldr r0,[0x7003a728]
+7003a722 007c ldrb r0,[r0,#0x10]
+7003a724 7047 bx lr
+
+FUNCTION 7003a72c FUN_7003a72c
+7003a72c 10b5 push {r4,lr}
+7003a72e 02f0c7fa bl 0x7003ccc0
+7003a732 90f8cf00 ldrb.w r0,[r0,#0xcf]
+7003a736 10bd pop {r4,pc}
+
+FUNCTION 7003a738 FUN_7003a738
+7003a738 10b5 push {r4,lr}
+7003a73a 0446 mov r4,r0
+7003a73c 02f0c0fa bl 0x7003ccc0
+7003a740 00eb4400 add.w r0,r0,r4, lsl #0x1
+7003a744 b0f9dc00 ldrsh.w r0,[r0,#0xdc]
+7003a748 10bd pop {r4,pc}
+
+FUNCTION 7003a74a FUN_7003a74a
+7003a74a 10b5 push {r4,lr}
+7003a74c 02f0b8fa bl 0x7003ccc0
+7003a750 90f8ce00 ldrb.w r0,[r0,#0xce]
+7003a754 10bd pop {r4,pc}
+
+FUNCTION 7003a756 FUN_7003a756
+7003a756 70b5 push {r4,r5,r6,lr}
+7003a758 0546 mov r5,r0
+7003a75a 0e46 mov r6,r1
+7003a75c 0846 mov r0,r1
+7003a75e 00f06cfe bl 0x7003b43a
+7003a762 0446 mov r4,r0
+7003a764 3046 mov r0,r6
+7003a766 03f0bcf8 bl 0x7003d8e2
+7003a76a 0021 movs r1,#0x0
+7003a76c 2180 strh r1,[r4,#0x0]
+7003a76e 688a ldrh r0,[r5,#0x12]
+7003a770 a080 strh r0,[r4,#0x4]
+7003a772 6180 strh r1,[r4,#0x2]
+7003a774 688a ldrh r0,[r5,#0x12]
+7003a776 e080 strh r0,[r4,#0x6]
+7003a778 a869 ldr r0,[r5,#0x18]
+7003a77a a060 str r0,[r4,#0x8]
+7003a77c 298a ldrh r1,[r5,#0x10]
+7003a77e a089 ldrh r0,[r4,#0xc]
+7003a780 61f30b00 bfi r0,r1,#0x0,#0xc
+7003a784 20f44050 bic r0,r0,#0x3000
+7003a788 40f48040 orr r0,r0,#0x4000
+7003a78c a081 strh r0,[r4,#0xc]
+7003a78e 297f ldrb r1,[r5,#0x1c]
+7003a790 61f3cf30 bfi r0,r1,#0xf,#0x1
+7003a794 a081 strh r0,[r4,#0xc]
+7003a796 2046 mov r0,r4
+7003a798 bde87040 pop.w {r4,r5,r6,lr}
+7003a79c cef7f6bf b.w 0x7000978c
+
+FUNCTION 7003a7a0 FUN_7003a7a0
+7003a7a0 0148 ldr r0,[0x7003a7a8]
+7003a7a2 c078 ldrb r0,[r0,#0x3]
+7003a7a4 7047 bx lr
+
+FUNCTION 7003a7ac FUN_7003a7ac
+7003a7ac 0148 ldr r0,[0x7003a7b4]
+7003a7ae b0f8fe0e ldrh.w r0,[r0,#0xefe]
+7003a7b2 7047 bx lr
+
+FUNCTION 7003a7b8 FUN_7003a7b8
+7003a7b8 0148 ldr r0,[0x7003a7c0]
+7003a7ba c078 ldrb r0,[r0,#0x3]
+7003a7bc 7047 bx lr
+
+FUNCTION 7003a7c4 FUN_7003a7c4
+7003a7c4 0148 ldr r0,[0x7003a7cc]
+7003a7c6 b0f8000f ldrh.w r0,[r0,#0xf00]
+7003a7ca 7047 bx lr
+
+FUNCTION 7003a7de FUN_7003a7de
+7003a7de 00b5 push {lr}
+7003a7e0 00f026f8 bl 0x7003a830
+7003a7e4 0078 ldrb r0,[r0,#0x0]
+7003a7e6 c009 lsrs r0,r0,#0x7
+7003a7e8 00bd pop {pc}
+
+FUNCTION 7003a7ea FUN_7003a7ea
+7003a7ea 00b5 push {lr}
+7003a7ec 00f020f8 bl 0x7003a830
+7003a7f0 0078 ldrb r0,[r0,#0x0]
+7003a7f2 c0f38010 ubfx r0,r0,#0x6,#0x1
+7003a7f6 00bd pop {pc}
+
+FUNCTION 7003a7f8 FUN_7003a7f8
+7003a7f8 00b5 push {lr}
+7003a7fa 00f019f8 bl 0x7003a830
+7003a7fe 0078 ldrb r0,[r0,#0x0]
+7003a800 c0f38000 ubfx r0,r0,#0x2,#0x1
+7003a804 00bd pop {pc}
+
+FUNCTION 7003a806 FUN_7003a806
+7003a806 00b5 push {lr}
+7003a808 00f012f8 bl 0x7003a830
+7003a80c 4078 ldrb r0,[r0,#0x1]
+7003a80e c0f30010 ubfx r0,r0,#0x4,#0x1
+7003a812 00bd pop {pc}
+
+FUNCTION 7003a814 FUN_7003a814
+7003a814 00b5 push {lr}
+7003a816 00f00bf8 bl 0x7003a830
+7003a81a 0078 ldrb r0,[r0,#0x0]
+7003a81c c0f34000 ubfx r0,r0,#0x1,#0x1
+7003a820 00bd pop {pc}
+
+FUNCTION 7003a822 FUN_7003a822
+7003a822 00b5 push {lr}
+7003a824 00f004f8 bl 0x7003a830
+7003a828 4078 ldrb r0,[r0,#0x1]
+7003a82a c0f34000 ubfx r0,r0,#0x1,#0x1
+7003a82e 00bd pop {pc}
+
+FUNCTION 7003a830 thunk_FUN_7003bef8
+7003a830 01f062bb b.w 0x7003bef8
+
+FUNCTION 7003a834 FUN_7003a834
+7003a834 00b5 push {lr}
+7003a836 fff7fbff bl 0x7003a830
+7003a83a 4078 ldrb r0,[r0,#0x1]
+7003a83c c0f3c000 ubfx r0,r0,#0x3,#0x1
+7003a840 00bd pop {pc}
+
+FUNCTION 7003a844 FUN_7003a844
+7003a844 0148 ldr r0,[0x7003a84c]
+7003a846 90f8f50e ldrb.w r0,[r0,#0xef5]
+7003a84a 7047 bx lr
+
+FUNCTION 7003a850 FUN_7003a850
+7003a850 00b5 push {lr}
+7003a852 fff7edff bl 0x7003a830
+7003a856 0078 ldrb r0,[r0,#0x0]
+7003a858 c0f3c000 ubfx r0,r0,#0x3,#0x1
+7003a85c 00bd pop {pc}
+
+FUNCTION 7003a85e FUN_7003a85e
+7003a85e 00b5 push {lr}
+7003a860 fff7e6ff bl 0x7003a830
+7003a864 0078 ldrb r0,[r0,#0x0]
+7003a866 c0f30010 ubfx r0,r0,#0x4,#0x1
+7003a86a 00bd pop {pc}
+
+FUNCTION 7003a86c FUN_7003a86c
+7003a86c 00b5 push {lr}
+7003a86e fff7dfff bl 0x7003a830
+7003a872 4078 ldrb r0,[r0,#0x1]
+7003a874 c0f38000 ubfx r0,r0,#0x2,#0x1
+7003a878 00bd pop {pc}
+
+FUNCTION 7003a888 FUN_7003a888
+7003a888 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003a88c 0024 movs r4,#0x0
+7003a88e 0546 mov r5,r0
+7003a890 6ff06307 mvn r7,#0x63
+7003a894 0e46 mov r6,r1
+7003a896 0846 mov r0,r1
+7003a898 e0f7ccf8 bl 0x7001aa34
+7003a89c 0f49 ldr r1,[0x7003a8dc]
+7003a89e 31f81020 ldrh.w r2,[r1,r0,lsl #0x1]
+7003a8a2 04eb4401 add.w r1,r4,r4, lsl #0x1
+7003a8a6 35f81100 ldrh.w r0,[r5,r1,lsl #0x1]
+7003a8aa 05eb4101 add.w r1,r5,r1, lsl #0x1
+7003a8ae 1318 adds r3,r2,r0
+7003a8b0 4988 ldrh r1,[r1,#0x2]
+7003a8b2 b342 cmp r3,r6
+7003a8b4 0ad8 bhi 0x7003a8cc
+7003a8b6 0844 add r0,r1
+7003a8b8 1044 add r0,r2
+7003a8ba b042 cmp r0,r6
+7003a8bc 06d9 bls 0x7003a8cc
+7003a8be 04eb4400 add.w r0,r4,r4, lsl #0x1
+7003a8c2 05eb4000 add.w r0,r5,r0, lsl #0x1
+7003a8c6 90f90470 ldrsb.w r7,[r0,#0x4]
+7003a8ca 03e0 b 0x7003a8d4
+7003a8cc 641c adds r4,r4,#0x1
+7003a8ce e4b2 uxtb r4,r4
+7003a8d0 032c cmp r4,#0x3
+7003a8d2 e6d3 bcc 0x7003a8a2
+7003a8d4 3846 mov r0,r7
+7003a8d6 bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+
+FUNCTION 7003a8e0 FUN_7003a8e0
+7003a8e0 10b5 push {r4,lr}
+7003a8e2 01f05bff bl 0x7003c79c
+7003a8e6 1030 adds r0,#0x10
+7003a8e8 10bd pop {r4,pc}
+
+FUNCTION 7003a8ea FUN_7003a8ea
+7003a8ea 70b5 push {r4,r5,r6,lr}
+7003a8ec 0546 mov r5,r0
+7003a8ee 01f06ffb bl 0x7003bfd0
+7003a8f2 0446 mov r4,r0
+7003a8f4 2846 mov r0,r5
+7003a8f6 01f06efa bl 0x7003bdd6
+7003a8fa 90f8a400 ldrb.w r0,[r0,#0xa4]
+7003a8fe 18b1 cbz r0,0x7003a908
+7003a900 94f92400 ldrsb.w r0,[r4,#0x24]
+7003a904 7f28 cmp r0,#0x7f
+7003a906 01d1 bne 0x7003a90c
+7003a908 6ff00400 mvn r0,#0x4
+7003a90c 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003a90e FUN_7003a90e
+7003a90e 00b5 push {lr}
+7003a910 01f0f2fa bl 0x7003bef8
+7003a914 00f50040 add.w r0,r0,#0x8000
+7003a918 90f84000 ldrb.w r0,[r0,#0x40]
+7003a91c 00bd pop {pc}
+
+FUNCTION 7003a91e FUN_7003a91e
+7003a91e 10b5 push {r4,lr}
+7003a920 02f0cef9 bl 0x7003ccc0
+7003a924 90f8c900 ldrb.w r0,[r0,#0xc9]
+7003a928 10bd pop {r4,pc}
+
+FUNCTION 7003a92a FUN_7003a92a
+7003a92a 00b5 push {lr}
+7003a92c 01f0e4fa bl 0x7003bef8
+7003a930 0079 ldrb r0,[r0,#0x4]
+7003a932 00bd pop {pc}
+
+FUNCTION 7003a934 FUN_7003a934
+7003a934 70b5 push {r4,r5,r6,lr}
+7003a936 88b0 sub sp,#0x20
+7003a938 1546 mov r5,r2
+7003a93a 2022 movs r2,#0x20
+7003a93c 0e46 mov r6,r1
+7003a93e 0c49 ldr r1,[0x7003a970]
+7003a940 0446 mov r4,r0
+7003a942 6846 mov r0,sp
+7003a944 c8f76af9 bl 0x70002c1c
+7003a948 3388 ldrh r3,[r6,#0x0]
+7003a94a 1819 adds r0,r3,r4
+7003a94c e41c adds r4,r4,#0x3
+7003a94e 0068 ldr r0,[r0,#0x0]
+7003a950 00ba rev r0,r0
+7003a952 20f0ff01 bic r1,r0,#0xff
+7003a956 185d ldrb r0,[r3,r4]
+7003a958 0143 orrs r1,r0
+7003a95a b078 ldrb r0,[r6,#0x2]
+7003a95c 5df82020 ldr.w r2,[sp,r0,lsl #0x2]
+7003a960 c0f12000 rsb.w r0,r0,#0x20
+7003a964 401b subs r0,r0,r5
+7003a966 0a40 ands r2,r1
+7003a968 08b0 add sp,#0x20
+7003a96a c240 lsrs r2,r0
+7003a96c 90b2 uxth r0,r2
+7003a96e 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003a974 FUN_7003a974
+7003a974 40f67701 movw r1,#0x877
+7003a978 10fb01f0 smulbb r0,r0,r1
+7003a97c 0249 ldr r1,[0x7003a988]
+7003a97e 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003a982 1430 adds r0,#0x14
+7003a984 7047 bx lr
+
+FUNCTION 7003a98c FUN_7003a98c
+7003a98c 00b5 push {lr}
+7003a98e fff7f1ff bl 0x7003a974
+7003a992 c078 ldrb r0,[r0,#0x3]
+7003a994 00bd pop {pc}
+
+FUNCTION 7003a996 FUN_7003a996
+7003a996 00b5 push {lr}
+7003a998 fff7ecff bl 0x7003a974
+7003a99c 4078 ldrb r0,[r0,#0x1]
+7003a99e 00bd pop {pc}
+
+FUNCTION 7003a9a0 FUN_7003a9a0
+7003a9a0 00b5 push {lr}
+7003a9a2 fff7e7ff bl 0x7003a974
+7003a9a6 0079 ldrb r0,[r0,#0x4]
+7003a9a8 00bd pop {pc}
+
+FUNCTION 7003a9aa FUN_7003a9aa
+7003a9aa 10b5 push {r4,lr}
+7003a9ac 01f0a4fa bl 0x7003bef8
+7003a9b0 90f8d002 ldrb.w r0,[r0,#0x2d0]
+7003a9b4 10bd pop {r4,pc}
+
+FUNCTION 7003a9b6 FUN_7003a9b6
+7003a9b6 70b5 push {r4,r5,r6,lr}
+7003a9b8 01f09efa bl 0x7003bef8
+7003a9bc 00f53174 add.w r4,r0,#0x2c4
+7003a9c0 d0f8c402 ldr.w r0,[r0,#0x2c4]
+7003a9c4 a568 ldr r5,[r4,#0x8]
+7003a9c6 6168 ldr r1,[r4,#0x4]
+7003a9c8 05f03f02 and r2,r5,#0x3f
+7003a9cc c8f71ef8 bl 0x70002a0c
+7003a9d0 00f00100 and r0,r0,#0x1
+7003a9d4 6d1c adds r5,r5,#0x1
+7003a9d6 04eb4000 add.w r0,r4,r0, lsl #0x1
+7003a9da b0f80f00 ldrh.w r0,[r0,#0xf]
+7003a9de a560 str r5,[r4,#0x8]
+7003a9e0 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003a9e2 FUN_7003a9e2
+7003a9e2 2de9f047 push {r4,r5,r6,r7,r8,r9,r10,lr}
+7003a9e6 1c46 mov r4,r3
+7003a9e8 9146 mov r9,r2
+7003a9ea 8846 mov r8,r1
+7003a9ec 0646 mov r6,r0
+7003a9ee dde90857 ldrd r5,r7,[sp,#0x20]
+7003a9f2 00f0b1f8 bl 0x7003ab58
+7003a9f6 0128 cmp r0,#0x1
+7003a9f8 03d1 bne 0x7003aa02
+7003a9fa 052e cmp r6,#0x5
+7003a9fc 19d0 beq 0x7003aa32
+7003a9fe 062e cmp r6,#0x6
+7003aa00 17d0 beq 0x7003aa32
+7003aa02 b8f10000 subs.w r0,r8,#0x0
+7003aa06 28d0 beq 0x7003aa5a
+7003aa08 4946 mov r1,r9
+7003aa0a 00f04bfa bl 0x7003aea4
+7003aa0e 0088 ldrh r0,[r0,#0x0]
+7003aa10 4946 mov r1,r9
+7003aa12 2080 strh r0,[r4,#0x0]
+7003aa14 4046 mov r0,r8
+7003aa16 00f045fa bl 0x7003aea4
+7003aa1a 8088 ldrh r0,[r0,#0x4]
+7003aa1c 4946 mov r1,r9
+7003aa1e 2880 strh r0,[r5,#0x0]
+7003aa20 4046 mov r0,r8
+7003aa22 00f03ffa bl 0x7003aea4
+7003aa26 8078 ldrb r0,[r0,#0x2]
+7003aa28 00f03f00 and r0,r0,#0x3f
+7003aa2c 3880 strh r0,[r7,#0x0]
+7003aa2e bde8f087 pop.w {r4,r5,r6,r7,r8,r9,r10,pc}
+7003aa32 4046 mov r0,r8
+7003aa34 d4f71efa bl 0x7000ee74
+7003aa38 0646 mov r6,r0
+7003aa3a 4946 mov r1,r9
+7003aa3c 01f082ff bl 0x7003c944
+7003aa40 0088 ldrh r0,[r0,#0x0]
+7003aa42 4946 mov r1,r9
+7003aa44 2080 strh r0,[r4,#0x0]
+7003aa46 3046 mov r0,r6
+7003aa48 01f07cff bl 0x7003c944
+7003aa4c 8088 ldrh r0,[r0,#0x4]
+7003aa4e 4946 mov r1,r9
+7003aa50 2880 strh r0,[r5,#0x0]
+7003aa52 3046 mov r0,r6
+7003aa54 01f076ff bl 0x7003c944
+7003aa58 e5e7 b 0x7003aa26
+7003aa5a 4846 mov r0,r9
+7003aa5c 00f030fa bl 0x7003aec0
+7003aa60 0088 ldrh r0,[r0,#0x0]
+7003aa62 2080 strh r0,[r4,#0x0]
+7003aa64 4846 mov r0,r9
+7003aa66 00f02bfa bl 0x7003aec0
+7003aa6a 4088 ldrh r0,[r0,#0x2]
+7003aa6c d6e7 b 0x7003aa1c
+
+FUNCTION 7003aa70 FUN_7003aa70
+7003aa70 40f67701 movw r1,#0x877
+7003aa74 10fb01f0 smulbb r0,r0,r1
+7003aa78 0349 ldr r1,[0x7003aa88]
+7003aa7a 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003aa7e 48f2ac41 movw r1,#0x84ac
+7003aa82 0844 add r0,r1
+7003aa84 7047 bx lr
+
+FUNCTION 7003aa8c FUN_7003aa8c
+7003aa8c 00b5 push {lr}
+7003aa8e 01f05ff9 bl 0x7003bd50
+7003aa92 007a ldrb r0,[r0,#0x8]
+7003aa94 00bd pop {pc}
+
+FUNCTION 7003aa96 FUN_7003aa96
+7003aa96 00b5 push {lr}
+7003aa98 01f05af9 bl 0x7003bd50
+7003aa9c 00f5e670 add.w r0,r0,#0x1cc
+7003aaa0 00bd pop {pc}
+
+FUNCTION 7003aaae FUN_7003aaae
+7003aaae 0a46 mov r2,r1
+7003aab0 00b5 push {lr}
+7003aab2 01f04df9 bl 0x7003bd50
+7003aab6 1044 add r0,r2
+7003aab8 90f8ec00 ldrb.w r0,[r0,#0xec]
+7003aabc 00bd pop {pc}
+
+FUNCTION 7003aabe FUN_7003aabe
+7003aabe 00b5 push {lr}
+7003aac0 01f089f9 bl 0x7003bdd6
+7003aac4 90f87110 ldrb.w r1,[r0,#0x71]
+7003aac8 7030 adds r0,#0x70
+7003aaca 0129 cmp r1,#0x1
+7003aacc 01d0 beq 0x7003aad2
+7003aace 29b1 cbz r1,0x7003aadc
+7003aad0 07e0 b 0x7003aae2
+7003aad2 0078 ldrb r0,[r0,#0x0]
+7003aad4 0228 cmp r0,#0x2
+7003aad6 04d1 bne 0x7003aae2
+7003aad8 0120 movs r0,#0x1
+7003aada 00bd pop {pc}
+7003aadc 0078 ldrb r0,[r0,#0x0]
+7003aade 0228 cmp r0,#0x2
+7003aae0 fbd0 beq 0x7003aada
+7003aae2 0020 movs r0,#0x0
+7003aae4 00bd pop {pc}
+
+FUNCTION 7003aae6 FUN_7003aae6
+7003aae6 0b46 mov r3,r1
+7003aae8 00b5 push {lr}
+7003aaea 01f074f9 bl 0x7003bdd6
+7003aaee 00eb8300 add.w r0,r0,r3, lsl #0x2
+7003aaf2 1044 add r0,r2
+7003aaf4 90f8ea00 ldrb.w r0,[r0,#0xea]
+7003aaf8 00bd pop {pc}
+
+FUNCTION 7003aafc FUN_7003aafc
+7003aafc 084a ldr r2,[0x7003ab20]
+7003aafe 92f93f10 ldrsb.w r1,[r2,#0x3f]
+7003ab02 8142 cmp r1,r0
+7003ab04 01dc bgt 0x7003ab0a
+7003ab06 3f20 movs r0,#0x3f
+7003ab08 7047 bx lr
+7003ab0a 0121 movs r1,#0x1
+7003ab0c 5356 ldrsb r3,[r2,r1]
+7003ab0e 8342 cmp r3,r0
+7003ab10 03dc bgt 0x7003ab1a
+7003ab12 491c adds r1,r1,#0x1
+7003ab14 c9b2 uxtb r1,r1
+7003ab16 4029 cmp r1,#0x40
+7003ab18 f8d3 bcc 0x7003ab0c
+7003ab1a 491e subs r1,r1,#0x1
+7003ab1c c8b2 uxtb r0,r1
+7003ab1e 7047 bx lr
+
+FUNCTION 7003ab24 FUN_7003ab24
+7003ab24 00b5 push {lr}
+7003ab26 d4f7d5f9 bl 0x7000eed4
+7003ab2a 90f9c504 ldrsb.w r0,[r0,#0x4c5]
+7003ab2e 80b2 uxth r0,r0
+7003ab30 00bd pop {pc}
+
+FUNCTION 7003ab32 FUN_7003ab32
+7003ab32 00b5 push {lr}
+7003ab34 d4f7e6f9 bl 0x7000ef04
+7003ab38 90f94405 ldrsb.w r0,[r0,#0x544]
+7003ab3c 80b2 uxth r0,r0
+7003ab3e 00bd pop {pc}
+
+FUNCTION 7003ab40 FUN_7003ab40
+7003ab40 10b5 push {r4,lr}
+7003ab42 01f01dfe bl 0x7003c780
+7003ab46 0078 ldrb r0,[r0,#0x0]
+7003ab48 10bd pop {r4,pc}
+
+FUNCTION 7003ab4a FUN_7003ab4a
+7003ab4a 10b5 push {r4,lr}
+7003ab4c 01f018fe bl 0x7003c780
+7003ab50 d0e90201 ldrd r0,r1,[r0,#0x8]
+7003ab54 10bd pop {r4,pc}
+
+FUNCTION 7003ab58 FUN_7003ab58
+7003ab58 0148 ldr r0,[0x7003ab60]
+7003ab5a 0078 ldrb r0,[r0,#0x0]
+7003ab5c 7047 bx lr
+
+FUNCTION 7003ab64 FUN_7003ab64
+7003ab64 0020 movs r0,#0x0
+7003ab66 7047 bx lr
+
+FUNCTION 7003ab68 FUN_7003ab68
+7003ab68 0a46 mov r2,r1
+7003ab6a 00b5 push {lr}
+7003ab6c 01f0c4f9 bl 0x7003bef8
+7003ab70 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003ab74 c1eb8211 rsb r1,r1,r2, lsl #0x6
+7003ab78 00ebc100 add.w r0,r0,r1, lsl #0x3
+7003ab7c 48f24401 movw r1,#0x8044
+7003ab80 0844 add r0,r1
+7003ab82 00bd pop {pc}
+
+FUNCTION 7003ab84 FUN_7003ab84
+7003ab84 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003ab88 0024 movs r4,#0x0
+7003ab8a 0546 mov r5,r0
+7003ab8c 201f subs r0,r4,#0x4
+7003ab8e dde90676 ldrd r7,r6,[sp,#0x18]
+7003ab92 42b1 cbz r2,0x7003aba6
+7003ab94 012a cmp r2,#0x1
+7003ab96 14d0 beq 0x7003abc2
+7003ab98 042a cmp r2,#0x4
+7003ab9a 12d0 beq 0x7003abc2
+7003ab9c 062a cmp r2,#0x6
+7003ab9e 1dd0 beq 0x7003abdc
+7003aba0 072a cmp r2,#0x7
+7003aba2 27d0 beq 0x7003abf4
+7003aba4 34e0 b 0x7003ac10
+7003aba6 0129 cmp r1,#0x1
+7003aba8 06d0 beq 0x7003abb8
+7003abaa 0429 cmp r1,#0x4
+7003abac 04d0 beq 0x7003abb8
+7003abae 0629 cmp r1,#0x6
+7003abb0 04d0 beq 0x7003abbc
+7003abb2 0729 cmp r1,#0x7
+7003abb4 2bd0 beq 0x7003ac0e
+7003abb6 2be0 b 0x7003ac10
+7003abb8 1c46 mov r4,r3
+7003abba 29e0 b 0x7003ac10
+7003abbc 6ff00704 mvn r4,#0x7
+7003abc0 26e0 b 0x7003ac10
+7003abc2 5842 rsbs r0,r3
+7003abc4 00b2 sxth r0,r0
+7003abc6 11b3 cbz r1,0x7003ac0e
+7003abc8 0629 cmp r1,#0x6
+7003abca 02d0 beq 0x7003abd2
+7003abcc 0729 cmp r1,#0x7
+7003abce 02d0 beq 0x7003abd6
+7003abd0 1ee0 b 0x7003ac10
+7003abd2 0838 subs r0,#0x8
+7003abd4 00e0 b 0x7003abd8
+7003abd6 001f subs r0,r0,#0x4
+7003abd8 04b2 sxth r4,r0
+7003abda 19e0 b 0x7003ac10
+7003abdc 31b1 cbz r1,0x7003abec
+7003abde 0129 cmp r1,#0x1
+7003abe0 06d0 beq 0x7003abf0
+7003abe2 0429 cmp r1,#0x4
+7003abe4 04d0 beq 0x7003abf0
+7003abe6 0729 cmp r1,#0x7
+7003abe8 0cd0 beq 0x7003ac04
+7003abea 11e0 b 0x7003ac10
+7003abec 0824 movs r4,#0x8
+7003abee 0fe0 b 0x7003ac10
+7003abf0 0833 adds r3,#0x8
+7003abf2 0ae0 b 0x7003ac0a
+7003abf4 31b1 cbz r1,0x7003ac04
+7003abf6 0129 cmp r1,#0x1
+7003abf8 06d0 beq 0x7003ac08
+7003abfa 0429 cmp r1,#0x4
+7003abfc 04d0 beq 0x7003ac08
+7003abfe 0629 cmp r1,#0x6
+7003ac00 05d0 beq 0x7003ac0e
+7003ac02 05e0 b 0x7003ac10
+7003ac04 0424 movs r4,#0x4
+7003ac06 03e0 b 0x7003ac10
+7003ac08 1b1d adds r3,r3,#0x4
+7003ac0a 1cb2 sxth r4,r3
+7003ac0c 00e0 b 0x7003ac10
+7003ac0e 0446 mov r4,r0
+7003ac10 012f cmp r7,#0x1
+7003ac12 1cd1 bne 0x7003ac4e
+7003ac14 deb9 cbnz r6,0x7003ac4e
+7003ac16 012a cmp r2,#0x1
+7003ac18 06d0 beq 0x7003ac28
+7003ac1a 042a cmp r2,#0x4
+7003ac1c 04d0 beq 0x7003ac28
+7003ac1e 0129 cmp r1,#0x1
+7003ac20 0cd0 beq 0x7003ac3c
+7003ac22 0429 cmp r1,#0x4
+7003ac24 0ad0 beq 0x7003ac3c
+7003ac26 12e0 b 0x7003ac4e
+7003ac28 0129 cmp r1,#0x1
+7003ac2a 07d0 beq 0x7003ac3c
+7003ac2c 0429 cmp r1,#0x4
+7003ac2e 05d0 beq 0x7003ac3c
+7003ac30 1146 mov r1,r2
+7003ac32 2846 mov r0,r5
+7003ac34 00f0a4fa bl 0x7003b180
+7003ac38 2044 add r0,r4
+7003ac3a 07e0 b 0x7003ac4c
+7003ac3c 012a cmp r2,#0x1
+7003ac3e 06d0 beq 0x7003ac4e
+7003ac40 042a cmp r2,#0x4
+7003ac42 04d0 beq 0x7003ac4e
+7003ac44 2846 mov r0,r5
+7003ac46 00f09bfa bl 0x7003b180
+7003ac4a 201a subs r0,r4,r0
+7003ac4c 04b2 sxth r4,r0
+7003ac4e 2046 mov r0,r4
+7003ac50 bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+
+FUNCTION 7003ac54 FUN_7003ac54
+7003ac54 0148 ldr r0,[0x7003ac5c]
+7003ac56 90f8ef0e ldrb.w r0,[r0,#0xeef]
+7003ac5a 7047 bx lr
+
+FUNCTION 7003ac60 FUN_7003ac60
+7003ac60 10b5 push {r4,lr}
+7003ac62 d8b1 cbz r0,0x7003ac9c
+7003ac64 0128 cmp r0,#0x1
+7003ac66 1bd0 beq 0x7003aca0
+7003ac68 0328 cmp r0,#0x3
+7003ac6a 19d0 beq 0x7003aca0
+7003ac6c 0428 cmp r0,#0x4
+7003ac6e 17d0 beq 0x7003aca0
+7003ac70 0228 cmp r0,#0x2
+7003ac72 15d0 beq 0x7003aca0
+7003ac74 0528 cmp r0,#0x5
+7003ac76 13d0 beq 0x7003aca0
+7003ac78 0828 cmp r0,#0x8
+7003ac7a 11d0 beq 0x7003aca0
+7003ac7c 0928 cmp r0,#0x9
+7003ac7e 0fd0 beq 0x7003aca0
+7003ac80 0a28 cmp r0,#0xa
+7003ac82 0dd0 beq 0x7003aca0
+7003ac84 0628 cmp r0,#0x6
+7003ac86 0dd0 beq 0x7003aca4
+7003ac88 0728 cmp r0,#0x7
+7003ac8a 0bd0 beq 0x7003aca4
+7003ac8c 0e28 cmp r0,#0xe
+7003ac8e 09d0 beq 0x7003aca4
+7003ac90 0120 movs r0,#0x1
+7003ac92 41f22202 movw r2,#0x1022
+7003ac96 04a1 adr r1,[0x7003aca8]
+7003ac98 26f022fb bl 0x700612e0
+7003ac9c 0120 movs r0,#0x1
+7003ac9e 10bd pop {r4,pc}
+7003aca0 0220 movs r0,#0x2
+7003aca2 10bd pop {r4,pc}
+7003aca4 0420 movs r0,#0x4
+7003aca6 10bd pop {r4,pc}
+
+FUNCTION 7003acc0 FUN_7003acc0
+7003acc0 10b5 push {r4,lr}
+7003acc2 0c46 mov r4,r1
+7003acc4 01f018f9 bl 0x7003bef8
+7003acc8 46f67871 movw r1,#0x6f78
+7003accc 0844 add r0,r1
+7003acce 00eb4400 add.w r0,r0,r4, lsl #0x1
+7003acd2 c088 ldrh r0,[r0,#0x6]
+7003acd4 bde81040 pop.w {r4,lr}
+7003acd8 dff7acbe b.w 0x7001aa34
+
+FUNCTION 7003acdc FUN_7003acdc
+7003acdc 00b5 push {lr}
+7003acde 01f00bf9 bl 0x7003bef8
+7003ace2 8078 ldrb r0,[r0,#0x2]
+7003ace4 00bd pop {pc}
+
+FUNCTION 7003ace6 FUN_7003ace6
+7003ace6 00b5 push {lr}
+7003ace8 01f006f9 bl 0x7003bef8
+7003acec 0089 ldrh r0,[r0,#0x8]
+7003acee 00bd pop {pc}
+
+FUNCTION 7003acf0 FUN_7003acf0
+7003acf0 00b5 push {lr}
+7003acf2 01f02df8 bl 0x7003bd50
+7003acf6 90f89b01 ldrb.w r0,[r0,#0x19b]
+7003acfa 08b1 cbz r0,0x7003ad00
+7003acfc 0020 movs r0,#0x0
+7003acfe 00bd pop {pc}
+7003ad00 0120 movs r0,#0x1
+7003ad02 00bd pop {pc}
+
+FUNCTION 7003ad04 FUN_7003ad04
+7003ad04 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003ad08 0124 movs r4,#0x1
+7003ad0a 1e46 mov r6,r3
+7003ad0c 88b0 sub sp,#0x20
+7003ad0e 9046 mov r8,r2
+7003ad10 0d46 mov r5,r1
+7003ad12 0746 mov r7,r0
+7003ad14 fff720ff bl 0x7003ab58
+7003ad18 0128 cmp r0,#0x1
+7003ad1a 35d1 bne 0x7003ad88
+7003ad1c 022f cmp r7,#0x2
+7003ad1e 09d0 beq 0x7003ad34
+7003ad20 3146 mov r1,r6
+7003ad22 4046 mov r0,r8
+7003ad24 d4f7d6f8 bl 0x7000eed4
+7003ad28 90f9c224 ldrsb.w r2,[r0,#0x4c2]
+7003ad2c aa42 cmp r2,r5
+7003ad2e 09da bge 0x7003ad44
+7003ad30 0421 movs r1,#0x4
+7003ad32 17e0 b 0x7003ad64
+7003ad34 092d cmp r5,#0x9
+7003ad36 27d8 bhi 0x7003ad88
+7003ad38 042d cmp r5,#0x4
+7003ad3a 01d9 bls 0x7003ad40
+7003ad3c 0224 movs r4,#0x2
+7003ad3e 23e0 b 0x7003ad88
+7003ad40 0424 movs r4,#0x4
+7003ad42 21e0 b 0x7003ad88
+7003ad44 90f9c314 ldrsb.w r1,[r0,#0x4c3]
+7003ad48 a942 cmp r1,r5
+7003ad4a 02da bge 0x7003ad52
+7003ad4c 0521 movs r1,#0x5
+7003ad4e 0224 movs r4,#0x2
+7003ad50 08e0 b 0x7003ad64
+7003ad52 90f9c414 ldrsb.w r1,[r0,#0x4c4]
+7003ad56 a942 cmp r1,r5
+7003ad58 02da bge 0x7003ad60
+7003ad5a 0621 movs r1,#0x6
+7003ad5c 0424 movs r4,#0x4
+7003ad5e 01e0 b 0x7003ad64
+7003ad60 0721 movs r1,#0x7
+7003ad62 0624 movs r4,#0x6
+7003ad64 90f9c434 ldrsb.w r3,[r0,#0x4c4]
+7003ad68 90f9c304 ldrsb.w r0,[r0,#0x4c3]
+7003ad6c 0096 str r6,[sp,#0x0]
+7003ad6e cde90503 strd r0,r3,[sp,#0x14]
+7003ad72 cde90342 strd r4,r2,[sp,#0xc]
+7003ad76 cde90151 strd r5,r1,[sp,#0x4]
+7003ad7a 4346 mov r3,r8
+7003ad7c 44f2be00 movw r0,#0x40be
+7003ad80 0822 movs r2,#0x8
+7003ad82 1946 mov r1,r3
+7003ad84 c8f7fdf8 bl 0x70002f82
+7003ad88 08b0 add sp,#0x20
+7003ad8a 2046 mov r0,r4
+7003ad8c bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+
+FUNCTION 7003ad90 FUN_7003ad90
+7003ad90 2de9f047 push {r4,r5,r6,r7,r8,r9,r10,lr}
+7003ad94 0024 movs r4,#0x0
+7003ad96 1646 mov r6,r2
+7003ad98 0f46 mov r7,r1
+7003ad9a 8146 mov r9,r0
+7003ad9c 2546 mov r5,r4
+7003ad9e 4ff00c08 mov.w r8,#0xc
+7003ada2 00f0c7f8 bl 0x7003af34
+7003ada6 b9f1020f cmp.w r9,#0x2
+7003adaa 06d0 beq 0x7003adba
+7003adac b9f1040f cmp.w r9,#0x4
+7003adb0 21d0 beq 0x7003adf6
+7003adb2 b9f1080f cmp.w r9,#0x8
+7003adb6 2fd0 beq 0x7003ae18
+7003adb8 48e0 b 0x7003ae4c
+7003adba 052f cmp r7,#0x5
+7003adbc 04d0 beq 0x7003adc8
+7003adbe 062f cmp r7,#0x6
+7003adc0 05d0 beq 0x7003adce
+7003adc2 072f cmp r7,#0x7
+7003adc4 07d0 beq 0x7003add6
+7003adc6 08e0 b 0x7003adda
+7003adc8 042e cmp r6,#0x4
+7003adca 07d0 beq 0x7003addc
+7003adcc 05e0 b 0x7003adda
+7003adce 052e cmp r6,#0x5
+7003add0 03d1 bne 0x7003adda
+7003add2 0124 movs r4,#0x1
+7003add4 02e0 b 0x7003addc
+7003add6 052e cmp r6,#0x5
+7003add8 06d0 beq 0x7003ade8
+7003adda 0324 movs r4,#0x3
+7003addc 1d28 cmp r0,#0x1d
+7003adde 06d9 bls 0x7003adee
+7003ade0 2528 cmp r0,#0x25
+7003ade2 03d8 bhi 0x7003adec
+7003ade4 0125 movs r5,#0x1
+7003ade6 02e0 b 0x7003adee
+7003ade8 0224 movs r4,#0x2
+7003adea f7e7 b 0x7003addc
+7003adec 0225 movs r5,#0x2
+7003adee 1d4a ldr r2,[0x7003ae64]
+7003adf0 04eb4401 add.w r1,r4,r4, lsl #0x1
+7003adf4 0ee0 b 0x7003ae14
+7003adf6 052f cmp r7,#0x5
+7003adf8 01d1 bne 0x7003adfe
+7003adfa 042e cmp r6,#0x4
+7003adfc 00d0 beq 0x7003ae00
+7003adfe 0124 movs r4,#0x1
+7003ae00 1d28 cmp r0,#0x1d
+7003ae02 04d9 bls 0x7003ae0e
+7003ae04 2528 cmp r0,#0x25
+7003ae06 01d8 bhi 0x7003ae0c
+7003ae08 0125 movs r5,#0x1
+7003ae0a 00e0 b 0x7003ae0e
+7003ae0c 0225 movs r5,#0x2
+7003ae0e 164a ldr r2,[0x7003ae68]
+7003ae10 04eb4401 add.w r1,r4,r4, lsl #0x1
+7003ae14 1144 add r1,r2
+7003ae16 17e0 b 0x7003ae48
+7003ae18 052f cmp r7,#0x5
+7003ae1a 04d0 beq 0x7003ae26
+7003ae1c 062f cmp r7,#0x6
+7003ae1e 05d0 beq 0x7003ae2c
+7003ae20 072f cmp r7,#0x7
+7003ae22 07d0 beq 0x7003ae34
+7003ae24 08e0 b 0x7003ae38
+7003ae26 042e cmp r6,#0x4
+7003ae28 07d0 beq 0x7003ae3a
+7003ae2a 05e0 b 0x7003ae38
+7003ae2c 052e cmp r6,#0x5
+7003ae2e 03d1 bne 0x7003ae38
+7003ae30 0124 movs r4,#0x1
+7003ae32 02e0 b 0x7003ae3a
+7003ae34 052e cmp r6,#0x5
+7003ae36 13d0 beq 0x7003ae60
+7003ae38 0324 movs r4,#0x3
+7003ae3a 2328 cmp r0,#0x23
+7003ae3c 00d9 bls 0x7003ae40
+7003ae3e 0125 movs r5,#0x1
+7003ae40 0949 ldr r1,[0x7003ae68]
+7003ae42 891d adds r1,r1,#0x6
+7003ae44 01eb4401 add.w r1,r1,r4, lsl #0x1
+7003ae48 11f80580 ldrb.w r8,[r1,r5]
+7003ae4c 042e cmp r6,#0x4
+7003ae4e 04d2 bcs 0x7003ae5a
+7003ae50 0c28 cmp r0,#0xc
+7003ae52 00d8 bhi 0x7003ae56
+7003ae54 0c20 movs r0,#0xc
+7003ae56 00f0ff08 and r8,r0,#0xff
+7003ae5a 4046 mov r0,r8
+7003ae5c bde8f087 pop.w {r4,r5,r6,r7,r8,r9,r10,pc}
+7003ae60 0224 movs r4,#0x2
+7003ae62 eae7 b 0x7003ae3a
+
+FUNCTION 7003ae6c FUN_7003ae6c
+7003ae6c 00b5 push {lr}
+7003ae6e 00f097fa bl 0x7003b3a0
+7003ae72 90f82d01 ldrb.w r0,[r0,#0x12d]
+7003ae76 00bd pop {pc}
+
+FUNCTION 7003ae78 FUN_7003ae78
+7003ae78 0148 ldr r0,[0x7003ae80]
+7003ae7a 90f8f30e ldrb.w r0,[r0,#0xef3]
+7003ae7e 7047 bx lr
+
+FUNCTION 7003ae84 FUN_7003ae84
+7003ae84 c0ebc002 rsb r2,r0,r0, lsl #0x3
+7003ae88 c2eb8010 rsb r0,r2,r0, lsl #0x6
+7003ae8c 044a ldr r2,[0x7003aea0]
+7003ae8e 02eb0010 add.w r0,r2,r0, lsl #0x4
+7003ae92 c1ebc102 rsb r2,r1,r1, lsl #0x3
+7003ae96 c2eb8111 rsb r1,r2,r1, lsl #0x6
+7003ae9a 00eb8100 add.w r0,r0,r1, lsl #0x2
+7003ae9e 7047 bx lr
+
+FUNCTION 7003aea4 FUN_7003aea4
+7003aea4 054a ldr r2,[0x7003aebc]
+7003aea6 00ebc000 add.w r0,r0,r0, lsl #0x3
+7003aeaa 01eb4101 add.w r1,r1,r1, lsl #0x1
+7003aeae 02eb8000 add.w r0,r2,r0, lsl #0x2
+7003aeb2 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003aeb6 1238 subs r0,#0x12
+7003aeb8 7047 bx lr
+
+FUNCTION 7003aec0 FUN_7003aec0
+7003aec0 0249 ldr r1,[0x7003aecc]
+7003aec2 01eb8000 add.w r0,r1,r0, lsl #0x2
+7003aec6 1038 subs r0,#0x10
+7003aec8 7047 bx lr
+
+FUNCTION 7003aed0 FUN_7003aed0
+7003aed0 0a46 mov r2,r1
+7003aed2 00b5 push {lr}
+7003aed4 01f010f8 bl 0x7003bef8
+7003aed8 00ebc200 add.w r0,r0,r2, lsl #0x3
+7003aedc 48f22851 movw r1,#0x8528
+7003aee0 0844 add r0,r1
+7003aee2 00bd pop {pc}
+
+FUNCTION 7003af04 FUN_7003af04
+7003af04 40f67702 movw r2,#0x877
+7003af08 10fb02f0 smulbb r0,r0,r2
+7003af0c 044a ldr r2,[0x7003af20]
+7003af0e 02eb0010 add.w r0,r2,r0, lsl #0x4
+7003af12 0844 add r0,r1
+7003af14 00f5c040 add.w r0,r0,#0x6000
+7003af18 90f8980f ldrb.w r0,[r0,#0xf98]
+7003af1c 7047 bx lr
+
+FUNCTION 7003af24 FUN_7003af24
+7003af24 10b5 push {r4,lr}
+7003af26 01f0cbfe bl 0x7003ccc0
+7003af2a 90f88810 ldrb.w r1,[r0,#0x88]
+7003af2e a430 adds r0,#0xa4
+7003af30 085c ldrb r0,[r1,r0]
+7003af32 10bd pop {r4,pc}
+
+FUNCTION 7003af34 FUN_7003af34
+7003af34 0148 ldr r0,[0x7003af3c]
+7003af36 b0f8ea0e ldrh.w r0,[r0,#0xeea]
+7003af3a 7047 bx lr
+
+FUNCTION 7003af40 FUN_7003af40
+7003af40 10b5 push {r4,lr}
+7003af42 40f67704 movw r4,#0x877
+7003af46 10fb04f0 smulbb r0,r0,r4
+7003af4a 0b4c ldr r4,[0x7003af78]
+7003af4c 04eb0014 add.w r4,r4,r0, lsl #0x4
+7003af50 c3eb4310 rsb r0,r3,r3, lsl #0x5
+7003af54 c0eb0010 rsb r0,r0,r0, lsl #0x4
+7003af58 04ebc003 add.w r3,r4,r0, lsl #0x3
+7003af5c c1eb4110 rsb r0,r1,r1, lsl #0x5
+7003af60 c0eb0010 rsb r0,r0,r0, lsl #0x4
+7003af64 03eb8001 add.w r1,r3,r0, lsl #0x2
+7003af68 c2eb4210 rsb r0,r2,r2, lsl #0x5
+7003af6c c0eb0010 rsb r0,r0,r0, lsl #0x4
+7003af70 0844 add r0,r1
+7003af72 00f5b460 add.w r0,r0,#0x5a0
+7003af76 10bd pop {r4,pc}
+
+FUNCTION 7003af7c FUN_7003af7c
+7003af7c 40f67702 movw r2,#0x877
+7003af80 10fb02f0 smulbb r0,r0,r2
+7003af84 034a ldr r2,[0x7003af94]
+7003af86 02eb0010 add.w r0,r2,r0, lsl #0x4
+7003af8a 0844 add r0,r1
+7003af8c 00f58040 add.w r0,r0,#0x4000
+7003af90 007b ldrb r0,[r0,#0xc]
+7003af92 7047 bx lr
+
+FUNCTION 7003af98 FUN_7003af98
+7003af98 30b5 push {r4,r5,lr}
+7003af9a 0c46 mov r4,r1
+7003af9c 0546 mov r5,r0
+7003af9e fff7a7fe bl 0x7003acf0
+7003afa2 40f67701 movw r1,#0x877
+7003afa6 0128 cmp r0,#0x1
+7003afa8 15fb01f1 smulbb r1,r5,r1
+7003afac 0d4d ldr r5,[0x7003afe4]
+7003afae 05eb0115 add.w r5,r5,r1, lsl #0x4
+7003afb2 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003afb6 01ebc201 add.w r1,r1,r2, lsl #0x3
+7003afba 03eb4302 add.w r2,r3,r3, lsl #0x1
+7003afbe 02ebc302 add.w r2,r2,r3, lsl #0x3
+7003afc2 0cd0 beq 0x7003afde
+7003afc4 04eb4400 add.w r0,r4,r4, lsl #0x1
+7003afc8 00ebc400 add.w r0,r0,r4, lsl #0x3
+7003afcc 05eb0010 add.w r0,r5,r0, lsl #0x4
+7003afd0 00ebc100 add.w r0,r0,r1, lsl #0x3
+7003afd4 00eb4200 add.w r0,r0,r2, lsl #0x1
+7003afd8 00f53870 add.w r0,r0,#0x2e0
+7003afdc 30bd pop {r4,r5,pc}
+7003afde 05ebc100 add.w r0,r5,r1, lsl #0x3
+7003afe2 f7e7 b 0x7003afd4
+
+FUNCTION 7003afe8 FUN_7003afe8
+7003afe8 2de9f843 push {r3,r4,r5,r6,r7,r8,r9,lr}
+7003afec 1e46 mov r6,r3
+7003afee 9046 mov r8,r2
+7003aff0 0d46 mov r5,r1
+7003aff2 8146 mov r9,r0
+7003aff4 01f090fc bl 0x7003c918
+7003aff8 00f00107 and r7,r0,#0x1
+7003affc c0f34004 ubfx r4,r0,#0x1,#0x1
+7003b000 4846 mov r0,r9
+7003b002 d3f783fb bl 0x7000e70c
+7003b006 0028 cmp r0,#0x0
+7003b008 4846 mov r0,r9
+7003b00a 02d0 beq 0x7003b012
+7003b00c 00f0e0ff bl 0x7003bfd0
+7003b010 03e0 b 0x7003b01a
+7003b012 01f047fd bl 0x7003caa4
+7003b016 27b1 cbz r7,0x7003b022
+7003b018 4cb9 cbnz r4,0x7003b02e
+7003b01a 2844 add r0,r5
+7003b01c 90f91240 ldrsb.w r4,[r0,#0x12]
+7003b020 0de0 b 0x7003b03e
+7003b022 27b9 cbnz r7,0x7003b02e
+7003b024 1cb1 cbz r4,0x7003b02e
+7003b026 2844 add r0,r5
+7003b028 90f91440 ldrsb.w r4,[r0,#0x14]
+7003b02c 07e0 b 0x7003b03e
+7003b02e 2844 add r0,r5
+7003b030 90f91240 ldrsb.w r4,[r0,#0x12]
+7003b034 90f91400 ldrsb.w r0,[r0,#0x14]
+7003b038 8442 cmp r4,r0
+7003b03a 00db blt 0x7003b03e
+7003b03c 0446 mov r4,r0
+7003b03e 4846 mov r0,r9
+7003b040 d3f764fb bl 0x7000e70c
+7003b044 40b1 cbz r0,0x7003b058
+7003b046 0021 movs r1,#0x0
+7003b048 4846 mov r0,r9
+7003b04a faf791f9 bl 0x70035370
+7003b04e 18b1 cbz r0,0x7003b058
+7003b050 fff782fd bl 0x7003ab58
+7003b054 0128 cmp r0,#0x1
+7003b056 0bd0 beq 0x7003b070
+7003b058 2b46 mov r3,r5
+7003b05a 3246 mov r2,r6
+7003b05c 4146 mov r1,r8
+7003b05e 4846 mov r0,r9
+7003b060 01f062fe bl 0x7003cd28
+7003b064 00ebd070 add.w r0,r0,r0, lsr #0x1f
+7003b068 c4eb6000 rsb r0,r4,r0, asr #0x1
+7003b06c bde8f883 pop.w {r3,r4,r5,r6,r7,r8,r9,pc}
+7003b070 0023 movs r3,#0x0
+7003b072 3246 mov r2,r6
+7003b074 4146 mov r1,r8
+7003b076 4846 mov r0,r9
+7003b078 0095 str r5,[sp,#0x0]
+7003b07a 01f01bfd bl 0x7003cab4
+7003b07e f1e7 b 0x7003b064
+
+FUNCTION 7003b080 FUN_7003b080
+7003b080 2de9f74f push {r0,r1,r2,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003b084 9eb0 sub sp,#0x78
+7003b086 1546 mov r5,r2
+7003b088 1e98 ldr r0,[sp,#0x78]
+7003b08a 00f022f9 bl 0x7003b2d2
+7003b08e 8046 mov r8,r0
+7003b090 dde91e01 ldrd r0,r1,[sp,#0x78]
+7003b094 00f084f9 bl 0x7003b3a0
+7003b098 8146 mov r9,r0
+7003b09a 1e98 ldr r0,[sp,#0x78]
+7003b09c 00f02cff bl 0x7003bef8
+7003b0a0 47f6e431 movw r1,#0x7be4
+7003b0a4 4718 adds r7,r0,r1
+7003b0a6 1e98 ldr r0,[sp,#0x78]
+7003b0a8 d3f780f8 bl 0x7000e1ac
+7003b0ac 0026 movs r6,#0x0
+7003b0ae 90f807a0 ldrb.w r10,[r0,#0x7]
+7003b0b2 3821 movs r1,#0x38
+7003b0b4 3446 mov r4,r6
+7003b0b6 02a8 add r0,sp,#0x8
+7003b0b8 c7f70cfe bl 0x70002cd4
+7003b0bc 3821 movs r1,#0x38
+7003b0be 10a8 add r0,sp,#0x40
+7003b0c0 c7f708fe bl 0x70002cd4
+7003b0c4 99f80090 ldrb.w r9,[r9,#0x0]
+7003b0c8 5fea0a00 movs.w r0,r10
+7003b0cc b246 mov r10,r6
+7003b0ce 0fd0 beq 0x7003b0f0
+7003b0d0 3e7d ldrb r6,[r7,#0x14]
+7003b0d2 7c7d ldrb r4,[r7,#0x15]
+7003b0d4 ae70 strb r6,[r5,#0x2]
+7003b0d6 ec70 strb r4,[r5,#0x3]
+7003b0d8 0024 movs r4,#0x0
+7003b0da 85f800a0 strb.w r10,[r5,#0x0]
+7003b0de 0127 movs r7,#0x1
+7003b0e0 85f801a0 strb.w r10,[r5,#0x1]
+7003b0e4 1f98 ldr r0,[sp,#0x7c]
+7003b0e6 00eb4000 add.w r0,r0,r0, lsl #0x1
+7003b0ea 08eb8006 add.w r6,r8,r0, lsl #0x2
+7003b0ee 40e0 b 0x7003b172
+7003b0f0 0027 movs r7,#0x0
+7003b0f2 0df1080b add.w r11,sp,#0x8
+7003b0f6 1e98 ldr r0,[sp,#0x78]
+7003b0f8 3946 mov r1,r7
+7003b0fa d3f7cdf9 bl 0x7000e498
+7003b0fe d8b1 cbz r0,0x7003b138
+7003b100 0123 movs r3,#0x1
+7003b102 3946 mov r1,r7
+7003b104 cde900ab strd r10,r11,[sp,#0x0]
+7003b108 1e98 ldr r0,[sp,#0x78]
+7003b10a 1a46 mov r2,r3
+7003b10c 18f034fc bl 0x70053978
+7003b110 10a9 add r1,sp,#0x40
+7003b112 0420 movs r0,#0x4
+7003b114 0123 movs r3,#0x1
+7003b116 cde90001 strd r0,r1,[sp,#0x0]
+7003b11a 1e98 ldr r0,[sp,#0x78]
+7003b11c 1a46 mov r2,r3
+7003b11e 3946 mov r1,r7
+7003b120 18f02afc bl 0x70053978
+7003b124 9df83800 ldrb.w r0,[sp,#0x38]
+7003b128 b042 cmp r0,r6
+7003b12a 00d3 bcc 0x7003b12e
+7003b12c 0646 mov r6,r0
+7003b12e 9df87000 ldrb.w r0,[sp,#0x70]
+7003b132 a042 cmp r0,r4
+7003b134 00d3 bcc 0x7003b138
+7003b136 0446 mov r4,r0
+7003b138 7f1c adds r7,r7,#0x1
+7003b13a ffb2 uxtb r7,r7
+7003b13c 042f cmp r7,#0x4
+7003b13e dad3 bcc 0x7003b0f6
+7003b140 c8e7 b 0x7003b0d4
+7003b142 06eb8400 add.w r0,r6,r4, lsl #0x2
+7003b146 c08a ldrh r0,[r0,#0x16]
+7003b148 dff774fc bl 0x7001aa34
+7003b14c b9f1000f cmp.w r9,#0x0
+7003b150 01d0 beq 0x7003b156
+7003b152 38b1 cbz r0,0x7003b164
+7003b154 0be0 b 0x7003b16e
+7003b156 50b1 cbz r0,0x7003b16e
+7003b158 2878 ldrb r0,[r5,#0x0]
+7003b15a 07fa04f1 lsl.w r1,r7,r4
+7003b15e 0843 orrs r0,r1
+7003b160 2870 strb r0,[r5,#0x0]
+7003b162 04e0 b 0x7003b16e
+7003b164 6878 ldrb r0,[r5,#0x1]
+7003b166 07fa04f1 lsl.w r1,r7,r4
+7003b16a 0843 orrs r0,r1
+7003b16c 6870 strb r0,[r5,#0x1]
+7003b16e 641c adds r4,r4,#0x1
+7003b170 e4b2 uxtb r4,r4
+7003b172 98f80700 ldrb.w r0,[r8,#0x7]
+7003b176 a042 cmp r0,r4
+7003b178 e3d8 bhi 0x7003b142
+7003b17a 21b0 add sp,#0x84
+7003b17c bde8f08f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc}
+
+FUNCTION 7003b180 FUN_7003b180
+7003b180 2de9f34f push {r0,r1,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003b184 89b0 sub sp,#0x24
+7003b186 0c46 mov r4,r1
+7003b188 0027 movs r7,#0x0
+7003b18a 3d46 mov r5,r7
+7003b18c b946 mov r9,r7
+7003b18e 0998 ldr r0,[sp,#0x24]
+7003b190 d3f75dff bl 0x7000f04e
+7003b194 0021 movs r1,#0x0
+7003b196 8046 mov r8,r0
+7003b198 0998 ldr r0,[sp,#0x24]
+7003b19a d3f715f9 bl 0x7000e3c8
+7003b19e 0646 mov r6,r0
+7003b1a0 0998 ldr r0,[sp,#0x24]
+7003b1a2 d3f7b3fa bl 0x7000e70c
+7003b1a6 49f6012a movw r10,#0x9a01
+7003b1aa 49f2814b movw r11,#0x9481
+7003b1ae 98b1 cbz r0,0x7003b1d8
+7003b1b0 0998 ldr r0,[sp,#0x24]
+7003b1b2 0021 movs r1,#0x0
+7003b1b4 2246 mov r2,r4
+7003b1b6 d2f7f3fd bl 0x7000dda0
+7003b1ba 0746 mov r7,r0
+7003b1bc d2f788fd bl 0x7000dcd0
+7003b1c0 032f cmp r7,#0x3
+7003b1c2 0646 mov r6,r0
+7003b1c4 4fd3 bcc 0x7003b266
+7003b1c6 5e45 cmp r6,r11
+7003b1c8 01d1 bne 0x7003b1ce
+7003b1ca 1ffa88f1 uxth.w r1,r8
+7003b1ce 012c cmp r4,#0x1
+7003b1d0 31d0 beq 0x7003b236
+7003b1d2 042c cmp r4,#0x4
+7003b1d4 2ed0 beq 0x7003b234
+7003b1d6 2ee0 b 0x7003b236
+7003b1d8 0998 ldr r0,[sp,#0x24]
+7003b1da 02f063fb bl 0x7003d8a4
+7003b1de 0128 cmp r0,#0x1
+7003b1e0 8146 mov r9,r0
+7003b1e2 40d1 bne 0x7003b266
+7003b1e4 0025 movs r5,#0x0
+7003b1e6 0998 ldr r0,[sp,#0x24]
+7003b1e8 2946 mov r1,r5
+7003b1ea d3f755f9 bl 0x7000e498
+7003b1ee 0228 cmp r0,#0x2
+7003b1f0 10d0 beq 0x7003b214
+7003b1f2 6d1c adds r5,r5,#0x1
+7003b1f4 edb2 uxtb r5,r5
+7003b1f6 042d cmp r5,#0x4
+7003b1f8 f5d3 bcc 0x7003b1e6
+7003b1fa 032f cmp r7,#0x3
+7003b1fc 16d3 bcc 0x7003b22c
+7003b1fe 1ffa88f1 uxth.w r1,r8
+7003b202 5145 cmp r1,r10
+7003b204 00d1 bne 0x7003b208
+7003b206 b1b2 uxth r1,r6
+7003b208 012c cmp r4,#0x1
+7003b20a 01d0 beq 0x7003b210
+7003b20c 042c cmp r4,#0x4
+7003b20e 11d0 beq 0x7003b234
+7003b210 0025 movs r5,#0x0
+7003b212 10e0 b 0x7003b236
+7003b214 0998 ldr r0,[sp,#0x24]
+7003b216 2246 mov r2,r4
+7003b218 2946 mov r1,r5
+7003b21a d2f7c1fd bl 0x7000dda0
+7003b21e 0746 mov r7,r0
+7003b220 0998 ldr r0,[sp,#0x24]
+7003b222 2946 mov r1,r5
+7003b224 d3f7d0f8 bl 0x7000e3c8
+7003b228 0646 mov r6,r0
+7003b22a e6e7 b 0x7003b1fa
+7003b22c 0020 movs r0,#0x0
+7003b22e 0bb0 add sp,#0x2c
+7003b230 bde8f08f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc}
+7003b234 0425 movs r5,#0x4
+7003b236 0998 ldr r0,[sp,#0x24]
+7003b238 d3f768fa bl 0x7000e70c
+7003b23c 0346 mov r3,r0
+7003b23e 0795 str r5,[sp,#0x1c]
+7003b240 b0b2 uxth r0,r6
+7003b242 cde90547 strd r4,r7,[sp,#0x14]
+7003b246 1ffa88f4 uxth.w r4,r8
+7003b24a 0094 str r4,[sp,#0x0]
+7003b24c 4fea1842 lsr.w r2,r8,#0x10
+7003b250 cde90120 strd r2,r0,[sp,#0x4]
+7003b254 310c lsrs r1,r6,#0x10
+7003b256 44f2cb00 movw r0,#0x40cb
+7003b25a cde90319 strd r1,r9,[sp,#0xc]
+7003b25e 0999 ldr r1,[sp,#0x24]
+7003b260 0922 movs r2,#0x9
+7003b262 c7f78efe bl 0x70002f82
+7003b266 2846 mov r0,r5
+7003b268 e1e7 b 0x7003b22e
+
+FUNCTION 7003b26c FUN_7003b26c
+7003b26c 1149 ldr r1,[0x7003b2b4]
+7003b26e 10b5 push {r4,lr}
+7003b270 0024 movs r4,#0x0
+7003b272 0a68 ldr r2,[r1,#0x0]
+7003b274 8242 cmp r2,r0
+7003b276 14d8 bhi 0x7003b2a2
+7003b278 4a68 ldr r2,[r1,#0x4]
+7003b27a 8242 cmp r2,r0
+7003b27c 01d9 bls 0x7003b282
+7003b27e 0124 movs r4,#0x1
+7003b280 0fe0 b 0x7003b2a2
+7003b282 8a68 ldr r2,[r1,#0x8]
+7003b284 8242 cmp r2,r0
+7003b286 01d9 bls 0x7003b28c
+7003b288 0224 movs r4,#0x2
+7003b28a 0ae0 b 0x7003b2a2
+7003b28c ca68 ldr r2,[r1,#0xc]
+7003b28e 8242 cmp r2,r0
+7003b290 01d9 bls 0x7003b296
+7003b292 0324 movs r4,#0x3
+7003b294 05e0 b 0x7003b2a2
+7003b296 0969 ldr r1,[r1,#0x10]
+7003b298 8142 cmp r1,r0
+7003b29a 01d9 bls 0x7003b2a0
+7003b29c 0424 movs r4,#0x4
+7003b29e 00e0 b 0x7003b2a2
+7003b2a0 0524 movs r4,#0x5
+7003b2a2 0246 mov r2,r0
+7003b2a4 0221 movs r1,#0x2
+7003b2a6 2346 mov r3,r4
+7003b2a8 44f2ea00 movw r0,#0x40ea
+7003b2ac c7f776fe bl 0x70002f9c
+7003b2b0 2046 mov r0,r4
+7003b2b2 10bd pop {r4,pc}
+
+FUNCTION 7003b2b8 FUN_7003b2b8
+7003b2b8 00b5 push {lr}
+7003b2ba 00f01dfe bl 0x7003bef8
+7003b2be 48f23851 movw r1,#0x8538
+7003b2c2 0844 add r0,r1
+7003b2c4 00bd pop {pc}
+
+FUNCTION 7003b2c6 FUN_7003b2c6
+7003b2c6 00b5 push {lr}
+7003b2c8 00f016fe bl 0x7003bef8
+7003b2cc 00f52070 add.w r0,r0,#0x280
+7003b2d0 00bd pop {pc}
+
+FUNCTION 7003b2d2 FUN_7003b2d2
+7003b2d2 00b5 push {lr}
+7003b2d4 00f010fe bl 0x7003bef8
+7003b2d8 00f29620 addw r0,r0,#0x296
+7003b2dc 00bd pop {pc}
+
+FUNCTION 7003b2de FUN_7003b2de
+7003b2de f8b5 push {r3,r4,r5,r6,r7,lr}
+7003b2e0 1d46 mov r5,r3
+7003b2e2 1446 mov r4,r2
+7003b2e4 0646 mov r6,r0
+7003b2e6 0846 mov r0,r1
+7003b2e8 dff7a4fb bl 0x7001aa34
+7003b2ec 0246 mov r2,r0
+7003b2ee 2b46 mov r3,r5
+7003b2f0 0020 movs r0,#0x0
+7003b2f2 0090 str r0,[sp,#0x0]
+7003b2f4 0121 movs r1,#0x1
+7003b2f6 3046 mov r0,r6
+7003b2f8 0df07cff bl 0x700491f4
+7003b2fc 8442 cmp r4,r0
+7003b2fe 00d2 bcs 0x7003b302
+7003b300 2046 mov r0,r4
+7003b302 f8bd pop {r3,r4,r5,r6,r7,pc}
+
+FUNCTION 7003b304 FUN_7003b304
+7003b304 044a ldr r2,[0x7003b318]
+7003b306 21b1 cbz r1,0x7003b312
+7003b308 02eb4000 add.w r0,r2,r0, lsl #0x1
+7003b30c b0f8ec00 ldrh.w r0,[r0,#0xec]
+7003b310 7047 bx lr
+7003b312 b2f8ea00 ldrh.w r0,[r2,#0xea]
+7003b316 7047 bx lr
+
+FUNCTION 7003b32c FUN_7003b32c
+7003b32c 0148 ldr r0,[0x7003b334]
+7003b32e 90f8150a ldrb.w r0,[r0,#0xa15]
+7003b332 7047 bx lr
+
+FUNCTION 7003b338 FUN_7003b338
+7003b338 0048 ldr r0,[0x7003b33c]
+7003b33a 7047 bx lr
+
+FUNCTION 7003b340 FUN_7003b340
+7003b340 70b5 push {r4,r5,r6,lr}
+7003b342 0025 movs r5,#0x0
+7003b344 0646 mov r6,r0
+7003b346 2c46 mov r4,r5
+7003b348 3046 mov r0,r6
+7003b34a 2146 mov r1,r4
+7003b34c d3f7a4f8 bl 0x7000e498
+7003b350 08b1 cbz r0,0x7003b356
+7003b352 2546 mov r5,r4
+7003b354 03e0 b 0x7003b35e
+7003b356 641c adds r4,r4,#0x1
+7003b358 e4b2 uxtb r4,r4
+7003b35a 042c cmp r4,#0x4
+7003b35c f4d3 bcc 0x7003b348
+7003b35e 2846 mov r0,r5
+7003b360 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003b362 FUN_7003b362
+7003b362 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003b366 0025 movs r5,#0x0
+7003b368 0646 mov r6,r0
+7003b36a 0f46 mov r7,r1
+7003b36c 2c46 mov r4,r5
+7003b36e 2246 mov r2,r4
+7003b370 3046 mov r0,r6
+7003b372 3946 mov r1,r7
+7003b374 c7f74afb bl 0x70002a0c
+7003b378 c043 mvns r0,r0
+7003b37a c007 lsls r0,r0,#0x1f
+7003b37c 06d0 beq 0x7003b38c
+7003b37e 641c adds r4,r4,#0x1
+7003b380 e4b2 uxtb r4,r4
+7003b382 402c cmp r4,#0x40
+7003b384 f3d3 bcc 0x7003b36e
+7003b386 2846 mov r0,r5
+7003b388 bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+7003b38c 2546 mov r5,r4
+7003b38e fae7 b 0x7003b386
+
+FUNCTION 7003b3a0 FUN_7003b3a0
+7003b3a0 0a46 mov r2,r1
+7003b3a2 00b5 push {lr}
+7003b3a4 00f0a8fd bl 0x7003bef8
+7003b3a8 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003b3ac 01eb0211 add.w r1,r1,r2, lsl #0x4
+7003b3b0 00eb0110 add.w r0,r0,r1, lsl #0x4
+7003b3b4 2030 adds r0,#0x20
+7003b3b6 00bd pop {pc}
+
+FUNCTION 7003b3b8 FUN_7003b3b8
+7003b3b8 00b5 push {lr}
+7003b3ba 00f09dfd bl 0x7003bef8
+7003b3be 00f50040 add.w r0,r0,#0x8000
+7003b3c2 90f85906 ldrb.w r0,[r0,#0x659]
+7003b3c6 00bd pop {pc}
+
+FUNCTION 7003b3c8 FUN_7003b3c8
+7003b3c8 00b5 push {lr}
+7003b3ca 00f095fd bl 0x7003bef8
+7003b3ce 00f50040 add.w r0,r0,#0x8000
+7003b3d2 90f85706 ldrb.w r0,[r0,#0x657]
+7003b3d6 00bd pop {pc}
+
+FUNCTION 7003b3d8 FUN_7003b3d8
+7003b3d8 00b5 push {lr}
+7003b3da 00f08dfd bl 0x7003bef8
+7003b3de 48f25661 movw r1,#0x8656
+7003b3e2 0844 add r0,r1
+7003b3e4 00bd pop {pc}
+
+FUNCTION 7003b3e6 FUN_7003b3e6
+7003b3e6 00b5 push {lr}
+7003b3e8 00f086fd bl 0x7003bef8
+7003b3ec 00f50040 add.w r0,r0,#0x8000
+7003b3f0 90f85806 ldrb.w r0,[r0,#0x658]
+7003b3f4 00bd pop {pc}
+
+FUNCTION 7003b3f6 FUN_7003b3f6
+7003b3f6 00b5 push {lr}
+7003b3f8 00f07efd bl 0x7003bef8
+7003b3fc 00f50040 add.w r0,r0,#0x8000
+7003b400 90f85606 ldrb.w r0,[r0,#0x656]
+7003b404 00bd pop {pc}
+
+FUNCTION 7003b406 FUN_7003b406
+7003b406 0a46 mov r2,r1
+7003b408 00b5 push {lr}
+7003b40a 00f075fd bl 0x7003bef8
+7003b40e 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003b412 01eb0211 add.w r1,r1,r2, lsl #0x4
+7003b416 00eb0110 add.w r0,r0,r1, lsl #0x4
+7003b41a 90f82a00 ldrb.w r0,[r0,#0x2a]
+7003b41e 00bd pop {pc}
+
+FUNCTION 7003b420 FUN_7003b420
+7003b420 0a46 mov r2,r1
+7003b422 00b5 push {lr}
+7003b424 00f068fd bl 0x7003bef8
+7003b428 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003b42c 01eb0211 add.w r1,r1,r2, lsl #0x4
+7003b430 00eb0110 add.w r0,r0,r1, lsl #0x4
+7003b434 d0f82200 ldr.w r0,[r0,#0x22]
+7003b438 00bd pop {pc}
+
+FUNCTION 7003b43a FUN_7003b43a
+7003b43a 00b5 push {lr}
+7003b43c 00f05cfd bl 0x7003bef8
+7003b440 48f24c41 movw r1,#0x844c
+7003b444 0844 add r0,r1
+7003b446 00bd pop {pc}
+
+FUNCTION 7003b448 FUN_7003b448
+7003b448 10b5 push {r4,lr}
+7003b44a 00f055fd bl 0x7003bef8
+7003b44e 00f5e040 add.w r0,r0,#0x7000
+7003b452 90f8fc0f ldrb.w r0,[r0,#0xffc]
+7003b456 10bd pop {r4,pc}
+
+FUNCTION 7003b458 FUN_7003b458
+7003b458 0148 ldr r0,[0x7003b460]
+7003b45a 90f8f00e ldrb.w r0,[r0,#0xef0]
+7003b45e 7047 bx lr
+
+FUNCTION 7003b464 FUN_7003b464
+7003b464 0148 ldr r0,[0x7003b46c]
+7003b466 90f8f00e ldrb.w r0,[r0,#0xef0]
+7003b46a 7047 bx lr
+
+FUNCTION 7003b470 FUN_7003b470
+7003b470 0349 ldr r1,[0x7003b480]
+7003b472 c0ebc000 rsb r0,r0,r0, lsl #0x3
+7003b476 01ebc000 add.w r0,r1,r0, lsl #0x3
+7003b47a e038 subs r0,#0xe0
+7003b47c 7047 bx lr
+
+FUNCTION 7003b484 FUN_7003b484
+7003b484 0129 cmp r1,#0x1
+7003b486 01d0 beq 0x7003b48c
+7003b488 0121 movs r1,#0x1
+7003b48a 00e0 b 0x7003b48e
+7003b48c 0021 movs r1,#0x0
+7003b48e 021f subs r2,r0,#0x4
+7003b490 042a cmp r2,#0x4
+7003b492 00d3 bcc 0x7003b496
+7003b494 0420 movs r0,#0x4
+7003b496 034a ldr r2,[0x7003b4a4]
+7003b498 02eb8101 add.w r1,r2,r1, lsl #0x2
+7003b49c 0844 add r0,r1
+7003b49e 10f8040c ldrb.w r0,[r0,#-0x4]
+7003b4a2 7047 bx lr
+
+FUNCTION 7003b4ac FUN_7003b4ac
+7003b4ac 10b5 push {r4,lr}
+7003b4ae 0446 mov r4,r0
+7003b4b0 d8f7bef9 bl 0x70013830
+7003b4b4 0021 movs r1,#0x0
+7003b4b6 0246 mov r2,r0
+7003b4b8 2046 mov r0,r4
+7003b4ba 08f0a1fa bl 0x70043a00
+7003b4be 0068 ldr r0,[r0,#0x0]
+7003b4c0 c0f3c540 ubfx r0,r0,#0x13,#0x6
+7003b4c4 08f002f8 bl 0x700434cc
+7003b4c8 0146 mov r1,r0
+7003b4ca 0348 ldr r0,[0x7003b4d8]
+7003b4cc 4078 ldrb r0,[r0,#0x1]
+7003b4ce 0028 cmp r0,#0x0
+7003b4d0 00d1 bne 0x7003b4d4
+7003b4d2 0846 mov r0,r1
+7003b4d4 10bd pop {r4,pc}
+
+FUNCTION 7003b4fe FUN_7003b4fe
+7003b4fe 70b5 push {r4,r5,r6,lr}
+7003b500 0424 movs r4,#0x4
+7003b502 0546 mov r5,r0
+7003b504 0846 mov r0,r1
+7003b506 02f0ecf9 bl 0x7003d8e2
+7003b50a 0228 cmp r0,#0x2
+7003b50c 04d0 beq 0x7003b518
+7003b50e 0428 cmp r0,#0x4
+7003b510 10d0 beq 0x7003b534
+7003b512 0828 cmp r0,#0x8
+7003b514 0ed0 beq 0x7003b534
+7003b516 0be0 b 0x7003b530
+7003b518 022d cmp r5,#0x2
+7003b51a 09d0 beq 0x7003b530
+7003b51c 032d cmp r5,#0x3
+7003b51e 0bd0 beq 0x7003b538
+7003b520 042d cmp r5,#0x4
+7003b522 04d0 beq 0x7003b52e
+7003b524 052d cmp r5,#0x5
+7003b526 02d0 beq 0x7003b52e
+7003b528 02e0 b 0x7003b530
+7003b52a 032d cmp r5,#0x3
+7003b52c f8d1 bne 0x7003b520
+7003b52e 0024 movs r4,#0x0
+7003b530 2046 mov r0,r4
+7003b532 70bd pop {r4,r5,r6,pc}
+7003b534 022d cmp r5,#0x2
+7003b536 f8d1 bne 0x7003b52a
+7003b538 0224 movs r4,#0x2
+7003b53a f9e7 b 0x7003b530
+
+FUNCTION 7003b53c FUN_7003b53c
+7003b53c 10b5 push {r4,lr}
+7003b53e 0424 movs r4,#0x4
+7003b540 02f0cff9 bl 0x7003d8e2
+7003b544 0228 cmp r0,#0x2
+7003b546 04d0 beq 0x7003b552
+7003b548 0428 cmp r0,#0x4
+7003b54a 01d0 beq 0x7003b550
+7003b54c 0828 cmp r0,#0x8
+7003b54e 00d1 bne 0x7003b552
+7003b550 0224 movs r4,#0x2
+7003b552 2046 mov r0,r4
+7003b554 10bd pop {r4,pc}
+
+FUNCTION 7003b556 FUN_7003b556
+7003b556 70b5 push {r4,r5,r6,lr}
+7003b558 0024 movs r4,#0x0
+7003b55a 0646 mov r6,r0
+7003b55c 2546 mov r5,r4
+7003b55e 3046 mov r0,r6
+7003b560 2946 mov r1,r5
+7003b562 d2f799ff bl 0x7000e498
+7003b566 0228 cmp r0,#0x2
+7003b568 0cd1 bne 0x7003b584
+7003b56a d8f761f9 bl 0x70013830
+7003b56e 0246 mov r2,r0
+7003b570 2946 mov r1,r5
+7003b572 3046 mov r0,r6
+7003b574 08f078fa bl 0x70043a68
+7003b578 c068 ldr r0,[r0,#0xc]
+7003b57a c0f30530 ubfx r0,r0,#0xc,#0x6
+7003b57e a042 cmp r0,r4
+7003b580 00d8 bhi 0x7003b584
+7003b582 0446 mov r4,r0
+7003b584 6d1c adds r5,r5,#0x1
+7003b586 edb2 uxtb r5,r5
+7003b588 042d cmp r5,#0x4
+7003b58a e8d3 bcc 0x7003b55e
+7003b58c 4cb9 cbnz r4,0x7003b5a2
+7003b58e d8f74ff9 bl 0x70013830
+7003b592 0021 movs r1,#0x0
+7003b594 0246 mov r2,r0
+7003b596 3046 mov r0,r6
+7003b598 08f066fa bl 0x70043a68
+7003b59c c068 ldr r0,[r0,#0xc]
+7003b59e c0f30534 ubfx r4,r0,#0xc,#0x6
+7003b5a2 2046 mov r0,r4
+7003b5a4 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003b5a6 FUN_7003b5a6
+7003b5a6 70b5 push {r4,r5,r6,lr}
+7003b5a8 0024 movs r4,#0x0
+7003b5aa 0646 mov r6,r0
+7003b5ac 2546 mov r5,r4
+7003b5ae 3046 mov r0,r6
+7003b5b0 2946 mov r1,r5
+7003b5b2 d2f771ff bl 0x7000e498
+7003b5b6 0228 cmp r0,#0x2
+7003b5b8 0cd1 bne 0x7003b5d4
+7003b5ba d8f739f9 bl 0x70013830
+7003b5be 0246 mov r2,r0
+7003b5c0 2946 mov r1,r5
+7003b5c2 3046 mov r0,r6
+7003b5c4 08f050fa bl 0x70043a68
+7003b5c8 8089 ldrh r0,[r0,#0xc]
+7003b5ca c0f38510 ubfx r0,r0,#0x6,#0x6
+7003b5ce a042 cmp r0,r4
+7003b5d0 00d3 bcc 0x7003b5d4
+7003b5d2 0446 mov r4,r0
+7003b5d4 6d1c adds r5,r5,#0x1
+7003b5d6 edb2 uxtb r5,r5
+7003b5d8 042d cmp r5,#0x4
+7003b5da e8d3 bcc 0x7003b5ae
+7003b5dc 4cb9 cbnz r4,0x7003b5f2
+7003b5de d8f727f9 bl 0x70013830
+7003b5e2 0021 movs r1,#0x0
+7003b5e4 0246 mov r2,r0
+7003b5e6 3046 mov r0,r6
+7003b5e8 08f03efa bl 0x70043a68
+7003b5ec 8089 ldrh r0,[r0,#0xc]
+7003b5ee c0f38514 ubfx r4,r0,#0x6,#0x6
+7003b5f2 2046 mov r0,r4
+7003b5f4 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003b5f6 FUN_7003b5f6
+7003b5f6 70b5 push {r4,r5,r6,lr}
+7003b5f8 0024 movs r4,#0x0
+7003b5fa 0646 mov r6,r0
+7003b5fc 2546 mov r5,r4
+7003b5fe 3046 mov r0,r6
+7003b600 2946 mov r1,r5
+7003b602 d2f749ff bl 0x7000e498
+7003b606 0228 cmp r0,#0x2
+7003b608 0cd1 bne 0x7003b624
+7003b60a d8f711f9 bl 0x70013830
+7003b60e 0246 mov r2,r0
+7003b610 2946 mov r1,r5
+7003b612 3046 mov r0,r6
+7003b614 08f028fa bl 0x70043a68
+7003b618 007b ldrb r0,[r0,#0xc]
+7003b61a 00f03f00 and r0,r0,#0x3f
+7003b61e a042 cmp r0,r4
+7003b620 00d3 bcc 0x7003b624
+7003b622 0446 mov r4,r0
+7003b624 6d1c adds r5,r5,#0x1
+7003b626 edb2 uxtb r5,r5
+7003b628 042d cmp r5,#0x4
+7003b62a e8d3 bcc 0x7003b5fe
+7003b62c 4cb9 cbnz r4,0x7003b642
+7003b62e d8f7fff8 bl 0x70013830
+7003b632 0021 movs r1,#0x0
+7003b634 0246 mov r2,r0
+7003b636 3046 mov r0,r6
+7003b638 08f016fa bl 0x70043a68
+7003b63c 007b ldrb r0,[r0,#0xc]
+7003b63e 00f03f04 and r4,r0,#0x3f
+7003b642 2046 mov r0,r4
+7003b644 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003b646 FUN_7003b646
+7003b646 2de9f74f push {r0,r1,r2,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003b64a 0025 movs r5,#0x0
+7003b64c 0e46 mov r6,r1
+7003b64e a2b0 sub sp,#0x88
+7003b650 0446 mov r4,r0
+7003b652 4ff48477 mov.w r7,#0x108
+7003b656 04eb8500 add.w r0,r4,r5, lsl #0x2
+7003b65a 0322 movs r2,#0x3
+7003b65c 0021 movs r1,#0x0
+7003b65e d0f82404 ldr.w r0,[r0,#0x424]
+7003b662 c7f75dfe bl 0x70003320
+7003b666 a0f58260 sub.w r0,r0,#0x410
+7003b66a 00b2 sxth r0,r0
+7003b66c 001d adds r0,r0,#0x4
+7003b66e 04eb4501 add.w r1,r4,r5, lsl #0x1
+7003b672 6d1c adds r5,r5,#0x1
+7003b674 adb2 uxth r5,r5
+7003b676 c010 asrs r0,r0,#0x3
+7003b678 a1f84a08 strh.w r0,[r1,#0x84a]
+7003b67c bd42 cmp r5,r7
+7003b67e ead9 bls 0x7003b656
+7003b680 f007 lsls r0,r6,#0x1f
+7003b682 4ff00005 mov.w r5,#0x0
+7003b686 4ff4fa69 mov.w r9,#0x7d0
+7003b68a 4ff00107 mov.w r7,#0x1
+7003b68e 4ff01908 mov.w r8,#0x19
+7003b692 41f2091a movw r10,#0x1109
+7003b696 7dd0 beq 0x7003b794
+7003b698 0df1640b add.w r11,sp,#0x64
+7003b69c b4f97a38 ldrsh.w r3,[r4,#0x87a]
+7003b6a0 b4f97828 ldrsh.w r2,[r4,#0x878]
+7003b6a4 b4f97618 ldrsh.w r1,[r4,#0x876]
+7003b6a8 b4f97408 ldrsh.w r0,[r4,#0x874]
+7003b6ac 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b6b0 0df1540b add.w r11,sp,#0x54
+7003b6b4 b4f97238 ldrsh.w r3,[r4,#0x872]
+7003b6b8 b4f97028 ldrsh.w r2,[r4,#0x870]
+7003b6bc b4f96e18 ldrsh.w r1,[r4,#0x86e]
+7003b6c0 b4f96c08 ldrsh.w r0,[r4,#0x86c]
+7003b6c4 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b6c8 0df1440b add.w r11,sp,#0x44
+7003b6cc b4f96a38 ldrsh.w r3,[r4,#0x86a]
+7003b6d0 b4f96828 ldrsh.w r2,[r4,#0x868]
+7003b6d4 b4f96618 ldrsh.w r1,[r4,#0x866]
+7003b6d8 b4f96408 ldrsh.w r0,[r4,#0x864]
+7003b6dc 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b6e0 0df1340b add.w r11,sp,#0x34
+7003b6e4 b4f96238 ldrsh.w r3,[r4,#0x862]
+7003b6e8 b4f96028 ldrsh.w r2,[r4,#0x860]
+7003b6ec b4f95e18 ldrsh.w r1,[r4,#0x85e]
+7003b6f0 b4f95c08 ldrsh.w r0,[r4,#0x85c]
+7003b6f4 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b6f8 0df1240b add.w r11,sp,#0x24
+7003b6fc b4f95a38 ldrsh.w r3,[r4,#0x85a]
+7003b700 b4f95828 ldrsh.w r2,[r4,#0x858]
+7003b704 b4f95618 ldrsh.w r1,[r4,#0x856]
+7003b708 b4f95408 ldrsh.w r0,[r4,#0x854]
+7003b70c 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b710 0df1140b add.w r11,sp,#0x14
+7003b714 b4f95238 ldrsh.w r3,[r4,#0x852]
+7003b718 b4f95028 ldrsh.w r2,[r4,#0x850]
+7003b71c b4f94e18 ldrsh.w r1,[r4,#0x84e]
+7003b720 b4f94c08 ldrsh.w r0,[r4,#0x84c]
+7003b724 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b728 b4f94a18 ldrsh.w r1,[r4,#0x84a]
+7003b72c 1e22 movs r2,#0x1e
+7003b72e cdf80090 str.w r9,[sp,#0x0]
+7003b732 4ff41663 mov.w r3,#0x960
+7003b736 04f64a04 addw r4,r4,#0x84a
+7003b73a 5046 mov r0,r10
+7003b73c cde90371 strd r7,r1,[sp,#0xc]
+7003b740 cde90158 strd r5,r8,[sp,#0x4]
+7003b744 2499 ldr r1,[sp,#0x90]
+7003b746 c7f71cfc bl 0x70002f82
+7003b74a 1a95 str r5,[sp,#0x68]
+7003b74c 0df1340b add.w r11,sp,#0x34
+7003b750 1b95 str r5,[sp,#0x6c]
+7003b752 1c95 str r5,[sp,#0x70]
+7003b754 1995 str r5,[sp,#0x64]
+7003b756 1595 str r5,[sp,#0x54]
+7003b758 1695 str r5,[sp,#0x58]
+7003b75a 1795 str r5,[sp,#0x5c]
+7003b75c 1895 str r5,[sp,#0x60]
+7003b75e b4f95000 ldrsh.w r0,[r4,#0x50]
+7003b762 b4f94e10 ldrsh.w r1,[r4,#0x4e]
+7003b766 b4f94c20 ldrsh.w r2,[r4,#0x4c]
+7003b76a 1495 str r5,[sp,#0x50]
+7003b76c cde91210 strd r1,r0,[sp,#0x48]
+7003b770 1192 str r2,[sp,#0x44]
+7003b772 b4f94a30 ldrsh.w r3,[r4,#0x4a]
+7003b776 b4f94820 ldrsh.w r2,[r4,#0x48]
+7003b77a b4f94610 ldrsh.w r1,[r4,#0x46]
+7003b77e b4f94400 ldrsh.w r0,[r4,#0x44]
+7003b782 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b786 b4f94230 ldrsh.w r3,[r4,#0x42]
+7003b78a b4f94020 ldrsh.w r2,[r4,#0x40]
+7003b78e b4f93e10 ldrsh.w r1,[r4,#0x3e]
+7003b792 00e0 b 0x7003b796
+7003b794 23e0 b 0x7003b7de
+7003b796 0df1240b add.w r11,sp,#0x24
+7003b79a b4f93c00 ldrsh.w r0,[r4,#0x3c]
+7003b79e 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b7a2 0df1140b add.w r11,sp,#0x14
+7003b7a6 b4f93a30 ldrsh.w r3,[r4,#0x3a]
+7003b7aa b4f93820 ldrsh.w r2,[r4,#0x38]
+7003b7ae b4f93610 ldrsh.w r1,[r4,#0x36]
+7003b7b2 b4f93400 ldrsh.w r0,[r4,#0x34]
+7003b7b6 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b7ba b4f93200 ldrsh.w r0,[r4,#0x32]
+7003b7be 1021 movs r1,#0x10
+7003b7c0 cdf80090 str.w r9,[sp,#0x0]
+7003b7c4 1e22 movs r2,#0x1e
+7003b7c6 a4f64a04 subw r4,r4,#0x84a
+7003b7ca 40f69213 movw r3,#0x992
+7003b7ce cde90370 strd r7,r0,[sp,#0xc]
+7003b7d2 cde90151 strd r5,r1,[sp,#0x4]
+7003b7d6 2499 ldr r1,[sp,#0x90]
+7003b7d8 5046 mov r0,r10
+7003b7da c7f7d2fb bl 0x70002f82
+7003b7de b007 lsls r0,r6,#0x1e
+7003b7e0 3ad5 bpl 0x7003b858
+7003b7e2 1b95 str r5,[sp,#0x6c]
+7003b7e4 0df1240b add.w r11,sp,#0x24
+7003b7e8 1c95 str r5,[sp,#0x70]
+7003b7ea 1995 str r5,[sp,#0x64]
+7003b7ec 1a95 str r5,[sp,#0x68]
+7003b7ee 1695 str r5,[sp,#0x58]
+7003b7f0 1795 str r5,[sp,#0x5c]
+7003b7f2 1895 str r5,[sp,#0x60]
+7003b7f4 1595 str r5,[sp,#0x54]
+7003b7f6 1195 str r5,[sp,#0x44]
+7003b7f8 1295 str r5,[sp,#0x48]
+7003b7fa 1395 str r5,[sp,#0x4c]
+7003b7fc 1495 str r5,[sp,#0x50]
+7003b7fe b4f9ae08 ldrsh.w r0,[r4,#0x8ae]
+7003b802 cde90d05 strd r0,r5,[sp,#0x34]
+7003b806 0f95 str r5,[sp,#0x3c]
+7003b808 1095 str r5,[sp,#0x40]
+7003b80a b4f9ac38 ldrsh.w r3,[r4,#0x8ac]
+7003b80e b4f9aa28 ldrsh.w r2,[r4,#0x8aa]
+7003b812 b4f9a818 ldrsh.w r1,[r4,#0x8a8]
+7003b816 b4f9a608 ldrsh.w r0,[r4,#0x8a6]
+7003b81a 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b81e 0df1140b add.w r11,sp,#0x14
+7003b822 b4f9a438 ldrsh.w r3,[r4,#0x8a4]
+7003b826 b4f9a228 ldrsh.w r2,[r4,#0x8a2]
+7003b82a b4f9a018 ldrsh.w r1,[r4,#0x8a0]
+7003b82e b4f99e08 ldrsh.w r0,[r4,#0x89e]
+7003b832 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b836 b4f99c08 ldrsh.w r0,[r4,#0x89c]
+7003b83a 0a21 movs r1,#0xa
+7003b83c 1e22 movs r2,#0x1e
+7003b83e 41f21e43 movw r3,#0x141e
+7003b842 cde90171 strd r7,r1,[sp,#0x4]
+7003b846 cde90370 strd r7,r0,[sp,#0xc]
+7003b84a 42f21070 movw r0,#0x2710
+7003b84e 2499 ldr r1,[sp,#0x90]
+7003b850 0090 str r0,[sp,#0x0]
+7003b852 5046 mov r0,r10
+7003b854 c7f795fb bl 0x70002f82
+7003b858 f006 lsls r0,r6,#0x1b
+7003b85a 7dd5 bpl 0x7003b958
+7003b85c 0df1640b add.w r11,sp,#0x64
+7003b860 b4f92839 ldrsh.w r3,[r4,#0x928]
+7003b864 b4f92629 ldrsh.w r2,[r4,#0x926]
+7003b868 b4f92419 ldrsh.w r1,[r4,#0x924]
+7003b86c b4f92209 ldrsh.w r0,[r4,#0x922]
+7003b870 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b874 0df1540b add.w r11,sp,#0x54
+7003b878 b4f92039 ldrsh.w r3,[r4,#0x920]
+7003b87c b4f91e29 ldrsh.w r2,[r4,#0x91e]
+7003b880 b4f91c19 ldrsh.w r1,[r4,#0x91c]
+7003b884 b4f91a09 ldrsh.w r0,[r4,#0x91a]
+7003b888 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b88c 0df1440b add.w r11,sp,#0x44
+7003b890 b4f91839 ldrsh.w r3,[r4,#0x918]
+7003b894 b4f91629 ldrsh.w r2,[r4,#0x916]
+7003b898 b4f91419 ldrsh.w r1,[r4,#0x914]
+7003b89c b4f91209 ldrsh.w r0,[r4,#0x912]
+7003b8a0 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b8a4 0df1340b add.w r11,sp,#0x34
+7003b8a8 b4f91039 ldrsh.w r3,[r4,#0x910]
+7003b8ac b4f90e29 ldrsh.w r2,[r4,#0x90e]
+7003b8b0 b4f90c19 ldrsh.w r1,[r4,#0x90c]
+7003b8b4 b4f90a09 ldrsh.w r0,[r4,#0x90a]
+7003b8b8 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b8bc 0df1240b add.w r11,sp,#0x24
+7003b8c0 b4f90839 ldrsh.w r3,[r4,#0x908]
+7003b8c4 b4f90629 ldrsh.w r2,[r4,#0x906]
+7003b8c8 b4f90419 ldrsh.w r1,[r4,#0x904]
+7003b8cc b4f90209 ldrsh.w r0,[r4,#0x902]
+7003b8d0 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b8d4 0df1140b add.w r11,sp,#0x14
+7003b8d8 b4f90039 ldrsh.w r3,[r4,#0x900]
+7003b8dc b4f9fe28 ldrsh.w r2,[r4,#0x8fe]
+7003b8e0 b4f9fc18 ldrsh.w r1,[r4,#0x8fc]
+7003b8e4 b4f9fa08 ldrsh.w r0,[r4,#0x8fa]
+7003b8e8 8be80f00 stm r11,{r0,r1,r2,r3}
+7003b8ec b4f9f808 ldrsh.w r0,[r4,#0x8f8]
+7003b8f0 4ff0040b mov.w r11,#0x4
+7003b8f4 cdf80090 str.w r9,[sp,#0x0]
+7003b8f8 1e22 movs r2,#0x1e
+7003b8fa 04f62814 addw r4,r4,#0x928
+7003b8fe 41f25d63 movw r3,#0x165d
+7003b902 cde90370 strd r7,r0,[sp,#0xc]
+7003b906 cde901b8 strd r11,r8,[sp,#0x4]
+7003b90a 2499 ldr r1,[sp,#0x90]
+7003b90c 5046 mov r0,r10
+7003b90e c7f738fb bl 0x70002f82
+7003b912 0df1640c add.w r12,sp,#0x64
+7003b916 b4f93230 ldrsh.w r3,[r4,#0x32]
+7003b91a b4f93020 ldrsh.w r2,[r4,#0x30]
+7003b91e b4f92e10 ldrsh.w r1,[r4,#0x2e]
+7003b922 b4f92c00 ldrsh.w r0,[r4,#0x2c]
+7003b926 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b92a 0df1540c add.w r12,sp,#0x54
+7003b92e b4f92a30 ldrsh.w r3,[r4,#0x2a]
+7003b932 b4f92820 ldrsh.w r2,[r4,#0x28]
+7003b936 b4f92610 ldrsh.w r1,[r4,#0x26]
+7003b93a b4f92400 ldrsh.w r0,[r4,#0x24]
+7003b93e 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b942 b4f92230 ldrsh.w r3,[r4,#0x22]
+7003b946 0df1440c add.w r12,sp,#0x44
+7003b94a b4f92020 ldrsh.w r2,[r4,#0x20]
+7003b94e b4f91e10 ldrsh.w r1,[r4,#0x1e]
+7003b952 b4f91c00 ldrsh.w r0,[r4,#0x1c]
+7003b956 00e0 b 0x7003b95a
+7003b958 73e0 b 0x7003ba42
+7003b95a 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b95e 0df1340c add.w r12,sp,#0x34
+7003b962 b4f91a30 ldrsh.w r3,[r4,#0x1a]
+7003b966 b4f91820 ldrsh.w r2,[r4,#0x18]
+7003b96a b4f91610 ldrsh.w r1,[r4,#0x16]
+7003b96e b4f91400 ldrsh.w r0,[r4,#0x14]
+7003b972 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b976 0df1240c add.w r12,sp,#0x24
+7003b97a b4f91230 ldrsh.w r3,[r4,#0x12]
+7003b97e b4f91020 ldrsh.w r2,[r4,#0x10]
+7003b982 b4f90e10 ldrsh.w r1,[r4,#0xe]
+7003b986 b4f90c00 ldrsh.w r0,[r4,#0xc]
+7003b98a 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b98e 0df1140c add.w r12,sp,#0x14
+7003b992 b4f90a30 ldrsh.w r3,[r4,#0xa]
+7003b996 b4f90820 ldrsh.w r2,[r4,#0x8]
+7003b99a b4f90610 ldrsh.w r1,[r4,#0x6]
+7003b99e b4f90400 ldrsh.w r0,[r4,#0x4]
+7003b9a2 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003b9a6 b4f90200 ldrsh.w r0,[r4,#0x2]
+7003b9aa 1e22 movs r2,#0x1e
+7003b9ac cdf80090 str.w r9,[sp,#0x0]
+7003b9b0 41f28f63 movw r3,#0x168f
+7003b9b4 cde90370 strd r7,r0,[sp,#0xc]
+7003b9b8 cde901b8 strd r11,r8,[sp,#0x4]
+7003b9bc 2499 ldr r1,[sp,#0x90]
+7003b9be 5046 mov r0,r10
+7003b9c0 c7f7dffa bl 0x70002f82
+7003b9c4 1b95 str r5,[sp,#0x6c]
+7003b9c6 0eab add r3,sp,#0x38
+7003b9c8 1c95 str r5,[sp,#0x70]
+7003b9ca 0df1240c add.w r12,sp,#0x24
+7003b9ce 1995 str r5,[sp,#0x64]
+7003b9d0 1a95 str r5,[sp,#0x68]
+7003b9d2 1695 str r5,[sp,#0x58]
+7003b9d4 1795 str r5,[sp,#0x5c]
+7003b9d6 1895 str r5,[sp,#0x60]
+7003b9d8 1595 str r5,[sp,#0x54]
+7003b9da 1195 str r5,[sp,#0x44]
+7003b9dc 1295 str r5,[sp,#0x48]
+7003b9de 1395 str r5,[sp,#0x4c]
+7003b9e0 1495 str r5,[sp,#0x50]
+7003b9e2 b4f94a10 ldrsh.w r1,[r4,#0x4a]
+7003b9e6 b4f94800 ldrsh.w r0,[r4,#0x48]
+7003b9ea b4f94620 ldrsh.w r2,[r4,#0x46]
+7003b9ee 0d92 str r2,[sp,#0x34]
+7003b9f0 83e82300 stm r3,{r0,r1,r5}
+7003b9f4 b4f94430 ldrsh.w r3,[r4,#0x44]
+7003b9f8 b4f94220 ldrsh.w r2,[r4,#0x42]
+7003b9fc b4f94010 ldrsh.w r1,[r4,#0x40]
+7003ba00 b4f93e00 ldrsh.w r0,[r4,#0x3e]
+7003ba04 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003ba08 0df1140c add.w r12,sp,#0x14
+7003ba0c b4f93c30 ldrsh.w r3,[r4,#0x3c]
+7003ba10 b4f93a20 ldrsh.w r2,[r4,#0x3a]
+7003ba14 b4f93810 ldrsh.w r1,[r4,#0x38]
+7003ba18 b4f93600 ldrsh.w r0,[r4,#0x36]
+7003ba1c 8ce80f00 stm r12,{r0,r1,r2,r3}
+7003ba20 b4f93400 ldrsh.w r0,[r4,#0x34]
+7003ba24 0c22 movs r2,#0xc
+7003ba26 cde90227 strd r2,r7,[sp,#0x8]
+7003ba2a cde9009b strd r9,r11,[sp,#0x0]
+7003ba2e 2499 ldr r1,[sp,#0x90]
+7003ba30 1e22 movs r2,#0x1e
+7003ba32 a4f62814 subw r4,r4,#0x928
+7003ba36 41f2c163 movw r3,#0x16c1
+7003ba3a 0490 str r0,[sp,#0x10]
+7003ba3c 5046 mov r0,r10
+7003ba3e c7f7a0fa bl 0x70002f82
+7003ba42 7006 lsls r0,r6,#0x19
+7003ba44 4ff47a79 mov.w r9,#0x3e8
+7003ba48 7cd5 bpl 0x7003bb44
+7003ba4a 0df1640b add.w r11,sp,#0x64
+7003ba4e b4f9343a ldrsh.w r3,[r4,#0xa34]
+7003ba52 b4f9322a ldrsh.w r2,[r4,#0xa32]
+7003ba56 b4f9301a ldrsh.w r1,[r4,#0xa30]
+7003ba5a b4f92e0a ldrsh.w r0,[r4,#0xa2e]
+7003ba5e 8be80f00 stm r11,{r0,r1,r2,r3}
+7003ba62 0df1540b add.w r11,sp,#0x54
+7003ba66 b4f92c3a ldrsh.w r3,[r4,#0xa2c]
+7003ba6a b4f92a2a ldrsh.w r2,[r4,#0xa2a]
+7003ba6e b4f9281a ldrsh.w r1,[r4,#0xa28]
+7003ba72 b4f9260a ldrsh.w r0,[r4,#0xa26]
+7003ba76 8be80f00 stm r11,{r0,r1,r2,r3}
+7003ba7a 0df1440b add.w r11,sp,#0x44
+7003ba7e b4f9243a ldrsh.w r3,[r4,#0xa24]
+7003ba82 b4f9222a ldrsh.w r2,[r4,#0xa22]
+7003ba86 b4f9201a ldrsh.w r1,[r4,#0xa20]
+7003ba8a b4f91e0a ldrsh.w r0,[r4,#0xa1e]
+7003ba8e 8be80f00 stm r11,{r0,r1,r2,r3}
+7003ba92 0df1340b add.w r11,sp,#0x34
+7003ba96 b4f91c3a ldrsh.w r3,[r4,#0xa1c]
+7003ba9a b4f91a2a ldrsh.w r2,[r4,#0xa1a]
+7003ba9e b4f9181a ldrsh.w r1,[r4,#0xa18]
+7003baa2 b4f9160a ldrsh.w r0,[r4,#0xa16]
+7003baa6 8be80f00 stm r11,{r0,r1,r2,r3}
+7003baaa 0df1240b add.w r11,sp,#0x24
+7003baae b4f9143a ldrsh.w r3,[r4,#0xa14]
+7003bab2 b4f9122a ldrsh.w r2,[r4,#0xa12]
+7003bab6 b4f9101a ldrsh.w r1,[r4,#0xa10]
+7003baba b4f90e0a ldrsh.w r0,[r4,#0xa0e]
+7003babe 8be80f00 stm r11,{r0,r1,r2,r3}
+7003bac2 0df1140b add.w r11,sp,#0x14
+7003bac6 b4f90c3a ldrsh.w r3,[r4,#0xa0c]
+7003baca b4f90a2a ldrsh.w r2,[r4,#0xa0a]
+7003bace b4f9081a ldrsh.w r1,[r4,#0xa08]
+7003bad2 b4f9060a ldrsh.w r0,[r4,#0xa06]
+7003bad6 8be80f00 stm r11,{r0,r1,r2,r3}
+7003bada b4f9041a ldrsh.w r1,[r4,#0xa04]
+7003bade 4ff0060b mov.w r11,#0x6
+7003bae2 cdf80090 str.w r9,[sp,#0x0]
+7003bae6 1e22 movs r2,#0x1e
+7003bae8 04f60424 addw r4,r4,#0xa04
+7003baec 4ff4e173 mov.w r3,#0x1c2
+7003baf0 5046 mov r0,r10
+7003baf2 cde90371 strd r7,r1,[sp,#0xc]
+7003baf6 cde901b8 strd r11,r8,[sp,#0x4]
+7003bafa 2499 ldr r1,[sp,#0x90]
+7003bafc c7f741fa bl 0x70002f82
+7003bb00 1995 str r5,[sp,#0x64]
+7003bb02 1e22 movs r2,#0x1e
+7003bb04 1a95 str r5,[sp,#0x68]
+7003bb06 40f22623 movw r3,#0x226
+7003bb0a 1b95 str r5,[sp,#0x6c]
+7003bb0c 1c95 str r5,[sp,#0x70]
+7003bb0e 1895 str r5,[sp,#0x60]
+7003bb10 1595 str r5,[sp,#0x54]
+7003bb12 1695 str r5,[sp,#0x58]
+7003bb14 1795 str r5,[sp,#0x5c]
+7003bb16 1395 str r5,[sp,#0x4c]
+7003bb18 1495 str r5,[sp,#0x50]
+7003bb1a 1195 str r5,[sp,#0x44]
+7003bb1c 1295 str r5,[sp,#0x48]
+7003bb1e 0e95 str r5,[sp,#0x38]
+7003bb20 0f95 str r5,[sp,#0x3c]
+7003bb22 1095 str r5,[sp,#0x40]
+7003bb24 0d95 str r5,[sp,#0x34]
+7003bb26 0995 str r5,[sp,#0x24]
+7003bb28 0a95 str r5,[sp,#0x28]
+7003bb2a 0b95 str r5,[sp,#0x2c]
+7003bb2c 0c95 str r5,[sp,#0x30]
+7003bb2e b4f93600 ldrsh.w r0,[r4,#0x36]
+7003bb32 b4f93410 ldrsh.w r1,[r4,#0x34]
+7003bb36 cde90605 strd r0,r5,[sp,#0x18]
+7003bb3a 0591 str r1,[sp,#0x14]
+7003bb3c 0895 str r5,[sp,#0x20]
+7003bb3e b4f93200 ldrsh.w r0,[r4,#0x32]
+7003bb42 00e0 b 0x7003bb46
+7003bb44 0be0 b 0x7003bb5e
+7003bb46 cdf80090 str.w r9,[sp,#0x0]
+7003bb4a a4f60424 subw r4,r4,#0xa04
+7003bb4e cde90370 strd r7,r0,[sp,#0xc]
+7003bb52 cde901b8 strd r11,r8,[sp,#0x4]
+7003bb56 2499 ldr r1,[sp,#0x90]
+7003bb58 5046 mov r0,r10
+7003bb5a c7f712fa bl 0x70002f82
+7003bb5e 3006 lsls r0,r6,#0x18
+7003bb60 46d5 bpl 0x7003bbf0
+7003bb62 1f95 str r5,[sp,#0x7c]
+7003bb64 0dae add r6,sp,#0x34
+7003bb66 2095 str r5,[sp,#0x80]
+7003bb68 1d95 str r5,[sp,#0x74]
+7003bb6a 1e95 str r5,[sp,#0x78]
+7003bb6c 1a95 str r5,[sp,#0x68]
+7003bb6e 1b95 str r5,[sp,#0x6c]
+7003bb70 1c95 str r5,[sp,#0x70]
+7003bb72 1995 str r5,[sp,#0x64]
+7003bb74 1595 str r5,[sp,#0x54]
+7003bb76 1695 str r5,[sp,#0x58]
+7003bb78 1795 str r5,[sp,#0x5c]
+7003bb7a 1895 str r5,[sp,#0x60]
+7003bb7c b4f95a0a ldrsh.w r0,[r4,#0xa5a]
+7003bb80 b4f9581a ldrsh.w r1,[r4,#0xa58]
+7003bb84 b4f9562a ldrsh.w r2,[r4,#0xa56]
+7003bb88 1495 str r5,[sp,#0x50]
+7003bb8a cde91210 strd r1,r0,[sp,#0x48]
+7003bb8e 1192 str r2,[sp,#0x44]
+7003bb90 b4f9543a ldrsh.w r3,[r4,#0xa54]
+7003bb94 b4f9522a ldrsh.w r2,[r4,#0xa52]
+7003bb98 b4f9501a ldrsh.w r1,[r4,#0xa50]
+7003bb9c b4f94e0a ldrsh.w r0,[r4,#0xa4e]
+7003bba0 86e80f00 stm r6,{r0,r1,r2,r3}
+7003bba4 09ae add r6,sp,#0x24
+7003bba6 b4f94c3a ldrsh.w r3,[r4,#0xa4c]
+7003bbaa b4f94a2a ldrsh.w r2,[r4,#0xa4a]
+7003bbae b4f9481a ldrsh.w r1,[r4,#0xa48]
+7003bbb2 b4f9460a ldrsh.w r0,[r4,#0xa46]
+7003bbb6 86e80f00 stm r6,{r0,r1,r2,r3}
+7003bbba 05ae add r6,sp,#0x14
+7003bbbc b4f9443a ldrsh.w r3,[r4,#0xa44]
+7003bbc0 b4f9422a ldrsh.w r2,[r4,#0xa42]
+7003bbc4 b4f9401a ldrsh.w r1,[r4,#0xa40]
+7003bbc8 b4f93e0a ldrsh.w r0,[r4,#0xa3e]
+7003bbcc 86e80f00 stm r6,{r0,r1,r2,r3}
+7003bbd0 b4f93c0a ldrsh.w r0,[r4,#0xa3c]
+7003bbd4 0722 movs r2,#0x7
+7003bbd6 cdf80090 str.w r9,[sp,#0x0]
+7003bbda 40f2ee23 movw r3,#0x2ee
+7003bbde cde90128 strd r2,r8,[sp,#0x4]
+7003bbe2 1e22 movs r2,#0x1e
+7003bbe4 cde90370 strd r7,r0,[sp,#0xc]
+7003bbe8 2499 ldr r1,[sp,#0x90]
+7003bbea 5046 mov r0,r10
+7003bbec c7f7c9f9 bl 0x70002f82
+7003bbf0 25b0 add sp,#0x94
+7003bbf2 bde8f08f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc}
+
+FUNCTION 7003bbf8 FUN_7003bbf8
+7003bbf8 0022 movs r2,#0x0
+7003bbfa 0129 cmp r1,#0x1
+7003bbfc 01d0 beq 0x7003bc02
+7003bbfe 11b1 cbz r1,0x7003bc06
+7003bc00 09e0 b 0x7003bc16
+7003bc02 0649 ldr r1,[0x7003bc1c]
+7003bc04 05e0 b 0x7003bc12
+7003bc06 0628 cmp r0,#0x6
+7003bc08 01d3 bcc 0x7003bc0e
+7003bc0a 401c adds r0,r0,#0x1
+7003bc0c c0b2 uxtb r0,r0
+7003bc0e 0349 ldr r1,[0x7003bc1c]
+7003bc10 1231 adds r1,#0x12
+7003bc12 31f81020 ldrh.w r2,[r1,r0,lsl #0x1]
+7003bc16 1046 mov r0,r2
+7003bc18 7047 bx lr
+
+FUNCTION 7003bc20 FUN_7003bc20
+7003bc20 0a46 mov r2,r1
+7003bc22 00b5 push {lr}
+7003bc24 00f068f9 bl 0x7003bef8
+7003bc28 c2ebc201 rsb r1,r2,r2, lsl #0x3
+7003bc2c 00eb8100 add.w r0,r0,r1, lsl #0x2
+7003bc30 48f21441 movw r1,#0x8414
+7003bc34 0844 add r0,r1
+7003bc36 00bd pop {pc}
+
+FUNCTION 7003bc38 FUN_7003bc38
+7003bc38 10b5 push {r4,lr}
+7003bc3a 0022 movs r2,#0x0
+7003bc3c 0c46 mov r4,r1
+7003bc3e 00f087f8 bl 0x7003bd50
+7003bc42 90f89c31 ldrb.w r3,[r0,#0x19c]
+7003bc46 00f5c070 add.w r0,r0,#0x180
+7003bc4a 06e0 b 0x7003bc5a
+7003bc4c 8118 adds r1,r0,r2
+7003bc4e 497f ldrb r1,[r1,#0x1d]
+7003bc50 e140 lsrs r1,r4
+7003bc52 c907 lsls r1,r1,#0x1f
+7003bc54 03d1 bne 0x7003bc5e
+7003bc56 521c adds r2,r2,#0x1
+7003bc58 d2b2 uxtb r2,r2
+7003bc5a 9342 cmp r3,r2
+7003bc5c f6d8 bhi 0x7003bc4c
+7003bc5e 9342 cmp r3,r2
+7003bc60 00d1 bne 0x7003bc64
+7003bc62 ff22 movs r2,#0xff
+7003bc64 1046 mov r0,r2
+7003bc66 10bd pop {r4,pc}
+
+FUNCTION 7003bc88 FUN_7003bc88
+7003bc88 0149 ldr r1,[0x7003bc90]
+7003bc8a 0844 add r0,r1
+7003bc8c 0079 ldrb r0,[r0,#0x4]
+7003bc8e 7047 bx lr
+
+FUNCTION 7003bc94 FUN_7003bc94
+7003bc94 70b5 push {r4,r5,r6,lr}
+7003bc96 0025 movs r5,#0x0
+7003bc98 2c46 mov r4,r5
+7003bc9a 01f011f8 bl 0x7003ccc0
+7003bc9e 0022 movs r2,#0x0
+7003bca0 0346 mov r3,r0
+7003bca2 1046 mov r0,r2
+7003bca4 03eb8201 add.w r1,r3,r2, lsl #0x2
+7003bca8 096b ldr r1,[r1,#0x30]
+7003bcaa 4d19 adds r5,r1,r5
+7003bcac 4441 adcs r4,r0
+7003bcae 521c adds r2,r2,#0x1
+7003bcb0 52b2 sxtb r2,r2
+7003bcb2 142a cmp r2,#0x14
+7003bcb4 f6db blt 0x7003bca4
+7003bcb6 1422 movs r2,#0x14
+7003bcb8 2846 mov r0,r5
+7003bcba 0023 movs r3,#0x0
+7003bcbc 2146 mov r1,r4
+7003bcbe c6f71bfe bl 0x700028f8
+7003bcc2 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003bcc4 FUN_7003bcc4
+7003bcc4 70b5 push {r4,r5,r6,lr}
+7003bcc6 0646 mov r6,r0
+7003bcc8 1f48 ldr r0,[0x7003bd48]
+7003bcca 90f8040f ldrb.w r0,[r0,#0xf04]
+7003bcce 00f01305 and r5,r0,#0x13
+7003bcd2 fef724fe bl 0x7003a91e
+7003bcd6 08b1 cbz r0,0x7003bcdc
+7003bcd8 0eb1 cbz r6,0x7003bcde
+7003bcda 03e0 b 0x7003bce4
+7003bcdc 16b1 cbz r6,0x7003bce4
+7003bcde 05f00104 and r4,r5,#0x1
+7003bce2 01e0 b 0x7003bce8
+7003bce4 05f01204 and r4,r5,#0x12
+7003bce8 1848 ldr r0,[0x7003bd4c]
+7003bcea 48f60161 movw r1,#0x8e01
+7003bcee 0088 ldrh r0,[r0,#0x0]
+7003bcf0 8842 cmp r0,r1
+7003bcf2 07d0 beq 0x7003bd04
+7003bcf4 4bf20141 movw r1,#0xb401
+7003bcf8 8842 cmp r0,r1
+7003bcfa 03d0 beq 0x7003bd04
+7003bcfc 4bf20161 movw r1,#0xb601
+7003bd00 8842 cmp r0,r1
+7003bd02 17d1 bne 0x7003bd34
+7003bd04 012e cmp r6,#0x1
+7003bd06 15d1 bne 0x7003bd34
+7003bd08 e006 lsls r0,r4,#0x1b
+7003bd0a 13d5 bpl 0x7003bd34
+7003bd0c 26f053fa bl 0x700621b6
+7003bd10 0128 cmp r0,#0x1
+7003bd12 02d0 beq 0x7003bd1a
+7003bd14 24f00204 bic r4,r4,#0x2
+7003bd18 0ce0 b 0x7003bd34
+7003bd1a d2f757fe bl 0x7000e9cc
+7003bd1e f9f72bfa bl 0x70035178
+7003bd22 0128 cmp r0,#0x1
+7003bd24 06d1 bne 0x7003bd34
+7003bd26 3046 mov r0,r6
+7003bd28 fff7c0fb bl 0x7003b4ac
+7003bd2c 44f00201 orr r1,r4,#0x2
+7003bd30 00ea0104 and.w r4,r0,r1
+7003bd34 34b9 cbnz r4,0x7003bd44
+7003bd36 0022 movs r2,#0x0
+7003bd38 3146 mov r1,r6
+7003bd3a 47f26200 movw r0,#0x7062
+7003bd3e c7f720f9 bl 0x70002f82
+7003bd42 2c46 mov r4,r5
+7003bd44 2046 mov r0,r4
+7003bd46 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003bd50 FUN_7003bd50
+7003bd50 00b5 push {lr}
+7003bd52 00f0d1f8 bl 0x7003bef8
+7003bd56 46f6fc61 movw r1,#0x6efc
+7003bd5a 0844 add r0,r1
+7003bd5c 00bd pop {pc}
+
+FUNCTION 7003bd5e FUN_7003bd5e
+7003bd5e 10b5 push {r4,lr}
+7003bd60 00f0caf8 bl 0x7003bef8
+7003bd64 00f5c040 add.w r0,r0,#0x6000
+7003bd68 40f27f21 movw r1,#0x27f
+7003bd6c d0f8e00e ldr.w r0,[r0,#0xee0]
+7003bd70 0840 ands r0,r1
+7003bd72 0021 movs r1,#0x0
+7003bd74 10bd pop {r4,pc}
+
+FUNCTION 7003bd76 FUN_7003bd76
+7003bd76 10b5 push {r4,lr}
+7003bd78 00f0bef8 bl 0x7003bef8
+7003bd7c 00f5c040 add.w r0,r0,#0x6000
+7003bd80 0021 movs r1,#0x0
+7003bd82 90f8e00e ldrb.w r0,[r0,#0xee0]
+7003bd86 00f06f00 and r0,r0,#0x6f
+7003bd8a 10bd pop {r4,pc}
+
+FUNCTION 7003bd8c FUN_7003bd8c
+7003bd8c 10b5 push {r4,lr}
+7003bd8e 00f0b3f8 bl 0x7003bef8
+7003bd92 00f5c040 add.w r0,r0,#0x6000
+7003bd96 0021 movs r1,#0x0
+7003bd98 b0f8e00e ldrh.w r0,[r0,#0xee0]
+7003bd9c 00f40470 and r0,r0,#0x210
+7003bda0 10bd pop {r4,pc}
+
+FUNCTION 7003bda2 FUN_7003bda2
+7003bda2 10b5 push {r4,lr}
+7003bda4 00f0a8f8 bl 0x7003bef8
+7003bda8 00f5c040 add.w r0,r0,#0x6000
+7003bdac 40f23321 movw r1,#0x233
+7003bdb0 d0f8e00e ldr.w r0,[r0,#0xee0]
+7003bdb4 0842 tst r0,r1
+7003bdb6 01d1 bne 0x7003bdbc
+7003bdb8 0120 movs r0,#0x1
+7003bdba 10bd pop {r4,pc}
+7003bdbc 0020 movs r0,#0x0
+7003bdbe 10bd pop {r4,pc}
+
+FUNCTION 7003bdc0 FUN_7003bdc0
+7003bdc0 10b5 push {r4,lr}
+7003bdc2 00f099f8 bl 0x7003bef8
+7003bdc6 00f5c040 add.w r0,r0,#0x6000
+7003bdca 0021 movs r1,#0x0
+7003bdcc b0f8e00e ldrh.w r0,[r0,#0xee0]
+7003bdd0 00f48040 and r0,r0,#0x4000
+7003bdd4 10bd pop {r4,pc}
+
+FUNCTION 7003bdd6 FUN_7003bdd6
+7003bdd6 00b5 push {lr}
+7003bdd8 00f08ef8 bl 0x7003bef8
+7003bddc 47f2e001 movw r1,#0x70e0
+7003bde0 0844 add r0,r1
+7003bde2 00bd pop {pc}
+
+FUNCTION 7003bde4 FUN_7003bde4
+7003bde4 0a46 mov r2,r1
+7003bde6 00b5 push {lr}
+7003bde8 fff7b2ff bl 0x7003bd50
+7003bdec 1044 add r0,r2
+7003bdee 90f87f00 ldrb.w r0,[r0,#0x7f]
+7003bdf2 00bd pop {pc}
+
+FUNCTION 7003bdf4 FUN_7003bdf4
+7003bdf4 00b5 push {lr}
+7003bdf6 fff7abff bl 0x7003bd50
+7003bdfa 90f87c00 ldrb.w r0,[r0,#0x7c]
+7003bdfe 00bd pop {pc}
+
+FUNCTION 7003be00 FUN_7003be00
+7003be00 0a46 mov r2,r1
+7003be02 00b5 push {lr}
+7003be04 fff7a4ff bl 0x7003bd50
+7003be08 00eb4200 add.w r0,r0,r2, lsl #0x1
+7003be0c b0f88200 ldrh.w r0,[r0,#0x82]
+7003be10 00bd pop {pc}
+
+FUNCTION 7003be12 FUN_7003be12
+7003be12 0a46 mov r2,r1
+7003be14 00b5 push {lr}
+7003be16 00f082f8 bl 0x7003bf1e
+7003be1a 1044 add r0,r2
+7003be1c 90f96701 ldrsb.w r0,[r0,#0x167]
+7003be20 00bd pop {pc}
+
+FUNCTION 7003be22 FUN_7003be22
+7003be22 10b5 push {r4,lr}
+7003be24 0446 mov r4,r0
+7003be26 d2f771fc bl 0x7000e70c
+7003be2a 0028 cmp r0,#0x0
+7003be2c 2046 mov r0,r4
+7003be2e 05d0 beq 0x7003be3c
+7003be30 00f062f8 bl 0x7003bef8
+7003be34 47f67051 movw r1,#0x7d70
+7003be38 0844 add r0,r1
+7003be3a 10bd pop {r4,pc}
+7003be3c 00f05cf8 bl 0x7003bef8
+7003be40 47f68f21 movw r1,#0x7a8f
+7003be44 f8e7 b 0x7003be38
+
+FUNCTION 7003be46 FUN_7003be46
+7003be46 00b5 push {lr}
+7003be48 fff782ff bl 0x7003bd50
+7003be4c 00f58c70 add.w r0,r0,#0x118
+7003be50 00bd pop {pc}
+
+FUNCTION 7003be52 FUN_7003be52
+7003be52 0a46 mov r2,r1
+7003be54 00b5 push {lr}
+7003be56 fff7beff bl 0x7003bdd6
+7003be5a 1044 add r0,r2
+7003be5c 90f87a00 ldrb.w r0,[r0,#0x7a]
+7003be60 00bd pop {pc}
+
+FUNCTION 7003be62 FUN_7003be62
+7003be62 0a46 mov r2,r1
+7003be64 00b5 push {lr}
+7003be66 fff7b6ff bl 0x7003bdd6
+7003be6a 1044 add r0,r2
+7003be6c 90f87400 ldrb.w r0,[r0,#0x74]
+7003be70 00bd pop {pc}
+
+FUNCTION 7003be72 FUN_7003be72
+7003be72 00b5 push {lr}
+7003be74 fff7afff bl 0x7003bdd6
+7003be78 90f87000 ldrb.w r0,[r0,#0x70]
+7003be7c 00bd pop {pc}
+
+FUNCTION 7003be7e FUN_7003be7e
+7003be7e 0a46 mov r2,r1
+7003be80 00b5 push {lr}
+7003be82 fff7a8ff bl 0x7003bdd6
+7003be86 00eb4200 add.w r0,r0,r2, lsl #0x1
+7003be8a b0f87600 ldrh.w r0,[r0,#0x76]
+7003be8e 00bd pop {pc}
+
+FUNCTION 7003be90 FUN_7003be90
+7003be90 0a46 mov r2,r1
+7003be92 00b5 push {lr}
+7003be94 fff79fff bl 0x7003bdd6
+7003be98 00ebc201 add.w r1,r0,r2, lsl #0x3
+7003be9c d1e92201 ldrd r0,r1,[r1,#0x88]
+7003bea0 00bd pop {pc}
+
+FUNCTION 7003bea4 FUN_7003bea4
+7003bea4 0a46 mov r2,r1
+7003bea6 0849 ldr r1,[0x7003bec8]
+7003bea8 00b5 push {lr}
+7003beaa 0978 ldrb r1,[r1,#0x0]
+7003beac 0129 cmp r1,#0x1
+7003beae 05d0 beq 0x7003bebc
+7003beb0 fff791ff bl 0x7003bdd6
+7003beb4 1044 add r0,r2
+7003beb6 90f81e01 ldrb.w r0,[r0,#0x11e]
+7003beba 00bd pop {pc}
+7003bebc 00f028f8 bl 0x7003bf10
+7003bec0 00eb4200 add.w r0,r0,r2, lsl #0x1
+7003bec4 007c ldrb r0,[r0,#0x10]
+7003bec6 00bd pop {pc}
+
+FUNCTION 7003becc FUN_7003becc
+7003becc 0a46 mov r2,r1
+7003bece 00b5 push {lr}
+7003bed0 fff781ff bl 0x7003bdd6
+7003bed4 1044 add r0,r2
+7003bed6 90f89c00 ldrb.w r0,[r0,#0x9c]
+7003beda 00bd pop {pc}
+
+FUNCTION 7003bedc FUN_7003bedc
+7003bedc 00b5 push {lr}
+7003bede fff737ff bl 0x7003bd50
+7003bee2 90f8b301 ldrb.w r0,[r0,#0x1b3]
+7003bee6 00bd pop {pc}
+
+FUNCTION 7003bee8 FUN_7003bee8
+7003bee8 00b5 push {lr}
+7003beea 00f005f8 bl 0x7003bef8
+7003beee 00f50040 add.w r0,r0,#0x8000
+7003bef2 90f86a07 ldrb.w r0,[r0,#0x76a]
+7003bef6 00bd pop {pc}
+
+FUNCTION 7003bef8 FUN_7003bef8
+7003bef8 40f67701 movw r1,#0x877
+7003befc 10fb01f0 smulbb r0,r0,r1
+7003bf00 0249 ldr r1,[0x7003bf0c]
+7003bf02 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003bf06 0830 adds r0,#0x8
+7003bf08 7047 bx lr
+
+FUNCTION 7003bf10 FUN_7003bf10
+7003bf10 00b5 push {lr}
+7003bf12 fff7f1ff bl 0x7003bef8
+7003bf16 47f6cc21 movw r1,#0x7acc
+7003bf1a 0844 add r0,r1
+7003bf1c 00bd pop {pc}
+
+FUNCTION 7003bf1e FUN_7003bf1e
+7003bf1e 00b5 push {lr}
+7003bf20 fff7eaff bl 0x7003bef8
+7003bf24 47f62811 movw r1,#0x7928
+7003bf28 0844 add r0,r1
+7003bf2a 00bd pop {pc}
+
+FUNCTION 7003bf2c FUN_7003bf2c
+7003bf2c 10b5 push {r4,lr}
+7003bf2e 0c46 mov r4,r1
+7003bf30 00f0c6fe bl 0x7003ccc0
+7003bf34 00eb8400 add.w r0,r0,r4, lsl #0x2
+7003bf38 006a ldr r0,[r0,#0x20]
+7003bf3a 10bd pop {r4,pc}
+
+FUNCTION 7003bf3c FUN_7003bf3c
+7003bf3c 0149 ldr r1,[0x7003bf44]
+7003bf3e 085c ldrb r0,[r1,r0]
+7003bf40 7047 bx lr
+
+FUNCTION 7003bf48 FUN_7003bf48
+7003bf48 0a46 mov r2,r1
+7003bf4a 10b5 push {r4,lr}
+7003bf4c fff7d4ff bl 0x7003bef8
+7003bf50 46f6e061 movw r1,#0x6ee0
+7003bf54 0b58 ldr r3,[r1,r0]
+7003bf56 00f5c040 add.w r0,r0,#0x6000
+7003bf5a d0f8e41e ldr.w r1,[r0,#0xee4]
+7003bf5e 1846 mov r0,r3
+7003bf60 c6f754fd bl 0x70002a0c
+7003bf64 00f00100 and r0,r0,#0x1
+7003bf68 10bd pop {r4,pc}
+
+FUNCTION 7003bf6a FUN_7003bf6a
+7003bf6a 10b5 push {r4,lr}
+7003bf6c fff7c4ff bl 0x7003bef8
+7003bf70 46f6e061 movw r1,#0x6ee0
+7003bf74 0c58 ldr r4,[r1,r0]
+7003bf76 00f5c040 add.w r0,r0,#0x6000
+7003bf7a d0f8e41e ldr.w r1,[r0,#0xee4]
+7003bf7e 04ea0200 and.w r0,r4,r2
+7003bf82 1940 ands r1,r3
+7003bf84 10bd pop {r4,pc}
+
+FUNCTION 7003bf86 FUN_7003bf86
+7003bf86 0a46 mov r2,r1
+7003bf88 00b5 push {lr}
+7003bf8a fff7e1fe bl 0x7003bd50
+7003bf8e 1044 add r0,r2
+7003bf90 407e ldrb r0,[r0,#0x19]
+7003bf92 00bd pop {pc}
+
+FUNCTION 7003bf94 FUN_7003bf94
+7003bf94 0a46 mov r2,r1
+7003bf96 00b5 push {lr}
+7003bf98 fff7dafe bl 0x7003bd50
+7003bf9c 00eb4200 add.w r0,r0,r2, lsl #0x1
+7003bfa0 808b ldrh r0,[r0,#0x1c]
+7003bfa2 00bd pop {pc}
+
+FUNCTION 7003bfa4 FUN_7003bfa4
+7003bfa4 0a46 mov r2,r1
+7003bfa6 00b5 push {lr}
+7003bfa8 fff715ff bl 0x7003bdd6
+7003bfac 1044 add r0,r2
+7003bfae 0079 ldrb r0,[r0,#0x4]
+7003bfb0 00bd pop {pc}
+
+FUNCTION 7003bfb2 FUN_7003bfb2
+7003bfb2 10b5 push {r4,lr}
+7003bfb4 00f084fe bl 0x7003ccc0
+7003bfb8 90f8cb00 ldrb.w r0,[r0,#0xcb]
+7003bfbc 10bd pop {r4,pc}
+
+FUNCTION 7003bfbe FUN_7003bfbe
+7003bfbe 10b5 push {r4,lr}
+7003bfc0 00f07efe bl 0x7003ccc0
+7003bfc4 c078 ldrb r0,[r0,#0x3]
+7003bfc6 10bd pop {r4,pc}
+
+FUNCTION 7003bfc8 FUN_7003bfc8
+7003bfc8 0048 ldr r0,[0x7003bfcc]
+7003bfca 7047 bx lr
+
+FUNCTION 7003bfd0 FUN_7003bfd0
+7003bfd0 00b5 push {lr}
+7003bfd2 fff791ff bl 0x7003bef8
+7003bfd6 46f69421 movw r1,#0x6a94
+7003bfda 0844 add r0,r1
+7003bfdc 00bd pop {pc}
+
+FUNCTION 7003bfde FUN_7003bfde
+7003bfde 00b5 push {lr}
+7003bfe0 fff78aff bl 0x7003bef8
+7003bfe4 48f25c41 movw r1,#0x845c
+7003bfe8 0844 add r0,r1
+7003bfea 00bd pop {pc}
+
+FUNCTION 7003bfec FUN_7003bfec
+7003bfec 0022 movs r2,#0x0
+7003bfee 1346 mov r3,r2
+7003bff0 10b5 push {r4,lr}
+7003bff2 fff7adfe bl 0x7003bd50
+7003bff6 90f89c11 ldrb.w r1,[r0,#0x19c]
+7003bffa 00f5c070 add.w r0,r0,#0x180
+7003bffe 0129 cmp r1,#0x1
+7003c000 18d0 beq 0x7003c034
+7003c002 06e0 b 0x7003c012
+7003c004 8418 adds r4,r0,r2
+7003c006 521c adds r2,r2,#0x1
+7003c008 d2b2 uxtb r2,r2
+7003c00a 94f82540 ldrb.w r4,[r4,#0x25]
+7003c00e 2344 add r3,r4
+7003c010 9bb2 uxth r3,r3
+7003c012 9142 cmp r1,r2
+7003c014 f6d8 bhi 0x7003c004
+7003c016 5b08 lsrs r3,r3,#0x1
+7003c018 0022 movs r2,#0x0
+7003c01a 06e0 b 0x7003c02a
+7003c01c 8418 adds r4,r0,r2
+7003c01e 94f82540 ldrb.w r4,[r4,#0x25]
+7003c022 9c42 cmp r4,r3
+7003c024 03d8 bhi 0x7003c02e
+7003c026 521c adds r2,r2,#0x1
+7003c028 d2b2 uxtb r2,r2
+7003c02a 9142 cmp r1,r2
+7003c02c f6d8 bhi 0x7003c01c
+7003c02e 9142 cmp r1,r2
+7003c030 00d1 bne 0x7003c034
+7003c032 0022 movs r2,#0x0
+7003c034 1046 mov r0,r2
+7003c036 10bd pop {r4,pc}
+
+FUNCTION 7003c038 FUN_7003c038
+7003c038 70b5 push {r4,r5,r6,lr}
+7003c03a 0546 mov r5,r0
+7003c03c 09b1 cbz r1,0x7003c042
+7003c03e 0124 movs r4,#0x1
+7003c040 00e0 b 0x7003c044
+7003c042 0024 movs r4,#0x0
+7003c044 d2f7c2fc bl 0x7000e9cc
+7003c048 a0f58841 sub.w r1,r0,#0x4400
+7003c04c 4939 subs r1,#0x49
+7003c04e 06d0 beq 0x7003c05e
+7003c050 0121 movs r1,#0x1
+7003c052 2846 mov r0,r5
+7003c054 00f0c8ff bl 0x7003cfe8
+7003c058 0128 cmp r0,#0x1
+7003c05a 04d0 beq 0x7003c066
+7003c05c 09e0 b 0x7003c072
+7003c05e 0b49 ldr r1,[0x7003c08c]
+7003c060 04eb8400 add.w r0,r4,r4, lsl #0x2
+7003c064 09e0 b 0x7003c07a
+7003c066 d2f7b1fc bl 0x7000e9cc
+7003c06a a0f59c41 sub.w r1,r0,#0x4e00
+7003c06e 4339 subs r1,#0x43
+7003c070 06d0 beq 0x7003c080
+7003c072 0649 ldr r1,[0x7003c08c]
+7003c074 04eb8400 add.w r0,r4,r4, lsl #0x2
+7003c078 a039 subs r1,#0xa0
+7003c07a 01ebc000 add.w r0,r1,r0, lsl #0x3
+7003c07e 70bd pop {r4,r5,r6,pc}
+7003c080 0249 ldr r1,[0x7003c08c]
+7003c082 04eb8400 add.w r0,r4,r4, lsl #0x2
+7003c086 5039 subs r1,#0x50
+7003c088 f7e7 b 0x7003c07a
+
+FUNCTION 7003c090 FUN_7003c090
+7003c090 00b1 cbz r0,0x7003c094
+7003c092 0120 movs r0,#0x1
+7003c094 0649 ldr r1,[0x7003c0b0]
+7003c096 0978 ldrb r1,[r1,#0x0]
+7003c098 29b1 cbz r1,0x7003c0a6
+7003c09a 0649 ldr r1,[0x7003c0b4]
+7003c09c 00eb8000 add.w r0,r0,r0, lsl #0x2
+7003c0a0 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003c0a4 7047 bx lr
+7003c0a6 0349 ldr r1,[0x7003c0b4]
+7003c0a8 00eb4000 add.w r0,r0,r0, lsl #0x1
+7003c0ac a031 adds r1,#0xa0
+7003c0ae f7e7 b 0x7003c0a0
+
+FUNCTION 7003c0b8 FUN_7003c0b8
+7003c0b8 0648 ldr r0,[0x7003c0d4]
+7003c0ba 90f8f01e ldrb.w r1,[r0,#0xef0]
+7003c0be 29b9 cbnz r1,0x7003c0cc
+7003c0c0 90f80b0f ldrb.w r0,[r0,#0xf0b]
+7003c0c4 0228 cmp r0,#0x2
+7003c0c6 01d0 beq 0x7003c0cc
+7003c0c8 0348 ldr r0,[0x7003c0d8]
+7003c0ca 7047 bx lr
+7003c0cc 0248 ldr r0,[0x7003c0d8]
+7003c0ce 1238 subs r0,#0x12
+7003c0d0 7047 bx lr
+
+FUNCTION 7003c0dc FUN_7003c0dc
+7003c0dc 70b5 push {r4,r5,r6,lr}
+7003c0de 0426 movs r6,#0x4
+7003c0e0 0546 mov r5,r0
+7003c0e2 0823 movs r3,#0x8
+7003c0e4 3046 mov r0,r6
+7003c0e6 25fa03f4 lsr.w r4,r5,r3
+7003c0ea e407 lsls r4,r4,#0x1f
+7003c0ec 01d0 beq 0x7003c0f2
+7003c0ee 1e46 mov r6,r3
+7003c0f0 03e0 b 0x7003c0fa
+7003c0f2 5b1e subs r3,r3,#0x1
+7003c0f4 dbb2 uxtb r3,r3
+7003c0f6 042b cmp r3,#0x4
+7003c0f8 f5d2 bcs 0x7003c0e6
+7003c0fa 0424 movs r4,#0x4
+7003c0fc 25fa04f3 lsr.w r3,r5,r4
+7003c100 db07 lsls r3,r3,#0x1f
+7003c102 01d0 beq 0x7003c108
+7003c104 2046 mov r0,r4
+7003c106 03e0 b 0x7003c110
+7003c108 641c adds r4,r4,#0x1
+7003c10a e4b2 uxtb r4,r4
+7003c10c 082c cmp r4,#0x8
+7003c10e f5d9 bls 0x7003c0fc
+7003c110 1670 strb r6,[r2,#0x0]
+7003c112 0870 strb r0,[r1,#0x0]
+7003c114 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c130 FUN_7003c130
+7003c130 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003c134 6ff06304 mvn r4,#0x63
+7003c138 1746 mov r7,r2
+7003c13a 0e46 mov r6,r1
+7003c13c 0546 mov r5,r0
+7003c13e 00f040fb bl 0x7003c7c2
+7003c142 90f83d00 ldrb.w r0,[r0,#0x3d]
+7003c146 0128 cmp r0,#0x1
+7003c148 07d0 beq 0x7003c15a
+7003c14a 082e cmp r6,#0x8
+7003c14c 1fd2 bcs 0x7003c18e
+7003c14e dfe806f0 tbb [pc,r6]
+7003c15a 2846 mov r0,r5
+7003c15c d2f7d6fa bl 0x7000e70c
+7003c160 10b1 cbz r0,0x7003c168
+7003c162 2820 movs r0,#0x28
+7003c164 bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+7003c168 2120 movs r0,#0x21
+7003c16a fbe7 b 0x7003c164
+7003c16c 3946 mov r1,r7
+7003c16e 3046 mov r0,r6
+7003c170 00f048fb bl 0x7003c804
+7003c174 5321 movs r1,#0x53
+7003c176 0246 mov r2,r0
+7003c178 05e0 b 0x7003c186
+7003c17a 3946 mov r1,r7
+7003c17c 3046 mov r0,r6
+7003c17e 00f041fb bl 0x7003c804
+7003c182 6421 movs r1,#0x64
+7003c184 0246 mov r2,r0
+7003c186 2846 mov r0,r5
+7003c188 f8f72afa bl 0x700345e0
+7003c18c 0446 mov r4,r0
+7003c18e 2846 mov r0,r5
+7003c190 fff747fe bl 0x7003be22
+7003c194 c179 ldrb r1,[r0,#0x7]
+7003c196 0129 cmp r1,#0x1
+7003c198 10d0 beq 0x7003c1bc
+7003c19a 19e0 b 0x7003c1d0
+7003c19c 3946 mov r1,r7
+7003c19e 3046 mov r0,r6
+7003c1a0 00f030fb bl 0x7003c804
+7003c1a4 9621 movs r1,#0x96
+7003c1a6 0246 mov r2,r0
+7003c1a8 ede7 b 0x7003c186
+7003c1aa 3946 mov r1,r7
+7003c1ac 3046 mov r0,r6
+7003c1ae 00f07dfb bl 0x7003c8ac
+7003c1b2 0146 mov r1,r0
+7003c1b4 2846 mov r0,r5
+7003c1b6 f8f733fa bl 0x70034620
+7003c1ba e7e7 b 0x7003c18c
+7003c1bc 017e ldrb r1,[r0,#0x18]
+7003c1be 0129 cmp r1,#0x1
+7003c1c0 06d1 bne 0x7003c1d0
+7003c1c2 14f1640f cmn r4,#0x64
+7003c1c6 03d0 beq 0x7003c1d0
+7003c1c8 007a ldrb r0,[r0,#0x8]
+7003c1ca 201a subs r0,r4,r0
+7003c1cc 44b2 sxtb r4,r0
+7003c1ce 0ae0 b 0x7003c1e6
+7003c1d0 417a ldrb r1,[r0,#0x9]
+7003c1d2 0129 cmp r1,#0x1
+7003c1d4 07d1 bne 0x7003c1e6
+7003c1d6 14f1640f cmn r4,#0x64
+7003c1da 04d0 beq 0x7003c1e6
+7003c1dc 90f90a00 ldrsb.w r0,[r0,#0xa]
+7003c1e0 a042 cmp r0,r4
+7003c1e2 00dc bgt 0x7003c1e6
+7003c1e4 0446 mov r4,r0
+7003c1e6 04ebd470 add.w r0,r4,r4, lsr #0x1f
+7003c1ea 4010 asrs r0,r0,#0x1
+7003c1ec bae7 b 0x7003c164
+
+FUNCTION 7003c1f0 FUN_7003c1f0
+7003c1f0 30b5 push {r4,r5,lr}
+7003c1f2 094c ldr r4,[0x7003c218]
+7003c1f4 0546 mov r5,r0
+7003c1f6 0020 movs r0,#0x0
+7003c1f8 0246 mov r2,r0
+7003c1fa 25fa02f3 lsr.w r3,r5,r2
+7003c1fe db07 lsls r3,r3,#0x1f
+7003c200 05d0 beq 0x7003c20e
+7003c202 31f91230 ldrsh.w r3,[r1,r2,lsl #0x1]
+7003c206 a342 cmp r3,r4
+7003c208 01dd ble 0x7003c20e
+7003c20a 1c46 mov r4,r3
+7003c20c 1046 mov r0,r2
+7003c20e 521c adds r2,r2,#0x1
+7003c210 d2b2 uxtb r2,r2
+7003c212 032a cmp r2,#0x3
+7003c214 f1d3 bcc 0x7003c1fa
+7003c216 30bd pop {r4,r5,pc}
+
+FUNCTION 7003c21c FUN_7003c21c
+7003c21c 70b5 push {r4,r5,r6,lr}
+7003c21e 0646 mov r6,r0
+7003c220 0846 mov r0,r1
+7003c222 36f91150 ldrsh.w r5,[r6,r1,lsl #0x1]
+7003c226 491c adds r1,r1,#0x1
+7003c228 cbb2 uxtb r3,r1
+7003c22a 07e0 b 0x7003c23c
+7003c22c 36f91340 ldrsh.w r4,[r6,r3,lsl #0x1]
+7003c230 ac42 cmp r4,r5
+7003c232 01dd ble 0x7003c238
+7003c234 1846 mov r0,r3
+7003c236 2546 mov r5,r4
+7003c238 5b1c adds r3,r3,#0x1
+7003c23a dbb2 uxtb r3,r3
+7003c23c 9342 cmp r3,r2
+7003c23e f5d9 bls 0x7003c22c
+7003c240 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c242 FUN_7003c242
+7003c242 70b5 push {r4,r5,r6,lr}
+7003c244 0646 mov r6,r0
+7003c246 0846 mov r0,r1
+7003c248 56f82150 ldr.w r5,[r6,r1,lsl #0x2]
+7003c24c 491c adds r1,r1,#0x1
+7003c24e cbb2 uxtb r3,r1
+7003c250 07e0 b 0x7003c262
+7003c252 56f82340 ldr.w r4,[r6,r3,lsl #0x2]
+7003c256 ac42 cmp r4,r5
+7003c258 01d9 bls 0x7003c25e
+7003c25a 1846 mov r0,r3
+7003c25c 2546 mov r5,r4
+7003c25e 5b1c adds r3,r3,#0x1
+7003c260 dbb2 uxtb r3,r3
+7003c262 9342 cmp r3,r2
+7003c264 f5d9 bls 0x7003c252
+7003c266 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c268 FUN_7003c268
+7003c268 70b5 push {r4,r5,r6,lr}
+7003c26a 1646 mov r6,r2
+7003c26c 0d46 mov r5,r1
+7003c26e 0446 mov r4,r0
+7003c270 0020 movs r0,#0x0
+7003c272 00f0a6fa bl 0x7003c7c2
+7003c276 90f83d00 ldrb.w r0,[r0,#0x3d]
+7003c27a 0128 cmp r0,#0x1
+7003c27c 0cd0 beq 0x7003c298
+7003c27e 3046 mov r0,r6
+7003c280 fff7cffd bl 0x7003be22
+7003c284 c379 ldrb r3,[r0,#0x7]
+7003c286 04eb4401 add.w r1,r4,r4, lsl #0x1
+7003c28a 114a ldr r2,[0x7003c2d0]
+7003c28c 01ebc401 add.w r1,r1,r4, lsl #0x3
+7003c290 012b cmp r3,#0x1
+7003c292 0a44 add r2,r1
+7003c294 02d0 beq 0x7003c29c
+7003c296 0ce0 b 0x7003c2b2
+7003c298 4320 movs r0,#0x43
+7003c29a 70bd pop {r4,r5,r6,pc}
+7003c29c 017e ldrb r1,[r0,#0x18]
+7003c29e 0129 cmp r1,#0x1
+7003c2a0 07d1 bne 0x7003c2b2
+7003c2a2 5157 ldrsb r1,[r2,r5]
+7003c2a4 11f1640f cmn r1,#0x64
+7003c2a8 03d0 beq 0x7003c2b2
+7003c2aa 007a ldrb r0,[r0,#0x8]
+7003c2ac 081a subs r0,r1,r0
+7003c2ae 40b2 sxtb r0,r0
+7003c2b0 70bd pop {r4,r5,r6,pc}
+7003c2b2 417a ldrb r1,[r0,#0x9]
+7003c2b4 0129 cmp r1,#0x1
+7003c2b6 09d1 bne 0x7003c2cc
+7003c2b8 5157 ldrsb r1,[r2,r5]
+7003c2ba 11f1640f cmn r1,#0x64
+7003c2be 05d0 beq 0x7003c2cc
+7003c2c0 90f90a00 ldrsb.w r0,[r0,#0xa]
+7003c2c4 8142 cmp r1,r0
+7003c2c6 f3da bge 0x7003c2b0
+7003c2c8 0846 mov r0,r1
+7003c2ca 70bd pop {r4,r5,r6,pc}
+7003c2cc 5057 ldrsb r0,[r2,r5]
+7003c2ce 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c2d4 FUN_7003c2d4
+7003c2d4 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003c2d8 254e ldr r6,[0x7003c370]
+7003c2da 8046 mov r8,r0
+7003c2dc 0020 movs r0,#0x0
+7003c2de 96f90050 ldrsb.w r5,[r6,#0x0]
+7003c2e2 00f06efa bl 0x7003c7c2
+7003c2e6 0746 mov r7,r0
+7003c2e8 4046 mov r0,r8
+7003c2ea fff79afd bl 0x7003be22
+7003c2ee 0446 mov r4,r0
+7003c2f0 d1f7eefc bl 0x7000dcd0
+7003c2f4 def769f8 bl 0x7001a3ca
+7003c2f8 0128 cmp r0,#0x1
+7003c2fa 02d1 bne 0x7003c302
+7003c2fc 00f061fa bl 0x7003c7c2
+7003c300 0746 mov r7,r0
+7003c302 97f83d00 ldrb.w r0,[r7,#0x3d]
+7003c306 0128 cmp r0,#0x1
+7003c308 07d0 beq 0x7003c31a
+7003c30a fff7a5f8 bl 0x7003b458
+7003c30e 80b1 cbz r0,0x7003c332
+7003c310 4046 mov r0,r8
+7003c312 d2f7fbf9 bl 0x7000e70c
+7003c316 18b1 cbz r0,0x7003c320
+7003c318 05e0 b 0x7003c326
+7003c31a 4320 movs r0,#0x43
+7003c31c bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+7003c320 607a ldrb r0,[r4,#0x9]
+7003c322 0128 cmp r0,#0x1
+7003c324 02d0 beq 0x7003c32c
+7003c326 97f9c800 ldrsb.w r0,[r7,#0xc8]
+7003c32a f7e7 b 0x7003c31c
+7003c32c 94f90a00 ldrsb.w r0,[r4,#0xa]
+7003c330 f4e7 b 0x7003c31c
+7003c332 e079 ldrb r0,[r4,#0x7]
+7003c334 0128 cmp r0,#0x1
+7003c336 0ad1 bne 0x7003c34e
+7003c338 207e ldrb r0,[r4,#0x18]
+7003c33a 0128 cmp r0,#0x1
+7003c33c 07d1 bne 0x7003c34e
+7003c33e 15f1640f cmn r5,#0x64
+7003c342 04d0 beq 0x7003c34e
+7003c344 207a ldrb r0,[r4,#0x8]
+7003c346 3178 ldrb r1,[r6,#0x0]
+7003c348 081a subs r0,r1,r0
+7003c34a 40b2 sxtb r0,r0
+7003c34c e6e7 b 0x7003c31c
+7003c34e 607a ldrb r0,[r4,#0x9]
+7003c350 0128 cmp r0,#0x1
+7003c352 09d1 bne 0x7003c368
+7003c354 6435 adds r5,#0x64
+7003c356 07d0 beq 0x7003c368
+7003c358 94f90a00 ldrsb.w r0,[r4,#0xa]
+7003c35c 96f90010 ldrsb.w r1,[r6,#0x0]
+7003c360 8842 cmp r0,r1
+7003c362 dbdd ble 0x7003c31c
+7003c364 0846 mov r0,r1
+7003c366 d9e7 b 0x7003c31c
+7003c368 96f90000 ldrsb.w r0,[r6,#0x0]
+7003c36c d6e7 b 0x7003c31c
+
+FUNCTION 7003c374 FUN_7003c374
+7003c374 10b5 push {r4,lr}
+7003c376 0c46 mov r4,r1
+7003c378 fff7eafc bl 0x7003bd50
+7003c37c 2044 add r0,r4
+7003c37e 90f8a101 ldrb.w r0,[r0,#0x1a1]
+7003c382 10bd pop {r4,pc}
+
+FUNCTION 7003c384 FUN_7003c384
+7003c384 2de9ff4f push {r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr}
+7003c388 afb0 sub sp,#0xbc
+7003c38a 0024 movs r4,#0x0
+7003c38c a346 mov r11,r4
+7003c38e a146 mov r9,r4
+7003c390 2f98 ldr r0,[sp,#0xbc]
+7003c392 a246 mov r10,r4
+7003c394 0194 str r4,[sp,#0x4]
+7003c396 0094 str r4,[sp,#0x0]
+7003c398 01f0a3fa bl 0x7003d8e2
+7003c39c 0021 movs r1,#0x0
+7003c39e 0646 mov r6,r0
+7003c3a0 0a46 mov r2,r1
+7003c3a2 1ca8 add r0,sp,#0x70
+7003c3a4 ff23 movs r3,#0xff
+7003c3a6 4354 strb r3,[r0,r1]
+7003c3a8 0844 add r0,r1
+7003c3aa 491c adds r1,r1,#0x1
+7003c3ac c9b2 uxtb r1,r1
+7003c3ae 0272 strb r2,[r0,#0x8]
+7003c3b0 0829 cmp r1,#0x8
+7003c3b2 0376 strb r3,[r0,#0x18]
+7003c3b4 80f82020 strb.w r2,[r0,#0x20]
+7003c3b8 0374 strb r3,[r0,#0x10]
+7003c3ba 80f83820 strb.w r2,[r0,#0x38]
+7003c3be 80f83020 strb.w r2,[r0,#0x30]
+7003c3c2 eed3 bcc 0x7003c3a2
+7003c3c4 c5f797fd bl 0x70001ef6
+7003c3c8 0746 mov r7,r0
+7003c3ca 2f98 ldr r0,[sp,#0xbc]
+7003c3cc d2f79ef9 bl 0x7000e70c
+7003c3d0 e8b3 cbz r0,0x7003c44e
+7003c3d2 2fab add r3,sp,#0xbc
+7003c3d4 93e80700 ldm.w r3,{r0,r1,r2}
+7003c3d8 01f0e8f8 bl 0x7003d5ac
+7003c3dc 2fab add r3,sp,#0xbc
+7003c3de 8046 mov r8,r0
+7003c3e0 93e80700 ldm.w r3,{r0,r1,r2}
+7003c3e4 01f0faf8 bl 0x7003d5dc
+7003c3e8 857a ldrb r5,[r0,#0xa]
+7003c3ea 0022 movs r2,#0x0
+7003c3ec 3c98 ldr r0,[sp,#0xf0]
+7003c3ee 00eb4000 add.w r0,r0,r0, lsl #0x1
+7003c3f2 08eb4010 add.w r0,r8,r0, lsl #0x5
+7003c3f6 0290 str r0,[sp,#0x8]
+7003c3f8 02eb4201 add.w r1,r2,r2, lsl #0x1
+7003c3fc 00eb8100 add.w r0,r0,r1, lsl #0x2
+7003c400 50f850cf ldr.w r12,[r0,#0x50]!
+7003c404 bcf1000f cmp.w r12,#0x0
+7003c408 05d0 beq 0x7003c416
+7003c40a 8b49 ldr r1,[0x7003c638]
+7003c40c a7eb0c03 sub.w r3,r7,r12
+7003c410 895d ldrb r1,[r1,r6]
+7003c412 8b42 cmp r3,r1
+7003c414 06d9 bls 0x7003c424
+7003c416 4168 ldr r1,[r0,#0x4]
+7003c418 91b3 cbz r1,0x7003c480
+7003c41a 7b1a subs r3,r7,r1
+7003c41c 8649 ldr r1,[0x7003c638]
+7003c41e 895d ldrb r1,[r1,r6]
+7003c420 8b42 cmp r3,r1
+7003c422 50d8 bhi 0x7003c4c6
+7003c424 0df1700e add.w lr,sp,#0x70
+7003c428 0021 movs r1,#0x0
+7003c42a bcf1000f cmp.w r12,#0x0
+7003c42e 0b46 mov r3,r1
+7003c430 0ef80420 strb.w r2,[lr,r4]
+7003c434 08d0 beq 0x7003c448
+7003c436 a7eb0c08 sub.w r8,r7,r12
+7003c43a dff8fcc1 ldr.w r12,[0x7003c638]
+7003c43e 1cf806c0 ldrb.w r12,[r12,r6]
+7003c442 e045 cmp r8,r12
+7003c444 00d8 bhi 0x7003c448
+7003c446 017a ldrb r1,[r0,#0x8]
+7003c448 d0f804c0 ldr.w r12,[r0,#0x4]
+7003c44c 00e0 b 0x7003c450
+7003c44e 18e0 b 0x7003c482
+7003c450 bcf1000f cmp.w r12,#0x0
+7003c454 0ad0 beq 0x7003c46c
+7003c456 a7eb0c08 sub.w r8,r7,r12
+7003c45a dff8dcc1 ldr.w r12,[0x7003c638]
+7003c45e 1cf806c0 ldrb.w r12,[r12,r6]
+7003c462 e045 cmp r8,r12
+7003c464 02d8 bhi 0x7003c46c
+7003c466 837a ldrb r3,[r0,#0xa]
+7003c468 5b1c adds r3,r3,#0x1
+7003c46a dbb2 uxtb r3,r3
+7003c46c 9942 cmp r1,r3
+7003c46e 14d9 bls 0x7003c49a
+7003c470 0eeb0403 add.w r3,lr,r4
+7003c474 1972 strb r1,[r3,#0x8]
+7003c476 83f82010 strb.w r1,[r3,#0x20]
+7003c47a 407a ldrb r0,[r0,#0x9]
+7003c47c 1874 strb r0,[r3,#0x10]
+7003c47e 20e0 b 0x7003c4c2
+7003c480 21e0 b 0x7003c4c6
+7003c482 2fad add r5,sp,#0xbc
+7003c484 95e80f00 ldm.w r5,{r0,r1,r2,r3}
+7003c488 fef75afd bl 0x7003af40
+7003c48c 8046 mov r8,r0
+7003c48e 3299 ldr r1,[sp,#0xc8]
+7003c490 95e80d00 ldm.w r5,{r0,r2,r3}
+7003c494 fef780fd bl 0x7003af98
+7003c498 a6e7 b 0x7003c3e8
+7003c49a 07d2 bcs 0x7003c4ac
+7003c49c 0eeb0401 add.w r1,lr,r4
+7003c4a0 0b72 strb r3,[r1,#0x8]
+7003c4a2 81f82030 strb.w r3,[r1,#0x20]
+7003c4a6 c07a ldrb r0,[r0,#0xb]
+7003c4a8 0874 strb r0,[r1,#0x10]
+7003c4aa 0ae0 b 0x7003c4c2
+7003c4ac 0eeb0403 add.w r3,lr,r4
+7003c4b0 1972 strb r1,[r3,#0x8]
+7003c4b2 83f82010 strb.w r1,[r3,#0x20]
+7003c4b6 417a ldrb r1,[r0,#0x9]
+7003c4b8 c07a ldrb r0,[r0,#0xb]
+7003c4ba 8142 cmp r1,r0
+7003c4bc 00d3 bcc 0x7003c4c0
+7003c4be 0146 mov r1,r0
+7003c4c0 1974 strb r1,[r3,#0x10]
+7003c4c2 641c adds r4,r4,#0x1
+7003c4c4 e4b2 uxtb r4,r4
+7003c4c6 521c adds r2,r2,#0x1
+7003c4c8 d2b2 uxtb r2,r2
+7003c4ca 082a cmp r2,#0x8
+7003c4cc 01d2 bcs 0x7003c4d2
+7003c4ce 0298 ldr r0,[sp,#0x8]
+7003c4d0 92e7 b 0x7003c3f8
+7003c4d2 022c cmp r4,#0x2
+7003c4d4 03d2 bcs 0x7003c4de
+7003c4d6 0120 movs r0,#0x1
+7003c4d8 33b0 add sp,#0xcc
+7003c4da bde8f08f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc}
+7003c4de a01e subs r0,r4,#0x2
+7003c4e0 0022 movs r2,#0x0
+7003c4e2 00f0ff0c and r12,r0,#0xff
+7003c4e6 1caf add r7,sp,#0x70
+7003c4e8 1ee0 b 0x7003c528
+7003c4ea ff21 movs r1,#0xff
+7003c4ec 0020 movs r0,#0x0
+7003c4ee 0be0 b 0x7003c508
+7003c4f0 3e18 adds r6,r7,r0
+7003c4f2 337a ldrb r3,[r6,#0x8]
+7003c4f4 8b42 cmp r3,r1
+7003c4f6 05d2 bcs 0x7003c504
+7003c4f8 1946 mov r1,r3
+7003c4fa 3b5c ldrb r3,[r7,r0]
+7003c4fc 0193 str r3,[sp,#0x4]
+7003c4fe 8146 mov r9,r0
+7003c500 96f810b0 ldrb.w r11,[r6,#0x10]
+7003c504 401c adds r0,r0,#0x1
+7003c506 c0b2 uxtb r0,r0
+7003c508 a042 cmp r0,r4
+7003c50a f1d3 bcc 0x7003c4f0
+7003c50c b818 adds r0,r7,r2
+7003c50e 80f83810 strb.w r1,[r0,#0x38]
+7003c512 0199 ldr r1,[sp,#0x4]
+7003c514 80f83010 strb.w r1,[r0,#0x30]
+7003c518 ff21 movs r1,#0xff
+7003c51a 80f840b0 strb.w r11,[r0,#0x40]
+7003c51e 07eb0900 add.w r0,r7,r9
+7003c522 521c adds r2,r2,#0x1
+7003c524 d2b2 uxtb r2,r2
+7003c526 0172 strb r1,[r0,#0x8]
+7003c528 a242 cmp r2,r4
+7003c52a ded3 bcc 0x7003c4ea
+7003c52c 4248 ldr r0,[0x7003c638]
+7003c52e 0e38 subs r0,#0xe
+7003c530 10f81c10 ldrb.w r1,[r0,r12,lsl #0x1]
+7003c534 00eb4c00 add.w r0,r0,r12, lsl #0x1
+7003c538 4378 ldrb r3,[r0,#0x1]
+7003c53a 7818 adds r0,r7,r1
+7003c53c 90f83800 ldrb.w r0,[r0,#0x38]
+7003c540 0228 cmp r0,#0x2
+7003c542 28d3 bcc 0x7003c596
+7003c544 4ff0ff0a mov.w r10,#0xff
+7003c548 58b2 sxtb r0,r3
+7003c54a 0ae0 b 0x7003c562
+7003c54c 3a18 adds r2,r7,r0
+7003c54e 92f84020 ldrb.w r2,[r2,#0x40]
+7003c552 921c adds r2,r2,#0x2
+7003c554 aa42 cmp r2,r5
+7003c556 02d3 bcc 0x7003c55e
+7003c558 00f0ff0a and r10,r0,#0xff
+7003c55c 03e0 b 0x7003c566
+7003c55e 401e subs r0,r0,#0x1
+7003c560 40b2 sxtb r0,r0
+7003c562 8842 cmp r0,r1
+7003c564 f2da bge 0x7003c54c
+7003c566 baf1ff0f cmp.w r10,#0xff
+7003c56a 14d0 beq 0x7003c596
+7003c56c 07eb0a00 add.w r0,r7,r10
+7003c570 314a ldr r2,[0x7003c638]
+7003c572 f63a subs r2,#0xf6
+7003c574 10f8384f ldrb.w r4,[r0,#0x38]!
+7003c578 a25c ldrb r2,[r4,r2]
+7003c57a 0092 str r2,[sp,#0x0]
+7003c57c 007a ldrb r0,[r0,#0x8]
+7003c57e 9042 cmp r0,r2
+7003c580 05d3 bcc 0x7003c58e
+7003c582 801a subs r0,r0,r2
+7003c584 a842 cmp r0,r5
+7003c586 00dd ble 0x7003c58a
+7003c588 2846 mov r0,r5
+7003c58a c0b2 uxtb r0,r0
+7003c58c 00e0 b 0x7003c590
+7003c58e 0020 movs r0,#0x0
+7003c590 281a subs r0,r5,r0
+7003c592 c4b2 uxtb r4,r0
+7003c594 00e0 b 0x7003c598
+7003c596 0124 movs r4,#0x1
+7003c598 0098 ldr r0,[sp,#0x0]
+7003c59a 18aa add r2,sp,#0x60
+7003c59c 1b90 str r0,[sp,#0x6c]
+7003c59e 14ad add r5,sp,#0x50
+7003c5a0 82e80a04 stm r2,{r1,r3,r10}
+7003c5a4 9df8b730 ldrb.w r3,[sp,#0xb7]
+7003c5a8 9df8af20 ldrb.w r2,[sp,#0xaf]
+7003c5ac 9df8a710 ldrb.w r1,[sp,#0xa7]
+7003c5b0 9df8b600 ldrb.w r0,[sp,#0xb6]
+7003c5b4 85e80f00 stm r5,{r0,r1,r2,r3}
+7003c5b8 10ad add r5,sp,#0x40
+7003c5ba 9df8ae30 ldrb.w r3,[sp,#0xae]
+7003c5be 9df8a620 ldrb.w r2,[sp,#0xa6]
+7003c5c2 9df8b510 ldrb.w r1,[sp,#0xb5]
+7003c5c6 9df8ad00 ldrb.w r0,[sp,#0xad]
+7003c5ca 85e80f00 stm r5,{r0,r1,r2,r3}
+7003c5ce 0cad add r5,sp,#0x30
+7003c5d0 9df8a530 ldrb.w r3,[sp,#0xa5]
+7003c5d4 9df8b420 ldrb.w r2,[sp,#0xb4]
+7003c5d8 9df8ac10 ldrb.w r1,[sp,#0xac]
+7003c5dc 9df8a400 ldrb.w r0,[sp,#0xa4]
+7003c5e0 85e80f00 stm r5,{r0,r1,r2,r3}
+7003c5e4 08ad add r5,sp,#0x20
+7003c5e6 9df8b330 ldrb.w r3,[sp,#0xb3]
+7003c5ea 9df8ab20 ldrb.w r2,[sp,#0xab]
+7003c5ee 9df8a310 ldrb.w r1,[sp,#0xa3]
+7003c5f2 9df8b200 ldrb.w r0,[sp,#0xb2]
+7003c5f6 85e80f00 stm r5,{r0,r1,r2,r3}
+7003c5fa 04ad add r5,sp,#0x10
+7003c5fc 9df8aa30 ldrb.w r3,[sp,#0xaa]
+7003c600 9df8a220 ldrb.w r2,[sp,#0xa2]
+7003c604 9df8b110 ldrb.w r1,[sp,#0xb1]
+7003c608 9df8a900 ldrb.w r0,[sp,#0xa9]
+7003c60c 85e80f00 stm r5,{r0,r1,r2,r3}
+7003c610 9df8a130 ldrb.w r3,[sp,#0xa1]
+7003c614 9df8b020 ldrb.w r2,[sp,#0xb0]
+7003c618 9df8a810 ldrb.w r1,[sp,#0xa8]
+7003c61c 9df8a000 ldrb.w r0,[sp,#0xa0]
+7003c620 8de80f00 stm sp,{r0,r1,r2,r3}
+7003c624 2f99 ldr r1,[sp,#0xbc]
+7003c626 1d22 movs r2,#0x1d
+7003c628 2346 mov r3,r4
+7003c62a 42f29f70 movw r0,#0x279f
+7003c62e c6f7c2fc bl 0x70002fb6
+7003c632 2046 mov r0,r4
+7003c634 50e7 b 0x7003c4d8
+
+FUNCTION 7003c63c FUN_7003c63c
+7003c63c 70b5 push {r4,r5,r6,lr}
+7003c63e 0124 movs r4,#0x1
+7003c640 0546 mov r5,r0
+7003c642 01f068f8 bl 0x7003d716
+7003c646 fa28 cmp r0,#0xfa
+7003c648 01d2 bcs 0x7003c64e
+7003c64a 0224 movs r4,#0x2
+7003c64c 04e0 b 0x7003c658
+7003c64e 2846 mov r0,r5
+7003c650 d2f73afc bl 0x7000eec8
+7003c654 00b1 cbz r0,0x7003c658
+7003c656 0324 movs r4,#0x3
+7003c658 2046 mov r0,r4
+7003c65a 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c65c FUN_7003c65c
+7003c65c 70b5 push {r4,r5,r6,lr}
+7003c65e 0124 movs r4,#0x1
+7003c660 0d46 mov r5,r1
+7003c662 0646 mov r6,r0
+7003c664 00f0adf8 bl 0x7003c7c2
+7003c668 90f82f20 ldrb.w r2,[r0,#0x2f]
+7003c66c 022a cmp r2,#0x2
+7003c66e 08d0 beq 0x7003c682
+7003c670 032a cmp r2,#0x3
+7003c672 06d0 beq 0x7003c682
+7003c674 2946 mov r1,r5
+7003c676 3046 mov r0,r6
+7003c678 01f04df8 bl 0x7003d716
+7003c67c b0f5fa7f cmp.w r0,#0x1f4
+7003c680 00d2 bcs 0x7003c684
+7003c682 0224 movs r4,#0x2
+7003c684 2046 mov r0,r4
+7003c686 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c688 FUN_7003c688
+7003c688 70b5 push {r4,r5,r6,lr}
+7003c68a 0546 mov r5,r0
+7003c68c 00f00afa bl 0x7003caa4
+7003c690 0446 mov r4,r0
+7003c692 2846 mov r0,r5
+7003c694 00f040f9 bl 0x7003c918
+7003c698 10f00101 ands r1,r0,#0x1
+7003c69c c0f34000 ubfx r0,r0,#0x1,#0x1
+7003c6a0 03d0 beq 0x7003c6aa
+7003c6a2 38b9 cbnz r0,0x7003c6b4
+7003c6a4 94f91a00 ldrsb.w r0,[r4,#0x1a]
+7003c6a8 70bd pop {r4,r5,r6,pc}
+7003c6aa 19b9 cbnz r1,0x7003c6b4
+7003c6ac 10b1 cbz r0,0x7003c6b4
+7003c6ae 94f91c00 ldrsb.w r0,[r4,#0x1c]
+7003c6b2 70bd pop {r4,r5,r6,pc}
+7003c6b4 94f91a10 ldrsb.w r1,[r4,#0x1a]
+7003c6b8 94f91c00 ldrsb.w r0,[r4,#0x1c]
+7003c6bc 8142 cmp r1,r0
+7003c6be f8da bge 0x7003c6b2
+7003c6c0 0846 mov r0,r1
+7003c6c2 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c6c4 FUN_7003c6c4
+7003c6c4 10b5 push {r4,lr}
+7003c6c6 0446 mov r4,r0
+7003c6c8 fef746fa bl 0x7003ab58
+7003c6cc 38b1 cbz r0,0x7003c6de
+7003c6ce c4ebc410 rsb r0,r4,r4, lsl #0x7
+7003c6d2 0749 ldr r1,[0x7003c6f0]
+7003c6d4 00eb4420 add.w r0,r0,r4, lsl #0x9
+7003c6d8 01eb4000 add.w r0,r1,r0, lsl #0x1
+7003c6dc 10bd pop {r4,pc}
+7003c6de c4ebc400 rsb r0,r4,r4, lsl #0x3
+7003c6e2 0449 ldr r1,[0x7003c6f4]
+7003c6e4 00eb8410 add.w r0,r0,r4, lsl #0x6
+7003c6e8 01ebc000 add.w r0,r1,r0, lsl #0x3
+7003c6ec 10bd pop {r4,pc}
+
+FUNCTION 7003c720 FUN_7003c720
+7003c720 10b5 push {r4,lr}
+7003c722 d1f7f3ff bl 0x7000e70c
+7003c726 0028 cmp r0,#0x0
+7003c728 00d0 beq 0x7003c72c
+7003c72a 0120 movs r0,#0x1
+7003c72c 10bd pop {r4,pc}
+
+FUNCTION 7003c740 FUN_7003c740
+7003c740 10b5 push {r4,lr}
+7003c742 00f0bdfa bl 0x7003ccc0
+7003c746 90f8c800 ldrb.w r0,[r0,#0xc8]
+7003c74a 10bd pop {r4,pc}
+
+FUNCTION 7003c74c FUN_7003c74c
+7003c74c 10b5 push {r4,lr}
+7003c74e fff7d3fb bl 0x7003bef8
+7003c752 00f5e040 add.w r0,r0,#0x7000
+7003c756 90f8fe0f ldrb.w r0,[r0,#0xffe]
+7003c75a 10bd pop {r4,pc}
+
+FUNCTION 7003c75c FUN_7003c75c
+7003c75c 0148 ldr r0,[0x7003c764]
+7003c75e 007b ldrb r0,[r0,#0xc]
+7003c760 7047 bx lr
+
+FUNCTION 7003c768 FUN_7003c768
+7003c768 0148 ldr r0,[0x7003c770]
+7003c76a 407b ldrb r0,[r0,#0xd]
+7003c76c 7047 bx lr
+
+FUNCTION 7003c774 FUN_7003c774
+7003c774 0148 ldr r0,[0x7003c77c]
+7003c776 90f8f20e ldrb.w r0,[r0,#0xef2]
+7003c77a 7047 bx lr
+
+FUNCTION 7003c780 FUN_7003c780
+7003c780 40f67701 movw r1,#0x877
+7003c784 10fb01f0 smulbb r0,r0,r1
+7003c788 0349 ldr r1,[0x7003c798]
+7003c78a 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003c78e 48f21871 movw r1,#0x8718
+7003c792 0844 add r0,r1
+7003c794 7047 bx lr
+
+FUNCTION 7003c79c FUN_7003c79c
+7003c79c 40f67701 movw r1,#0x877
+7003c7a0 10fb01f0 smulbb r0,r0,r1
+7003c7a4 0349 ldr r1,[0x7003c7b4]
+7003c7a6 01eb0010 add.w r0,r1,r0, lsl #0x4
+7003c7aa 48f23071 movw r1,#0x8730
+7003c7ae 0844 add r0,r1
+7003c7b0 7047 bx lr
+
+FUNCTION 7003c7b8 FUN_7003c7b8
+7003c7b8 10b5 push {r4,lr}
+7003c7ba fff7e1ff bl 0x7003c780
+7003c7be 8078 ldrb r0,[r0,#0x2]
+7003c7c0 10bd pop {r4,pc}
+
+FUNCTION 7003c7c2 FUN_7003c7c2
+7003c7c2 00b5 push {lr}
+7003c7c4 fff798fb bl 0x7003bef8
+7003c7c8 47f62871 movw r1,#0x7f28
+7003c7cc 0844 add r0,r1
+7003c7ce 00bd pop {pc}
+
+FUNCTION 7003c7d0 FUN_7003c7d0
+700300ac 10b5 push {r4,lr}
+700300ae 0af031fb bl 0x7003a714
+700300b2 0228 cmp r0,#0x2
+700300b4 11d0 beq 0x700300da
+700300b6 0328 cmp r0,#0x3
+700300b8 11d0 beq 0x700300de
+700300ba 0428 cmp r0,#0x4
+700300bc 11d0 beq 0x700300e2
+700300be 0128 cmp r0,#0x1
+700300c0 11d0 beq 0x700300e6
+700300c2 0528 cmp r0,#0x5
+700300c4 11d0 beq 0x700300ea
+700300c6 0728 cmp r0,#0x7
+700300c8 11d0 beq 0x700300ee
+700300ca 0628 cmp r0,#0x6
+700300cc 11d0 beq 0x700300f2
+700300ce 0828 cmp r0,#0x8
+700300d0 11d0 beq 0x700300f6
+700300d2 ff28 cmp r0,#0xff
+700300d4 11d0 beq 0x700300fa
+700300d6 0120 movs r0,#0x1
+700300d8 10bd pop {r4,pc}
+700300da 0020 movs r0,#0x0
+700300dc 10bd pop {r4,pc}
+700300de 0420 movs r0,#0x4
+700300e0 10bd pop {r4,pc}
+700300e2 0620 movs r0,#0x6
+700300e4 10bd pop {r4,pc}
+700300e6 0720 movs r0,#0x7
+700300e8 10bd pop {r4,pc}
+700300ea 0820 movs r0,#0x8
+700300ec 10bd pop {r4,pc}
+700300ee 0220 movs r0,#0x2
+700300f0 10bd pop {r4,pc}
+700300f2 0920 movs r0,#0x9
+700300f4 10bd pop {r4,pc}
+700300f6 0a20 movs r0,#0xa
+700300f8 10bd pop {r4,pc}
+700300fa 0520 movs r0,#0x5
+700300fc 10bd pop {r4,pc}
+7003c7d0 10b5 push {r4,lr}
+7003c7d2 d0f763ff bl 0x7000d69c
+7003c7d6 38b1 cbz r0,0x7003c7e8
+7003c7d8 fef73efe bl 0x7003b458
+7003c7dc 0128 cmp r0,#0x1
+7003c7de 05d0 beq 0x7003c7ec
+7003c7e0 bde81040 pop.w {r4,lr}
+7003c7e4 f3f762bc b.w 0x700300ac
+7003c7e8 0520 movs r0,#0x5
+7003c7ea 10bd pop {r4,pc}
+7003c7ec 0020 movs r0,#0x0
+7003c7ee 10bd pop {r4,pc}
+
+FUNCTION 7003c7f0 FUN_7003c7f0
+7003c7f0 10b5 push {r4,lr}
+7003c7f2 d0f753ff bl 0x7000d69c
+7003c7f6 18b1 cbz r0,0x7003c800
+7003c7f8 bde81040 pop.w {r4,lr}
+7003c7fc 00f081bc b.w 0x7003d102
+7003c800 0a20 movs r0,#0xa
+7003c802 10bd pop {r4,pc}
+7003d102 70b5 push {r4,r5,r6,lr}
+7003d104 0a24 movs r4,#0xa
+7003d106 fdf705fb bl 0x7003a714
+7003d10a 0546 mov r5,r0
+7003d10c d1f75efc bl 0x7000e9cc
+7003d110 45f25532 movw r2,#0x5355
+7003d114 811a subs r1,r0,r2
+7003d116 9042 cmp r0,r2
+7003d118 23d0 beq 0x7003d162
+7003d11a 0fdc bgt 0x7003d13c
+7003d11c a0f24310 subw r0,r0,#0x143
+7003d120 b0f58040 subs.w r0,r0,#0x4000
+7003d124 1fd0 beq 0x7003d166
+7003d126 b0f5c26f cmp.w r0,#0x610
+7003d12a 24d0 beq 0x7003d176
+7003d12c b0f5506f cmp.w r0,#0xd00
+7003d130 15d0 beq 0x7003d15e
+7003d132 a0f57060 sub.w r0,r0,#0xf00
+7003d136 0738 subs r0,#0x7
+7003d138 0bd1 bne 0x7003d152
+7003d13a 18e0 b 0x7003d16e
+7003d13c b1f5f67f cmp.w r1,#0x1ec
+7003d140 13d0 beq 0x7003d16a
+7003d142 a1f54071 sub.w r1,r1,#0x300
+7003d146 ff39 subs r1,#0xff
+7003d148 13d0 beq 0x7003d172
+7003d14a a1f58071 sub.w r1,r1,#0x100
+7003d14e f939 subs r1,#0xf9
+7003d150 13d0 beq 0x7003d17a
+7003d152 a5b1 cbz r5,0x7003d17e
+7003d154 012d cmp r5,#0x1
+7003d156 12d0 beq 0x7003d17e
+7003d158 042d cmp r5,#0x4
+7003d15a 12d0 beq 0x7003d182
+7003d15c 12e0 b 0x7003d184
+7003d15e 0324 movs r4,#0x3
+7003d160 10e0 b 0x7003d184
+7003d162 0424 movs r4,#0x4
+7003d164 0ee0 b 0x7003d184
+7003d166 0524 movs r4,#0x5
+7003d168 0ce0 b 0x7003d184
+7003d16a 0624 movs r4,#0x6
+7003d16c 0ae0 b 0x7003d184
+7003d16e 0724 movs r4,#0x7
+7003d170 08e0 b 0x7003d184
+7003d172 0824 movs r4,#0x8
+7003d174 06e0 b 0x7003d184
+7003d176 0924 movs r4,#0x9
+7003d178 04e0 b 0x7003d184
+7003d17a 0124 movs r4,#0x1
+7003d17c 02e0 b 0x7003d184
+7003d17e 0024 movs r4,#0x0
+7003d180 00e0 b 0x7003d184
+7003d182 0224 movs r4,#0x2
+7003d184 2046 mov r0,r4
+7003d186 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c804 FUN_7003c804
+7003c804 70b5 push {r4,r5,r6,lr}
+7003c806 0024 movs r4,#0x0
+7003c808 0e46 mov r6,r1
+7003c80a 0546 mov r5,r0
+7003c80c d2f77efd bl 0x7000f30c
+7003c810 0a2e cmp r6,#0xa
+7003c812 08d0 beq 0x7003c826
+7003c814 761c adds r6,r6,#0x1
+7003c816 062d cmp r5,#0x6
+7003c818 f1b2 uxtb r1,r6
+7003c81a 36d2 bcs 0x7003c88a
+7003c81c dfe805f0 tbb [pc,r5]
+7003c826 0026 movs r6,#0x0
+7003c828 f5e7 b 0x7003c816
+7003c82a 5322 movs r2,#0x53
+7003c82c 11fb02f1 smulbb r1,r1,r2
+7003c830 0c18 adds r4,r1,r0
+7003c832 30e0 b 0x7003c896
+7003c834 01ebc102 add.w r2,r1,r1, lsl #0x3
+7003c838 02eb0111 add.w r1,r2,r1, lsl #0x4
+7003c83c 00eb8104 add.w r4,r0,r1, lsl #0x2
+7003c840 04f23e34 addw r4,r4,#0x33e
+7003c844 27e0 b 0x7003c896
+7003c846 01ebc102 add.w r2,r1,r1, lsl #0x3
+7003c84a 02eb0111 add.w r1,r2,r1, lsl #0x4
+7003c84e 00eb8104 add.w r4,r0,r1, lsl #0x2
+7003c852 04f22674 addw r4,r4,#0x726
+7003c856 1ee0 b 0x7003c896
+7003c858 c1eb0121 rsb r1,r1,r1, lsl #0x8
+7003c85c 0c18 adds r4,r1,r0
+7003c85e 04f60e34 addw r4,r4,#0xb0e
+7003c862 18e0 b 0x7003c896
+7003c864 c1eb0111 rsb r1,r1,r1, lsl #0x4
+7003c868 01eb8101 add.w r1,r1,r1, lsl #0x2
+7003c86c 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003c870 41f20451 movw r1,#0x1504
+7003c874 4418 adds r4,r0,r1
+7003c876 0ee0 b 0x7003c896
+7003c878 01ebc102 add.w r2,r1,r1, lsl #0x3
+7003c87c 02eb0111 add.w r1,r2,r1, lsl #0x4
+7003c880 00eb4104 add.w r4,r0,r1, lsl #0x1
+7003c884 04f5d754 add.w r4,r4,#0x1ae0
+7003c888 05e0 b 0x7003c896
+7003c88a 0120 movs r0,#0x1
+7003c88c 4ff42172 mov.w r2,#0x284
+7003c890 02a1 adr r1,[0x7003c89c]
+7003c892 24f025fd bl 0x700612e0
+7003c896 2046 mov r0,r4
+7003c898 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003c8ac FUN_7003c8ac
+7003c8ac 70b5 push {r4,r5,r6,lr}
+7003c8ae 0024 movs r4,#0x0
+7003c8b0 0e46 mov r6,r1
+7003c8b2 0546 mov r5,r0
+7003c8b4 d2f72afd bl 0x7000f30c
+7003c8b8 0a2e cmp r6,#0xa
+7003c8ba 0dd0 beq 0x7003c8d8
+7003c8bc 761c adds r6,r6,#0x1
+7003c8be 062d cmp r5,#0x6
+7003c8c0 f1b2 uxtb r1,r6
+7003c8c2 0bd0 beq 0x7003c8dc
+7003c8c4 072d cmp r5,#0x7
+7003c8c6 10d0 beq 0x7003c8ea
+7003c8c8 0120 movs r0,#0x1
+7003c8ca 40f2a322 movw r2,#0x2a3
+7003c8ce 0ba1 adr r1,[0x7003c8fc]
+7003c8d0 24f006fd bl 0x700612e0
+7003c8d4 2046 mov r0,r4
+7003c8d6 70bd pop {r4,r5,r6,pc}
+7003c8d8 0026 movs r6,#0x0
+7003c8da f0e7 b 0x7003c8be
+7003c8dc 01ebc101 add.w r1,r1,r1, lsl #0x3
+7003c8e0 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003c8e4 41f6d441 movw r1,#0x1cd4
+7003c8e8 05e0 b 0x7003c8f6
+7003c8ea 01ebc101 add.w r1,r1,r1, lsl #0x3
+7003c8ee 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003c8f2 41f65251 movw r1,#0x1d52
+7003c8f6 4418 adds r4,r0,r1
+7003c8f8 ece7 b 0x7003c8d4
+
+FUNCTION 7003c918 FUN_7003c918
+7003c918 10b5 push {r4,lr}
+7003c91a fff7edfa bl 0x7003bef8
+7003c91e 00f5e040 add.w r0,r0,#0x7000
+7003c922 90f8fb0f ldrb.w r0,[r0,#0xffb]
+7003c926 10bd pop {r4,pc}
+
+FUNCTION 7003c928 FUN_7003c928
+7003c928 10b5 push {r4,lr}
+7003c92a 00f002f8 bl 0x7003c932
+7003c92e 0078 ldrb r0,[r0,#0x0]
+7003c930 10bd pop {r4,pc}
+
+FUNCTION 7003c932 FUN_7003c932
+7003c932 10b5 push {r4,lr}
+7003c934 fff7e0fa bl 0x7003bef8
+7003c938 47f6f871 movw r1,#0x7ff8
+7003c93c 0844 add r0,r1
+7003c93e 10bd pop {r4,pc}
+
+FUNCTION 7003c940 thunk_FUN_7003c79c
+7003c940 fff72cbf b.w 0x7003c79c
+
+FUNCTION 7003c944 FUN_7003c944
+7003c944 054a ldr r2,[0x7003c95c]
+7003c946 00ebc000 add.w r0,r0,r0, lsl #0x3
+7003c94a 01eb4101 add.w r1,r1,r1, lsl #0x1
+7003c94e 02eb4000 add.w r0,r2,r0, lsl #0x1
+7003c952 00eb4100 add.w r0,r0,r1, lsl #0x1
+7003c956 1238 subs r0,#0x12
+7003c958 7047 bx lr
+
+FUNCTION 7003c960 FUN_7003c960
+7003c960 0148 ldr r0,[0x7003c968]
+7003c962 90f8020f ldrb.w r0,[r0,#0xf02]
+7003c966 7047 bx lr
+
+FUNCTION 7003c99a FUN_7003c99a
+7003c99a 10b5 push {r4,lr}
+7003c99c 00f090f9 bl 0x7003ccc0
+7003c9a0 90f89e00 ldrb.w r0,[r0,#0x9e]
+7003c9a4 10bd pop {r4,pc}
+
+FUNCTION 7003c9a8 FUN_7003c9a8
+7003c9a8 0048 ldr r0,[0x7003c9ac]
+7003c9aa 7047 bx lr
+
+FUNCTION 7003c9b0 FUN_7003c9b0
+7003c9b0 2de9f041 push {r4,r5,r6,r7,r8,lr}
+7003c9b4 6ff06304 mvn r4,#0x63
+7003c9b8 1e46 mov r6,r3
+7003c9ba 1746 mov r7,r2
+7003c9bc 0d46 mov r5,r1
+7003c9be 8046 mov r8,r0
+7003c9c0 fff7fffe bl 0x7003c7c2
+7003c9c4 90f83d00 ldrb.w r0,[r0,#0x3d]
+7003c9c8 0128 cmp r0,#0x1
+7003c9ca 07d0 beq 0x7003c9dc
+7003c9cc 3346 mov r3,r6
+7003c9ce 3a46 mov r2,r7
+7003c9d0 2946 mov r1,r5
+7003c9d2 4046 mov r0,r8
+7003c9d4 00f01cf9 bl 0x7003cc10
+7003c9d8 48b1 cbz r0,0x7003c9ee
+7003c9da 0fe0 b 0x7003c9fc
+7003c9dc 4046 mov r0,r8
+7003c9de d1f795fe bl 0x7000e70c
+7003c9e2 10b1 cbz r0,0x7003c9ea
+7003c9e4 2120 movs r0,#0x21
+7003c9e6 bde8f081 pop.w {r4,r5,r6,r7,r8,pc}
+7003c9ea 2820 movs r0,#0x28
+7003c9ec fbe7 b 0x7003c9e6
+7003c9ee 3346 mov r3,r6
+7003c9f0 3a46 mov r2,r7
+7003c9f2 2946 mov r1,r5
+7003c9f4 4046 mov r0,r8
+7003c9f6 00f038f9 bl 0x7003cc6a
+7003c9fa 38b1 cbz r0,0x7003ca0c
+7003c9fc 082d cmp r5,#0x8
+7003c9fe 1dd2 bcs 0x7003ca3c
+7003ca00 dfe805f0 tbb [pc,r5]
+7003ca0c 6ff03100 mvn r0,#0x31
+7003ca10 e9e7 b 0x7003c9e6
+7003ca12 3346 mov r3,r6
+7003ca14 3a46 mov r2,r7
+7003ca16 2946 mov r1,r5
+7003ca18 4046 mov r0,r8
+7003ca1a 00f0f9f8 bl 0x7003cc10
+7003ca1e 5321 movs r1,#0x53
+7003ca20 0246 mov r2,r0
+7003ca22 07e0 b 0x7003ca34
+7003ca24 3346 mov r3,r6
+7003ca26 3a46 mov r2,r7
+7003ca28 2946 mov r1,r5
+7003ca2a 4046 mov r0,r8
+7003ca2c 00f0f0f8 bl 0x7003cc10
+7003ca30 6421 movs r1,#0x64
+7003ca32 0246 mov r2,r0
+7003ca34 4046 mov r0,r8
+7003ca36 f7f7d3fd bl 0x700345e0
+7003ca3a 0446 mov r4,r0
+7003ca3c 4046 mov r0,r8
+7003ca3e fff7f0f9 bl 0x7003be22
+7003ca42 c179 ldrb r1,[r0,#0x7]
+7003ca44 0129 cmp r1,#0x1
+7003ca46 14d0 beq 0x7003ca72
+7003ca48 1de0 b 0x7003ca86
+7003ca4a 3346 mov r3,r6
+7003ca4c 3a46 mov r2,r7
+7003ca4e 2946 mov r1,r5
+7003ca50 4046 mov r0,r8
+7003ca52 00f0ddf8 bl 0x7003cc10
+7003ca56 9621 movs r1,#0x96
+7003ca58 0246 mov r2,r0
+7003ca5a ebe7 b 0x7003ca34
+7003ca5c 3346 mov r3,r6
+7003ca5e 3a46 mov r2,r7
+7003ca60 2946 mov r1,r5
+7003ca62 4046 mov r0,r8
+7003ca64 00f001f9 bl 0x7003cc6a
+7003ca68 0146 mov r1,r0
+7003ca6a 4046 mov r0,r8
+7003ca6c f7f7d8fd bl 0x70034620
+7003ca70 e3e7 b 0x7003ca3a
+7003ca72 017e ldrb r1,[r0,#0x18]
+7003ca74 0129 cmp r1,#0x1
+7003ca76 06d1 bne 0x7003ca86
+7003ca78 14f1640f cmn r4,#0x64
+7003ca7c 03d0 beq 0x7003ca86
+7003ca7e 007a ldrb r0,[r0,#0x8]
+7003ca80 201a subs r0,r4,r0
+7003ca82 44b2 sxtb r4,r0
+7003ca84 0ae0 b 0x7003ca9c
+7003ca86 417a ldrb r1,[r0,#0x9]
+7003ca88 0129 cmp r1,#0x1
+7003ca8a 07d1 bne 0x7003ca9c
+7003ca8c 14f1640f cmn r4,#0x64
+7003ca90 04d0 beq 0x7003ca9c
+7003ca92 90f90a00 ldrsb.w r0,[r0,#0xa]
+7003ca96 a042 cmp r0,r4
+7003ca98 00dc bgt 0x7003ca9c
+7003ca9a 0446 mov r4,r0
+7003ca9c 04ebd470 add.w r0,r4,r4, lsr #0x1f
+7003caa0 4010 asrs r0,r0,#0x1
+7003caa2 a0e7 b 0x7003c9e6
+
+FUNCTION 7003caa4 FUN_7003caa4
+7003caa4 00b5 push {lr}
+7003caa6 fff727fa bl 0x7003bef8
+7003caaa 46f64431 movw r1,#0x6b44
+7003caae 0844 add r0,r1
+7003cab0 00bd pop {pc}
+
+FUNCTION 7003cab4 FUN_7003cab4
+7003cab4 2de9f047 push {r4,r5,r6,r7,r8,r9,r10,lr}
+7003cab8 0025 movs r5,#0x0
+7003caba 1746 mov r7,r2
+7003cabc 6ff06304 mvn r4,#0x63
+7003cac0 8846 mov r8,r1
+7003cac2 ddf82090 ldr.w r9,[sp,#0x20]
+7003cac6 8246 mov r10,r0
+7003cac8 1946 mov r1,r3
+7003caca f9f775fd bl 0x700365b8
+7003cace d2f799fa bl 0x7000f004
+7003cad2 0646 mov r6,r0
+7003cad4 90f8060e ldrb.w r0,[r0,#0xe06]
+7003cad8 0028 cmp r0,#0x0
+7003cada 6fd0 beq 0x7003cbbc
+7003cadc 092f cmp r7,#0x9
+7003cade 10d0 beq 0x7003cb02
+7003cae0 0a2f cmp r7,#0xa
+7003cae2 15d0 beq 0x7003cb10
+7003cae4 7f1c adds r7,r7,#0x1
+7003cae6 fdb2 uxtb r5,r7
+7003cae8 4046 mov r0,r8
+7003caea ddf7a3ff bl 0x7001aa34
+7003caee 4349 ldr r1,[0x7003cbfc]
+7003caf0 0828 cmp r0,#0x8
+7003caf2 0746 mov r7,r0
+7003caf4 43d2 bcs 0x7003cb7e
+7003caf6 dfe800f0 tbb [pc,r0]
+7003cb02 0120 movs r0,#0x1
+7003cb04 4ff40072 mov.w r2,#0x200
+7003cb08 3da1 adr r1,[0x7003cc00]
+7003cb0a 24f0e9fb bl 0x700612e0
+7003cb0e ebe7 b 0x7003cae8
+7003cb10 0027 movs r7,#0x0
+7003cb12 e8e7 b 0x7003cae6
+7003cb14 5320 movs r0,#0x53
+7003cb16 0988 ldrh r1,[r1,#0x0]
+7003cb18 15fb00f0 smulbb r0,r5,r0
+7003cb1c 8219 adds r2,r0,r6
+7003cb1e a8eb0100 sub.w r0,r8,r1
+7003cb22 1456 ldrsb r4,[r2,r0]
+7003cb24 2be0 b 0x7003cb7e
+7003cb26 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cb2a 4988 ldrh r1,[r1,#0x2]
+7003cb2c 00eb0510 add.w r0,r0,r5, lsl #0x4
+7003cb30 06eb8002 add.w r2,r6,r0, lsl #0x2
+7003cb34 a8eb0100 sub.w r0,r8,r1
+7003cb38 1044 add r0,r2
+7003cb3a 90f93e43 ldrsb.w r4,[r0,#0x33e]
+7003cb3e 1ee0 b 0x7003cb7e
+7003cb40 c5eb0510 rsb r0,r5,r5, lsl #0x4
+7003cb44 0989 ldrh r1,[r1,#0x8]
+7003cb46 00eb8000 add.w r0,r0,r0, lsl #0x2
+7003cb4a 06eb4002 add.w r2,r6,r0, lsl #0x1
+7003cb4e a8eb0100 sub.w r0,r8,r1
+7003cb52 1044 add r0,r2
+7003cb54 90f92647 ldrsb.w r4,[r0,#0x726]
+7003cb58 11e0 b 0x7003cb7e
+7003cb5a 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cb5e 4146 mov r1,r8
+7003cb60 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003cb64 00f60250 addw r0,r0,#0xd02
+7003cb68 06e0 b 0x7003cb78
+7003cb6a 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cb6e 4146 mov r1,r8
+7003cb70 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003cb74 00f55860 add.w r0,r0,#0xd80
+7003cb78 fdf786fe bl 0x7003a888
+7003cb7c 0446 mov r4,r0
+7003cb7e 5046 mov r0,r10
+7003cb80 fff71ffe bl 0x7003c7c2
+7003cb84 90f83d00 ldrb.w r0,[r0,#0x3d]
+7003cb88 0128 cmp r0,#0x1
+7003cb8a 04d1 bne 0x7003cb96
+7003cb8c 14f1640f cmn r4,#0x64
+7003cb90 0dd1 bne 0x7003cbae
+7003cb92 012f cmp r7,#0x1
+7003cb94 0bd0 beq 0x7003cbae
+7003cb96 4946 mov r1,r9
+7003cb98 5046 mov r0,r10
+7003cb9a 00f04efa bl 0x7003d03a
+7003cb9e 7f28 cmp r0,#0x7f
+7003cba0 0fd0 beq 0x7003cbc2
+7003cba2 4946 mov r1,r9
+7003cba4 5046 mov r0,r10
+7003cba6 bde8f047 pop.w {r4,r5,r6,r7,r8,r9,r10,lr}
+7003cbaa 00f046ba b.w 0x7003d03a
+7003cbae 5046 mov r0,r10
+7003cbb0 d1f7acfd bl 0x7000e70c
+7003cbb4 18b1 cbz r0,0x7003cbbe
+7003cbb6 4320 movs r0,#0x43
+7003cbb8 bde8f087 pop.w {r4,r5,r6,r7,r8,r9,r10,pc}
+7003cbbc 1be0 b 0x7003cbf6
+7003cbbe 5020 movs r0,#0x50
+7003cbc0 fae7 b 0x7003cbb8
+7003cbc2 5046 mov r0,r10
+7003cbc4 fff72df9 bl 0x7003be22
+7003cbc8 c179 ldrb r1,[r0,#0x7]
+7003cbca 0129 cmp r1,#0x1
+7003cbcc 09d1 bne 0x7003cbe2
+7003cbce 017e ldrb r1,[r0,#0x18]
+7003cbd0 0129 cmp r1,#0x1
+7003cbd2 06d1 bne 0x7003cbe2
+7003cbd4 14f1640f cmn r4,#0x64
+7003cbd8 03d0 beq 0x7003cbe2
+7003cbda 007a ldrb r0,[r0,#0x8]
+7003cbdc 201a subs r0,r4,r0
+7003cbde 40b2 sxtb r0,r0
+7003cbe0 eae7 b 0x7003cbb8
+7003cbe2 417a ldrb r1,[r0,#0x9]
+7003cbe4 0129 cmp r1,#0x1
+7003cbe6 06d1 bne 0x7003cbf6
+7003cbe8 14f1640f cmn r4,#0x64
+7003cbec 03d0 beq 0x7003cbf6
+7003cbee 90f90a00 ldrsb.w r0,[r0,#0xa]
+7003cbf2 a042 cmp r0,r4
+7003cbf4 e0dd ble 0x7003cbb8
+7003cbf6 2046 mov r0,r4
+7003cbf8 dee7 b 0x7003cbb8
+
+FUNCTION 7003cc10 FUN_7003cc10
+7003cc10 70b5 push {r4,r5,r6,lr}
+7003cc12 0024 movs r4,#0x0
+7003cc14 1646 mov r6,r2
+7003cc16 0d46 mov r5,r1
+7003cc18 1946 mov r1,r3
+7003cc1a f9f7cdfc bl 0x700365b8
+7003cc1e d2f7f1f9 bl 0x7000f004
+7003cc22 0a2e cmp r6,#0xa
+7003cc24 07d0 beq 0x7003cc36
+7003cc26 761c adds r6,r6,#0x1
+7003cc28 f1b2 uxtb r1,r6
+7003cc2a 35b1 cbz r5,0x7003cc3a
+7003cc2c 012d cmp r5,#0x1
+7003cc2e 09d0 beq 0x7003cc44
+7003cc30 042d cmp r5,#0x4
+7003cc32 18d1 bne 0x7003cc66
+7003cc34 0fe0 b 0x7003cc56
+7003cc36 0026 movs r6,#0x0
+7003cc38 f6e7 b 0x7003cc28
+7003cc3a 5322 movs r2,#0x53
+7003cc3c 11fb02f1 smulbb r1,r1,r2
+7003cc40 0c18 adds r4,r1,r0
+7003cc42 10e0 b 0x7003cc66
+7003cc44 01ebc102 add.w r2,r1,r1, lsl #0x3
+7003cc48 02eb0111 add.w r1,r2,r1, lsl #0x4
+7003cc4c 00eb8104 add.w r4,r0,r1, lsl #0x2
+7003cc50 04f23e34 addw r4,r4,#0x33e
+7003cc54 07e0 b 0x7003cc66
+7003cc56 c1eb0111 rsb r1,r1,r1, lsl #0x4
+7003cc5a 01eb8101 add.w r1,r1,r1, lsl #0x2
+7003cc5e 00eb4104 add.w r4,r0,r1, lsl #0x1
+7003cc62 04f22674 addw r4,r4,#0x726
+7003cc66 2046 mov r0,r4
+7003cc68 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003cc6a FUN_7003cc6a
+7003cc6a 70b5 push {r4,r5,r6,lr}
+7003cc6c 0024 movs r4,#0x0
+7003cc6e 1646 mov r6,r2
+7003cc70 0d46 mov r5,r1
+7003cc72 1946 mov r1,r3
+7003cc74 f9f7a0fc bl 0x700365b8
+7003cc78 d2f7c4f9 bl 0x7000f004
+7003cc7c 0a2e cmp r6,#0xa
+7003cc7e 06d0 beq 0x7003cc8e
+7003cc80 761c adds r6,r6,#0x1
+7003cc82 062d cmp r5,#0x6
+7003cc84 f1b2 uxtb r1,r6
+7003cc86 04d0 beq 0x7003cc92
+7003cc88 072d cmp r5,#0x7
+7003cc8a 0fd1 bne 0x7003ccac
+7003cc8c 08e0 b 0x7003cca0
+7003cc8e 0026 movs r6,#0x0
+7003cc90 f7e7 b 0x7003cc82
+7003cc92 01ebc101 add.w r1,r1,r1, lsl #0x3
+7003cc96 00eb4104 add.w r4,r0,r1, lsl #0x1
+7003cc9a 04f60254 addw r4,r4,#0xd02
+7003cc9e 05e0 b 0x7003ccac
+7003cca0 01ebc101 add.w r1,r1,r1, lsl #0x3
+7003cca4 00eb4104 add.w r4,r0,r1, lsl #0x1
+7003cca8 04f55864 add.w r4,r4,#0xd80
+7003ccac 2046 mov r0,r4
+7003ccae 70bd pop {r4,r5,r6,pc}
+
+FUNCTION 7003ccb0 FUN_7003ccb0
+7003ccb0 0048 ldr r0,[0x7003ccb4]
+7003ccb2 7047 bx lr
+
+FUNCTION 7003ccb8 FUN_7003ccb8
+7003ccb8 0048 ldr r0,[0x7003ccbc]
+7003ccba 7047 bx lr
+
+FUNCTION 7003ccc0 FUN_7003ccc0
+7003ccc0 0048 ldr r0,[0x7003ccc4]
+7003ccc2 7047 bx lr
+
+FUNCTION 7003ccd4 FUN_7003ccd4
+7003ccd4 00b5 push {lr}
+7003ccd6 fff70ff9 bl 0x7003bef8
+7003ccda b0f90a00 ldrsh.w r0,[r0,#0xa]
+7003ccde 00bd pop {pc}
+
+FUNCTION 7003cce0 FUN_7003cce0
+7003cce0 10b5 push {r4,lr}
+7003cce2 c5f708f9 bl 0x70001ef6
+7003cce6 094a ldr r2,[0x7003cd0c]
+7003cce8 117a ldrb r1,[r2,#0x8]
+7003ccea 0129 cmp r1,#0x1
+7003ccec 0bd1 bne 0x7003cd06
+7003ccee 5168 ldr r1,[r2,#0x4]
+7003ccf0 8142 cmp r1,r0
+7003ccf2 04d9 bls 0x7003ccfe
+7003ccf4 1368 ldr r3,[r2,#0x0]
+7003ccf6 8342 cmp r3,r0
+7003ccf8 01d2 bcs 0x7003ccfe
+7003ccfa 1820 movs r0,#0x18
+7003ccfc 10bd pop {r4,pc}
+7003ccfe 8142 cmp r1,r0
+7003cd00 01d8 bhi 0x7003cd06
+7003cd02 0020 movs r0,#0x0
+7003cd04 1072 strb r0,[r2,#0x8]
+7003cd06 4020 movs r0,#0x40
+7003cd08 10bd pop {r4,pc}
+
+FUNCTION 7003cd10 FUN_7003cd10
+7003cd10 10b5 push {r4,lr}
+7003cd12 0024 movs r4,#0x0
+7003cd14 fff741fe bl 0x7003c99a
+7003cd18 0328 cmp r0,#0x3
+7003cd1a 02d1 bne 0x7003cd22
+7003cd1c d2f719f9 bl 0x7000ef52
+7003cd20 0446 mov r4,r0
+7003cd22 2046 mov r0,r4
+7003cd24 10bd pop {r4,pc}
+
+FUNCTION 7003cd28 FUN_7003cd28
+7003cd28 2de9f05f push {r4,r5,r6,r7,r8,r9,r10,r11,r12,lr}
+7003cd2c 0025 movs r5,#0x0
+7003cd2e 9a46 mov r10,r3
+7003cd30 6ff06304 mvn r4,#0x63
+7003cd34 9146 mov r9,r2
+7003cd36 0f46 mov r7,r1
+7003cd38 8346 mov r11,r0
+7003cd3a d2f7e7fa bl 0x7000f30c
+7003cd3e 0646 mov r6,r0
+7003cd40 5846 mov r0,r11
+7003cd42 d1f7e3fc bl 0x7000e70c
+7003cd46 0028 cmp r0,#0x0
+7003cd48 5846 mov r0,r11
+7003cd4a 04d0 beq 0x7003cd56
+7003cd4c d1f7defc bl 0x7000e70c
+7003cd50 0128 cmp r0,#0x1
+7003cd52 12d0 beq 0x7003cd7a
+7003cd54 1be0 b 0x7003cd8e
+7003cd56 fff7cff8 bl 0x7003bef8
+7003cd5a 5044 add r0,r10
+7003cd5c 00f5e040 add.w r0,r0,#0x7000
+7003cd60 90f8920a ldrb.w r0,[r0,#0xa92]
+7003cd64 0128 cmp r0,#0x1
+7003cd66 12d1 bne 0x7003cd8e
+7003cd68 5846 mov r0,r11
+7003cd6a fff7c5f8 bl 0x7003bef8
+7003cd6e 5044 add r0,r10
+7003cd70 00f5e040 add.w r0,r0,#0x7000
+7003cd74 90f8940a ldrb.w r0,[r0,#0xa94]
+7003cd78 27e0 b 0x7003cdca
+7003cd7a 5846 mov r0,r11
+7003cd7c fff7bcf8 bl 0x7003bef8
+7003cd80 5044 add r0,r10
+7003cd82 00f5e040 add.w r0,r0,#0x7000
+7003cd86 90f8730d ldrb.w r0,[r0,#0xd73]
+7003cd8a 0128 cmp r0,#0x1
+7003cd8c 15d0 beq 0x7003cdba
+7003cd8e b9f1090f cmp.w r9,#0x9
+7003cd92 1cd0 beq 0x7003cdce
+7003cd94 b9f10a0f cmp.w r9,#0xa
+7003cd98 20d0 beq 0x7003cddc
+7003cd9a 09f10100 add.w r0,r9,#0x1
+7003cd9e c5b2 uxtb r5,r0
+7003cda0 3846 mov r0,r7
+7003cda2 ddf747fe bl 0x7001aa34
+7003cda6 dff81082 ldr.w r8,[0x7003cfb8]
+7003cdaa 0828 cmp r0,#0x8
+7003cdac 7ad2 bcs 0x7003cea4
+7003cdae dfe800f0 tbb [pc,r0]
+7003cdba 5846 mov r0,r11
+7003cdbc fff79cf8 bl 0x7003bef8
+7003cdc0 5044 add r0,r10
+7003cdc2 00f5e040 add.w r0,r0,#0x7000
+7003cdc6 90f8750d ldrb.w r0,[r0,#0xd75]
+7003cdca 4000 lsls r0,r0,#0x1
+7003cdcc e5e0 b 0x7003cf9a
+7003cdce 0120 movs r0,#0x1
+7003cdd0 40f23d12 movw r2,#0x13d
+7003cdd4 79a1 adr r1,[0x7003cfbc]
+7003cdd6 24f083fa bl 0x700612e0
+7003cdda e1e7 b 0x7003cda0
+7003cddc 0020 movs r0,#0x0
+7003cdde dee7 b 0x7003cd9e
+7003cde0 5320 movs r0,#0x53
+7003cde2 b8f80010 ldrh.w r1,[r8,#0x0]
+7003cde6 15fb00f0 smulbb r0,r5,r0
+7003cdea 791a subs r1,r7,r1
+7003cdec 3044 add r0,r6
+7003cdee 4456 ldrsb r4,[r0,r1]
+7003cdf0 8be0 b 0x7003cf0a
+7003cdf2 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cdf6 b8f80210 ldrh.w r1,[r8,#0x2]
+7003cdfa 00eb0510 add.w r0,r0,r5, lsl #0x4
+7003cdfe 791a subs r1,r7,r1
+7003ce00 06eb8000 add.w r0,r6,r0, lsl #0x2
+7003ce04 0844 add r0,r1
+7003ce06 90f93e43 ldrsb.w r4,[r0,#0x33e]
+7003ce0a 7ee0 b 0x7003cf0a
+7003ce0c 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003ce10 b8f80410 ldrh.w r1,[r8,#0x4]
+7003ce14 00eb0510 add.w r0,r0,r5, lsl #0x4
+7003ce18 791a subs r1,r7,r1
+7003ce1a 06eb8000 add.w r0,r6,r0, lsl #0x2
+7003ce1e 0844 add r0,r1
+7003ce20 90f92647 ldrsb.w r4,[r0,#0x726]
+7003ce24 71e0 b 0x7003cf0a
+7003ce26 b8f80610 ldrh.w r1,[r8,#0x6]
+7003ce2a c5eb0520 rsb r0,r5,r5, lsl #0x8
+7003ce2e 3044 add r0,r6
+7003ce30 791a subs r1,r7,r1
+7003ce32 0844 add r0,r1
+7003ce34 90f90e4b ldrsb.w r4,[r0,#0xb0e]
+7003ce38 67e0 b 0x7003cf0a
+7003ce3a c5eb0510 rsb r0,r5,r5, lsl #0x4
+7003ce3e b8f80810 ldrh.w r1,[r8,#0x8]
+7003ce42 41f20454 movw r4,#0x1504
+7003ce46 00eb8000 add.w r0,r0,r0, lsl #0x2
+7003ce4a 791a subs r1,r7,r1
+7003ce4c 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003ce50 0844 add r0,r1
+7003ce52 0457 ldrsb r4,[r0,r4]
+7003ce54 d0f73cff bl 0x7000dcd0
+7003ce58 a0f52841 sub.w r1,r0,#0xa800
+7003ce5c c139 subs r1,#0xc1
+7003ce5e 05d0 beq 0x7003ce6c
+7003ce60 d0f736ff bl 0x7000dcd0
+7003ce64 a0f52841 sub.w r1,r0,#0xa800
+7003ce68 c939 subs r1,#0xc9
+7003ce6a 4ed1 bne 0x7003cf0a
+7003ce6c d0f71cfc bl 0x7000d6a8
+7003ce70 0528 cmp r0,#0x5
+7003ce72 4ad1 bne 0x7003cf0a
+7003ce74 b9f1050f cmp.w r9,#0x5
+7003ce78 47d1 bne 0x7003cf0a
+7003ce7a 5846 mov r0,r11
+7003ce7c fff72aff bl 0x7003ccd4
+7003ce80 524d ldr r5,[0x7003cfcc]
+7003ce82 6428 cmp r0,#0x64
+7003ce84 03db blt 0x7003ce8e
+7003ce86 6878 ldrb r0,[r5,#0x1]
+7003ce88 08b9 cbnz r0,0x7003ce8e
+7003ce8a 0120 movs r0,#0x1
+7003ce8c 6870 strb r0,[r5,#0x1]
+7003ce8e 5846 mov r0,r11
+7003ce90 fff720ff bl 0x7003ccd4
+7003ce94 5028 cmp r0,#0x50
+7003ce96 6878 ldrb r0,[r5,#0x1]
+7003ce98 05da bge 0x7003cea6
+7003ce9a 0128 cmp r0,#0x1
+7003ce9c 35d1 bne 0x7003cf0a
+7003ce9e 0020 movs r0,#0x0
+7003cea0 6870 strb r0,[r5,#0x1]
+7003cea2 32e0 b 0x7003cf0a
+7003cea4 2be0 b 0x7003cefe
+7003cea6 0128 cmp r0,#0x1
+7003cea8 2fd1 bne 0x7003cf0a
+7003ceaa b8f80800 ldrh.w r0,[r8,#0x8]
+7003ceae 4749 ldr r1,[0x7003cfcc]
+7003ceb0 381a subs r0,r7,r0
+7003ceb2 0831 adds r1,#0x8
+7003ceb4 085c ldrb r0,[r1,r0]
+7003ceb6 2044 add r0,r4
+7003ceb8 44b2 sxtb r4,r0
+7003ceba 26e0 b 0x7003cf0a
+7003cebc 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cec0 b8f80a10 ldrh.w r1,[r8,#0xa]
+7003cec4 00eb0510 add.w r0,r0,r5, lsl #0x4
+7003cec8 4ff4d754 mov.w r4,#0x1ae0
+7003cecc 791a subs r1,r7,r1
+7003cece 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003ced2 0844 add r0,r1
+7003ced4 0457 ldrsb r4,[r0,r4]
+7003ced6 18e0 b 0x7003cf0a
+7003ced8 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003cedc 41f6d441 movw r1,#0x1cd4
+7003cee0 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003cee4 05e0 b 0x7003cef2
+7003cee6 05ebc500 add.w r0,r5,r5, lsl #0x3
+7003ceea 41f65251 movw r1,#0x1d52
+7003ceee 06eb4000 add.w r0,r6,r0, lsl #0x1
+7003cef2 0844 add r0,r1
+7003cef4 3946 mov r1,r7
+7003cef6 fdf7c7fc bl 0x7003a888
+7003cefa 0446 mov r4,r0
+7003cefc 05e0 b 0x7003cf0a
+7003cefe 0120 movs r0,#0x1
+7003cf00 4ff4c472 mov.w r2,#0x188
+7003cf04 2da1 adr r1,[0x7003cfbc]
+7003cf06 24f0ebf9 bl 0x700612e0
+7003cf0a 5846 mov r0,r11
+7003cf0c fff759fc bl 0x7003c7c2
+7003cf10 90f83d00 ldrb.w r0,[r0,#0x3d]
+7003cf14 0128 cmp r0,#0x1
+7003cf16 0bd1 bne 0x7003cf30
+7003cf18 14f1640f cmn r4,#0x64
+7003cf1c 08d0 beq 0x7003cf30
+7003cf1e 5846 mov r0,r11
+7003cf20 d1f7f4fb bl 0x7000e70c
+7003cf24 10b1 cbz r0,0x7003cf2c
+7003cf26 5020 movs r0,#0x50
+7003cf28 bde8f09f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,r12,pc}
+7003cf2c 4320 movs r0,#0x43
+7003cf2e fbe7 b 0x7003cf28
+7003cf30 5846 mov r0,r11
+7003cf32 fef776ff bl 0x7003be22
+7003cf36 0546 mov r5,r0
+7003cf38 5846 mov r0,r11
+7003cf3a d1f7e7fb bl 0x7000e70c
+7003cf3e 90b9 cbnz r0,0x7003cf66
+7003cf40 fef78afa bl 0x7003b458
+7003cf44 0128 cmp r0,#0x1
+7003cf46 0ed1 bne 0x7003cf66
+7003cf48 14f1640f cmn r4,#0x64
+7003cf4c 0bd0 beq 0x7003cf66
+7003cf4e 687a ldrb r0,[r5,#0x9]
+7003cf50 0128 cmp r0,#0x1
+7003cf52 05d0 beq 0x7003cf60
+7003cf54 5846 mov r0,r11
+7003cf56 fff734fc bl 0x7003c7c2
+7003cf5a 90f9c800 ldrsb.w r0,[r0,#0xc8]
+7003cf5e e3e7 b 0x7003cf28
+7003cf60 95f90a00 ldrsb.w r0,[r5,#0xa]
+7003cf64 e0e7 b 0x7003cf28
+7003cf66 5146 mov r1,r10
+7003cf68 5846 mov r0,r11
+7003cf6a 00f066f8 bl 0x7003d03a
+7003cf6e 7f28 cmp r0,#0x7f
+7003cf70 05d0 beq 0x7003cf7e
+7003cf72 5146 mov r1,r10
+7003cf74 5846 mov r0,r11
+7003cf76 bde8f05f pop.w {r4,r5,r6,r7,r8,r9,r10,r11,r12,lr}
+7003cf7a 00f05eb8 b.w 0x7003d03a
+7003cf7e 5846 mov r0,r11
+7003cf80 fef74fff bl 0x7003be22
+7003cf84 c179 ldrb r1,[r0,#0x7]
+7003cf86 0129 cmp r1,#0x1
+7003cf88 09d1 bne 0x7003cf9e
+7003cf8a 017e ldrb r1,[r0,#0x18]
+7003cf8c 0129 cmp r1,#0x1
+7003cf8e 06d1 bne 0x7003cf9e
+7003cf90 14f1640f cmn r4,#0x64
+7003cf94 03d0 beq 0x7003cf9e
+7003cf96 007a ldrb r0,[r0,#0x8]
+7003cf98 201a subs r0,r4,r0
+7003cf9a 40b2 sxtb r0,r0
+7003cf9c c4e7 b 0x7003cf28
+7003cf9e 417a ldrb r1,[r0,#0x9]
+7003cfa0 0129 cmp r1,#0x1
+7003cfa2 06d1 bne 0x7003cfb2
+7003cfa4 14f1640f cmn r4,#0x64
+7003cfa8 03d0 beq 0x7003cfb2
+7003cfaa 90f90a00 ldrsb.w r0,[r0,#0xa]
+7003cfae a042 cmp r0,r4
+7003cfb0 badd ble 0x7003cf28
+7003cfb2 2046 mov r0,r4
+7003cfb4 b8e7 b 0x7003cf28
+
+FUNCTION 7003cfd0 FUN_7003cfd0
+7003cfd0 10b5 push {r4,lr}
+7003cfd2 fff775fe bl 0x7003ccc0
+7003cfd6 90f8cd00 ldrb.w r0,[r0,#0xcd]
+7003cfda 10bd pop {r4,pc}
+
+FUNCTION 7003cfdc FUN_7003cfdc
+7003cfdc 10b5 push {r4,lr}
+7003cfde fff76ffe bl 0x7003ccc0
+7003cfe2 90f8cd00 ldrb.w r0,[r0,#0xcd]
+7003cfe6 10bd pop {r4,pc}
+
+FUNCTION 7003cfe8 FUN_7003cfe8
+7003cfe8 70b5 push {r4,r5,r6,lr}
+7003cfea 0d46 mov r5,r1
+7003cfec 0646 mov r6,r0
+7003cfee d1f78dfb bl 0x7000e70c
+7003cff2 0024 movs r4,#0x0
+7003cff4 4db1 cbz r5,0x7003d00a
+7003cff6 48b1 cbz r0,0x7003d00c
+7003cff8 0021 movs r1,#0x0
+7003cffa 3046 mov r0,r6
+7003cffc 08f0c6f8 bl 0x7004518c
+7003d000 0078 ldrb r0,[r0,#0x0]
+7003d002 c0f3c004 ubfx r4,r0,#0x3,#0x1
+7003d006 2046 mov r0,r4
+7003d008 70bd pop {r4,r5,r6,pc}
+7003d00a 18b1 cbz r0,0x7003d014
+7003d00c 3046 mov r0,r6
+7003d00e 08f083f8 bl 0x70045118
+7003d012 f5e7 b 0x7003d000
+7003d014 0025 movs r5,#0x0
+7003d016 3046 mov r0,r6
+7003d018 2946 mov r1,r5
+7003d01a d1f73dfa bl 0x7000e498
+7003d01e 38b1 cbz r0,0x7003d030
+7003d020 2946 mov r1,r5
+7003d022 3046 mov r0,r6
+7003d024 08f0b2f8 bl 0x7004518c
+7003d028 0078 ldrb r0,[r0,#0x0]
+7003d02a c0f3c000 ubfx r0,r0,#0x3,#0x1
+7003d02e 0443 orrs r4,r0
+7003d030 6d1c adds r5,r5,#0x1
+7003d032 edb2 uxtb r5,r5
+7003d034 042d cmp r5,#0x4
+7003d036 eed3 bcc 0x7003d016
+7003d038 e5e7 b 0x7003d006
+
+FUNCTION 7003d03a FUN_7003d03a
+7003d03a 70b5 push {r4,r5,r6,lr}
+7003d03c 0c46 mov r4,r1
+7003d03e 0546 mov r5,r0
+7003d040 d1f764fb bl 0x7000e70c
+7003d044 0028 cmp r0,#0x0
+7003d046 2846 mov r0,r5
+7003d048 04d0 beq 0x7003d054
+7003d04a d1f75ffb bl 0x7000e70c
+7003d04e 0128 cmp r0,#0x1
+7003d050 12d0 beq 0x7003d078
+7003d052 1be0 b 0x7003d08c
+7003d054 fef750ff bl 0x7003bef8
+7003d058 2044 add r0,r4
+7003d05a 00f5e040 add.w r0,r0,#0x7000
+7003d05e 90f8920a ldrb.w r0,[r0,#0xa92]
+7003d062 0128 cmp r0,#0x1
+7003d064 12d1 bne 0x7003d08c
+7003d066 2846 mov r0,r5
+7003d068 fef746ff bl 0x7003bef8
+7003d06c 2044 add r0,r4
+7003d06e 00f5e040 add.w r0,r0,#0x7000
+7003d072 90f8940a ldrb.w r0,[r0,#0xa94]
+7003d076 13e0 b 0x7003d0a0
+7003d078 2846 mov r0,r5

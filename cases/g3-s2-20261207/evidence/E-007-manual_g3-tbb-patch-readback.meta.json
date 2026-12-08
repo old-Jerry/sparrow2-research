@@ -1,0 +1,8 @@
+{
+  "id": "E-007",
+  "file": "E-007-manual_g3-tbb-patch-readback.txt",
+  "sha256": "d60791c8898827f5ae92e1632fb73fa148f494f6061e20d28f8313a6c4adb8ca",
+  "prevHash": "a53bd27b9b3f293dc246d399aa83a3c9b1132ef27e77c637625de86ea94466c0",
+  "tool": "manual_g3-tbb-patch-readback",
+  "ts": "2026-12-07T14:59:03.230Z"
+}

@@ -1,0 +1,84 @@
+{
+  "captured_at": "2026-12-07T22:58:19.744623+08:00",
+  "device": {
+    "product": "e3t_zv902",
+    "build": "10.00.59.40",
+    "display": "PD1A.180720.031/29020"
+  },
+  "method": "volatile LK console hexdump after stock fastboot staging; tbb dispatch byte 0x6110bcc9=0x57 prevents ap chain",
+  "regions": [
+    {
+      "region": "lk_bllk",
+      "addr": "0x61100000",
+      "len": 87088,
+      "sha256": "8896cacb4d65c8604f14b51e4893054117dbc236f1690a8c71efc6ff90e96ce2",
+      "entropy": 7.24,
+      "zero_frac": 0.0664
+    },
+    {
+      "region": "lk_blfa",
+      "addr": "0x57000",
+      "len": 128,
+      "sha256": "06721d2d9b5e8c8986d9c2c65f2a4e238f0ec61e26fce386f633d5119a52be12",
+      "entropy": 6.666,
+      "zero_frac": 0.0
+    },
+    {
+      "region": "ap_bllk",
+      "addr": "0x400",
+      "len": 326048,
+      "sha256": "27596243cca71a0ed1b17208ad5eb2f67a7fce37beebe4526ef78aa3a922d78f",
+      "entropy": 6.9497,
+      "zero_frac": 0.0911
+    },
+    {
+      "region": "cp_bllk",
+      "addr": "0x70000000",
+      "len": 524288,
+      "sha256": "ffc573f0c4b8f229c9a342c8e036bc8c13df2e578fc3511921314c2c201708a1",
+      "entropy": 6.9159,
+      "zero_frac": 0.0611
+    },
+    {
+      "region": "cp_seg1",
+      "addr": "0x73078000",
+      "len": 32768,
+      "sha256": "2273fee1bc6435270e43ad454c0213f70f4ce5aa5077f6c1b4f6255b1cb9c542",
+      "entropy": 7.6074,
+      "zero_frac": 0.087
+    },
+    {
+      "region": "l1c_bllk",
+      "addr": "0x71000000",
+      "len": 524288,
+      "sha256": "23dc6bd13ff201373b5bbd693785eca8459eebdf29fea8bd82b373bd3f24c517",
+      "entropy": 5.365,
+      "zero_frac": 0.3959
+    },
+    {
+      "region": "l1c_seg1",
+      "addr": "0x73018000",
+      "len": 295168,
+      "sha256": "006682f47bd8a2f95d2ca72ce9791f9dd4d8e99065654e6f878761d5d47acc04",
+      "entropy": 7.0604,
+      "zero_frac": 0.0748
+    },
+    {
+      "region": "dsp_bllk",
+      "addr": "0x73200000",
+      "len": 244800,
+      "sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+      "entropy": 6.2384,
+      "zero_frac": 0.0709
+    },
+    {
+      "region": "scp_blm0",
+      "addr": "0x62000000",
+      "len": 46188,
+      "sha256": "a2f2029810bd13cb8d537fb260cc982769530b3de292f2d79db09bdd3ad3a9cc",
+      "entropy": 6.6719,
+      "zero_frac": 0.1691
+    }
+  ],
+  "total_bytes": 2080764
+}

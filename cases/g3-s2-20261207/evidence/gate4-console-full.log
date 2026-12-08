@@ -1,0 +1,115 @@
+3155 /tmp/lk.log
+---
+i:fastboot: download:00020000
+i:fastboot: flash:modem-pub_key
+i:se_product_lcs
+i:fastboot: download:0000b6e0
+i:fastboot: flash:modem-sparrow-scp
+i:verify secure image ...
+i:begin verify image:scp
+i:kick off scp...
+i:verify success.
+i:fastboot: download:00000050
+i:fastboot: flash:modem-sparrow-info
+i:verify success.
+i:fastboot: download:00068860
+i:fastboot: flash:modem-sparrow-amt
+i:the image_len is 0x68800, the cmds_len is 0x30 
+i:current version is 1.3
+i:the count_sum is 0x1
+i:the code is: 0x4a3f!
+i:cmd-addr 0x73005000, cmd-len 0x68800 , cpy_addr 0x61128050
+i:the count is 0
+i:crc check success!i:copy images done, it has 1 image
+i:verify success.
+i:fastboot: download:0001e170
+i:fastboot: flash:modem-sparrow-pwr
+i:the image_len is 0x1e000, the cmds_len is 0x140 
+i:current version is 1.3
+i:the count_sum is 0xf
+i:the code is: 0x4a42!
+i:the count is 0
+i:the code is: 0x4a42!
+i:the count is 1
+i:the code is: 0x4a42!
+i:the count is 2
+i:the code is: 0x4a42!
+i:the count is 3
+i:the code is: 0x4a42!
+i:the count is 4
+i:the code is: 0x4a42!
+i:cmd-addr 0x73000000, cmd-len 0x2000 , cpy_addr 0x61132160
+i:the count is 5
+i:the code is: 0x4a42!
+i:the count is 6
+i:the code is: 0x4a42!
+i:the count is 7
+i:the code is: 0x4a42!
+i:the count is 8
+i:the code is: 0x4a42!
+i:the count is 9
+i:the code is: 0x4a42!
+i:the count is 10
+i:the code is: 0x4a42!
+i:the count is 11
+i:the code is: 0x4a42!
+i:the count is 12
+i:the code is: 0x4a42!
+i:the count is 13
+i:the code is: 0x4a42!
+i:the count is 14
+i:crc check success!i:copy images done, it has 1 image
+i:verify success.
+i:fastboot: download:00000460
+i:fastboot: flash:modem-sparrow-cpnvram
+i:the image_len is 0x400, the cmds_len is 0x30 
+i:current version is 1.3
+i:the count_sum is 0x1
+i:the code is: 0x4a3f!
+i:cmd-addr 0x61000800, cmd-len 0x400 , cpy_addr 0x61128050
+i:the count is 0
+i:crc check success!i:copy images done, it has 1 image
+i:verify success.
+i:fastboot: download:00002860
+i:fastboot: flash:modem-sparrow-rfnvram
+i:the image_len is 0x2800, the cmds_len is 0x30 
+i:current version is 1.3
+i:the count_sum is 0x1
+i:the code is: 0x4a3f!
+i:cmd-addr 0x73002800, cmd-len 0x2800 , cpy_addr 0x61128050
+i:the count is 0
+i:crc check success!i:copy images done, it has 1 image
+i:verify success.
+i:verify success.
+i:fastboot: download:00000360
+i:fastboot: flash:modem-sparrow-ipc
+i:the image_len is 0x300, the cmds_len is 0x30 
+i:current version is 1.3
+i:the count_sum is 0x1
+i:the code is: 0x4a3f!
+i:cmd-addr 0x61000000, cmd-len 0x300 , cpy_addr 0x61128050
+i:the count is 0
+i:crc check success!i:copy images done, it has 1 image
+i:verify success.
+i:fastboot: download:0003bea0
+i:fastboot: flash:modem-sparrow-dsp
+i:verify secure image ...
+i:begin verify image:dsp
+i:verify success.
+i:fastboot: download:00096fe0
+i:fastboot: flash:modem-sparrow-l1c
+i:lcs should be production
+i:verify secure image ...
+i:begin verify image:l1c
+no key slot for id=0x45494346
+i:kick off l1c...
+i:verify success.
+i:fastboot: download:0006ba80
+i:fastboot: flash:modem-sparrow-cp
+i:verify secure image ...
+i:begin verify image:cp
+no key slot for id=0x45494254
+no key slot for id=0x45494b54
+no key slot for id=0x45494346
+i:kick off cp...
+i:verify success.

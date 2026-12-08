@@ -1,0 +1,8 @@
+{
+  "id": "E-003",
+  "file": "E-003-manual_g3-restore-receipt.txt",
+  "sha256": "3346c5c31d13ca70502e7318d049d212745d9f32d2b52684f66c0ce6e6225df0",
+  "prevHash": "3b34590b88672d20d353280c41bffe56d52bc936a5fc9144d2759ea981c62dda",
+  "tool": "manual_g3-restore-receipt",
+  "ts": "2026-12-07T14:58:57.178Z"
+}

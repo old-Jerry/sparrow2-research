@@ -1,0 +1,9 @@
+PASS: 9/9 RAM bin length+SHA256 match original manifest
+manifest SHA256=94b13c7e1943266e1df38edbffbfe649f538931cf106ec357415a283510f0a75 (no independent expected digest supplied)
+PASS: 6/6 original containers retain recorded SHA256 and ciphertext payload digest
+PASS: 10/10 requested reports; final three sections; 52 local links; exact evidence tag spelling
+PASS: 152 function/entry records; address/loadVA consistent and within declared chunks; counts={'LK': 69, 'AP': 12, 'CP': 23, 'L1C': 32, 'SCP': 16}
+Unique (core, execution VA)=147
+PASS: recorded successful CP/L1C scatter-derived outputs match lengths+SHA256
+PASS: independent Unicorn comparison receipt = L1C11/11 + CP3; CP fourth explicitly not validated
+PASS: AP explicit file-offset/VA arithmetic

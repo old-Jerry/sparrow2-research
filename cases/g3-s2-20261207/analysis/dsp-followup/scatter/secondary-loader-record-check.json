@@ -1,0 +1,107 @@
+[
+  {
+    "region": "0x73100000",
+    "words": [
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "first_candidate_length": 0,
+    "first_candidate_destination": "0x0",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x73190000",
+    "words": [
+      "0x0",
+      "0x1",
+      "0x3",
+      "0x5",
+      "0x8"
+    ],
+    "first_candidate_length": 1,
+    "first_candidate_destination": "0x3",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x73191f70",
+    "words": [
+      "0x7ff",
+      "0x7fb",
+      "0x7f5",
+      "0x7ec",
+      "0x7e1"
+    ],
+    "first_candidate_length": 2043,
+    "first_candidate_destination": "0x7f5",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x731d0000",
+    "words": [
+      "0x2d4d2b",
+      "0xd2b2d4",
+      "0x2d42d4",
+      "0x2d4d2b",
+      "0x2d4d2b"
+    ],
+    "first_candidate_length": 13808340,
+    "first_candidate_destination": "0x2d42d4",
+    "fits_declared_block": false,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x731d1b24",
+    "words": [
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "first_candidate_length": 0,
+    "first_candidate_destination": "0x0",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x733c6000",
+    "words": [
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "first_candidate_length": 0,
+    "first_candidate_destination": "0x0",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  },
+  {
+    "region": "0x731d5c00",
+    "words": [
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0",
+      "0x0"
+    ],
+    "first_candidate_length": 0,
+    "first_candidate_destination": "0x0",
+    "fits_declared_block": true,
+    "references_73340000": [],
+    "data_offset": "0x20"
+  }
+]

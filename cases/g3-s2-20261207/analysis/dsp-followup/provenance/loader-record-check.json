@@ -1,0 +1,53 @@
+{
+  "target": "0x73340000",
+  "current_dsp_first_record": {
+    "first_word": "0xa80037",
+    "length": "0x940034",
+    "destination": "0xa40039",
+    "next_record_offset": "0x940054",
+    "next_record_load_va": "0x73b40054",
+    "within_captured_chunk": false,
+    "initial_bytes_hex": "37 00 a8 00 34 00 94 00 39 00 a4 00 34 00 8f 00 39 00 9f 00 35 00 8c 00 3a 00 9b 00 37 00 87 00"
+  },
+  "all_nine_ram_target_field_candidates": [
+    {
+      "file": "ap_bllk.bin",
+      "destination_field_offset": "0x30e18",
+      "load_va": "0x31218",
+      "record_start_offset": "0x30e10",
+      "first_word": "0xe7f12000",
+      "length": "0x73200000",
+      "destination": "0x73340000",
+      "fits_this_dump": false,
+      "record_prefix_hex": "00 20 f1 e7 00 00 20 73 00 00 34 73 45 52 52 4f 52 3a 69 6d 20 72 65 61 64 20 25 75 2d 25 75 20"
+    },
+    {
+      "file": "ap_bllk.bin",
+      "destination_field_offset": "0x30edc",
+      "load_va": "0x312dc",
+      "record_start_offset": "0x30ed4",
+      "first_word": "0xe7f12000",
+      "length": "0x73200000",
+      "destination": "0x73340000",
+      "fits_this_dump": false,
+      "record_prefix_hex": "00 20 f1 e7 00 00 20 73 00 00 34 73 45 52 52 4f 52 3a 69 6d 20 77 72 69 74 65 20 25 75 2d 25 75"
+    },
+    {
+      "file": "l1c_bllk.bin",
+      "destination_field_offset": "0x1b418",
+      "load_va": "0x7101b418",
+      "record_start_offset": "0x1b410",
+      "first_word": "0x50013000",
+      "length": "0x73200000",
+      "destination": "0x73340000",
+      "fits_this_dump": false,
+      "record_prefix_hex": "00 30 01 50 00 00 20 73 00 00 34 73 00 00 0d 50 4f f4 7a 71 88 42 00 d9 08 46 40 f2 33 31 48 43"
+    }
+  ],
+  "bounded_candidates": [],
+  "limits": [
+    "真实1b340没有源块上界检查；离开本文件不等于已证明硬件fault/return0",
+    "目标字段搜索不识别无记录头的裸DSP指令或不同目的地址程序",
+    "包含dump超出声明chunk的RAM尾部，但不把尾部归属原镜像"
+  ]
+}

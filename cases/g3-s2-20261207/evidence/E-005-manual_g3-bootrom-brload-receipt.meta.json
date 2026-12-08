@@ -1,0 +1,8 @@
+{
+  "id": "E-005",
+  "file": "E-005-manual_g3-bootrom-brload-receipt.txt",
+  "sha256": "7e0eaac3d5bb24b4874af043b2c79ec1acb43df4084d15f4613f66a896d06072",
+  "prevHash": "285cd7655af34205e0d656f352b4402d93f179ab3f54c6bd5db95c3fee9290ec",
+  "tool": "manual_g3-bootrom-brload-receipt",
+  "ts": "2026-12-07T14:59:03.208Z"
+}

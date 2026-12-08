@@ -1,0 +1,153 @@
+地址,核,命名,一句话职责,证据,装载VA,地址说明
+0x61100074,LK,check_parameter_crc_inferred,初值3692的表驱动CRC并比较尾部两字节,lk_bllk.bin:+0x74 / VA0x61100074; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100074,执行VA与所取字节的装载VA一致
+0x611000bc,LK,ap_global_reset_inferred,输出日志并写全局控制寄存器,lk_bllk.bin:+0xbc / VA0x611000bc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611000bc,执行VA与所取字节的装载VA一致
+0x611000e4,LK,platform_halt_inferred,关闭IRQ、选择全局复位或WFI等待,lk_bllk.bin:+0xe4 / VA0x611000e4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611000e4,执行VA与所取字节的装载VA一致
+0x6110012c,LK,disable_irq_before_boot_ap,关闭IRQ与SysTick使能,lk_bllk.bin:+0x12c / VA0x6110012c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110012c,执行VA与所取字节的装载VA一致
+0x611001f0,LK,platform_init_inferred,硬件版本及平台外设初始化,lk_bllk.bin:+0x1f0 / VA0x611001f0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611001f0,执行VA与所取字节的装载VA一致
+0x61100298,LK,platform_early_init_inferred,初始化平台并读取复位原因,lk_bllk.bin:+0x298 / VA0x61100298; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100298,执行VA与所取字节的装载VA一致
+0x611002fc,LK,execute_sdrh_command_inferred,执行宽度寄存器操作、等待、延时和复制命令,lk_bllk.bin:+0x2fc / VA0x611002fc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611002fc,执行VA与所取字节的装载VA一致
+0x61100524,LK,validate_execute_sdrh_commands_inferred,验证参数header并遍历20B记录,lk_bllk.bin:+0x524 / VA0x61100524; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100524,执行VA与所取字节的装载VA一致
+0x611006b4,LK,prepare_security_transfer_inferred,构造SAAK及四个SEC ROOT等label派生输出，清零临时数据,lk_bllk.bin:+6b4..abf,0x611006b4,执行VA与所取字节的装载VA一致
+0x61100acc,LK,arch_early_init_inferred,配置VTOR及NVIC/系统异常优先级,lk_bllk.bin:+0xacc / VA0x61100acc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100acc,执行VA与所取字节的装载VA一致
+0x61100b60,LK,arch_init_inferred,启用架构功能并输出CONTROL状态,lk_bllk.bin:+0xb60 / VA0x61100b60; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100b60,执行VA与所取字节的装载VA一致
+0x61100bb8,LK,chain_vectors_inferred,读取向量SP/Reset、设置当前SP并BX,lk_bllk.bin:+0xbb8 / VA0x61100bb8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100bb8,执行VA与所取字节的装载VA一致
+0x61100bdc,LK,dump_exception_frame_inferred,按固定寄存器帧布局打印r0-r12/LR/PC/PSR,lk_bllk.bin:+0xbdc / VA0x61100bdc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100bdc,执行VA与所取字节的装载VA一致
+0x61100c40,LK,hardfault_handler_inferred,打印异常帧与SCB状态后halt,lk_bllk.bin:+0xc40 / VA0x61100c40; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100c40,执行VA与所取字节的装载VA一致
+0x61100c70,LK,memmanage_handler_inferred,解析CFSR与MMFAR后halt,lk_bllk.bin:+0xc70 / VA0x61100c70; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100c70,执行VA与所取字节的装载VA一致
+0x61100cec,LK,busfault_handler_inferred,打印总线异常帧并halt,lk_bllk.bin:+0xcec / VA0x61100cec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100cec,执行VA与所取字节的装载VA一致
+0x61100d08,LK,usagefault_handler_inferred,解析CFSR高半并halt,lk_bllk.bin:+0xd08 / VA0x61100d08; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100d08,执行VA与所取字节的装载VA一致
+0x61100da4,LK,hardfault_vector_wrapper,保存r4-r11并进入C fault处理,lk_bllk.bin:+0xda4 / VA0x61100da4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100da4,执行VA与所取字节的装载VA一致
+0x61100dae,LK,memmanage_vector_wrapper,保存r4-r11并进入内存异常处理,lk_bllk.bin:+0xdae / VA0x61100dae; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100dae,执行VA与所取字节的装载VA一致
+0x61100db8,LK,busfault_vector_wrapper,保存r4-r11并进入总线异常处理,lk_bllk.bin:+0xdb8 / VA0x61100db8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100db8,执行VA与所取字节的装载VA一致
+0x61100dc2,LK,usagefault_vector_wrapper,保存r4-r11并进入用法异常处理,lk_bllk.bin:+0xdc2 / VA0x61100dc2; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100dc2,执行VA与所取字节的装载VA一致
+0x61100de0,LK,reset_handler,有条件初始化data、清BSS后进入lk_main,lk_bllk.bin:+0xde0 / VA0x61100de0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100de0,执行VA与所取字节的装载VA一致
+0x61100f4c,LK,run_init_hooks_inferred,按flags和level选择16B hook记录调用,lk_bllk.bin:+0xf4c / VA0x61100f4c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100f4c,执行VA与所取字节的装载VA一致
+0x61100fec,LK,bootstrap2_inferred,完成arch/platform/target和apps初始化,lk_bllk.bin:+0xfec / VA0x61100fec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61100fec,执行VA与所取字节的装载VA一致
+0x6110106c,LK,lk_main_inferred,初始化LK子系统并创建bootstrap2线程,lk_bllk.bin:+0x106c / VA0x6110106c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110106c,执行VA与所取字节的装载VA一致
+0x61101168,LK,apps_init_inferred,遍历20B app记录初始化并启动线程,lk_bllk.bin:+0x1168 / VA0x61101168; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61101168,执行VA与所取字节的装载VA一致
+0x611011d0,LK,fastboot_entry_inferred,打印entry日志后进入命令循环,lk_bllk.bin:+0x11d0 / VA0x611011d0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611011d0,执行VA与所取字节的装载VA一致
+0x611011ec,LK,fastboot_init_inferred,注册命令并建立transport,lk_bllk.bin:+0x11ec / VA0x611011ec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611011ec,执行VA与所取字节的装载VA一致
+0x6110186e,LK,crypto_engine_config_inferred,配置49318000引擎密钥IV模式,lk_bllk.bin:+186e..1907,0x6110186e,执行VA与所取字节的装载VA一致
+0x61101918,LK,crypto_engine_stream_inferred,读写引擎FIFO,lk_bllk.bin:+1918..1993,0x61101918,执行VA与所取字节的装载VA一致
+0x61101994,LK,crypto_engine_finish_inferred,等待状态并读取32B digest,lk_bllk.bin:+1994..19d5,0x61101994,执行VA与所取字节的装载VA一致
+0x61101e74,LK,thread_create_inferred,分配栈及初始化线程控制块,lk_bllk.bin:+0x1e74 / VA0x61101e74; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61101e74,执行VA与所取字节的装载VA一致
+0x61101edc,LK,thread_resume_inferred,将线程转入可运行队列,lk_bllk.bin:+0x1edc / VA0x61101edc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61101edc,执行VA与所取字节的装载VA一致
+0x61101fe0,LK,thread_bootstrap_init_inferred,初始化线程队列与bootstrap线程结构,lk_bllk.bin:+0x1fe0 / VA0x61101fe0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61101fe0,执行VA与所取字节的装载VA一致
+0x611020b0,LK,thread_become_idle_inferred,调度后在空闲路径WFI,lk_bllk.bin:+0x20b0 / VA0x611020b0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611020b0,执行VA与所取字节的装载VA一致
+0x61102ba8,LK,console_chain_inferred,控制台chain命令调用向量链装helper,lk_bllk.bin:+0x2ba8 / VA0x61102ba8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61102ba8,执行VA与所取字节的装载VA一致
+0x61102e50,LK,efuse_group_read_inferred,通过48043008/48043018选择并读取group,lk_bllk.bin:+2e50..2e8d,0x61102e50,执行VA与所取字节的装载VA一致
+0x611036b4,LK,prepare_usb_mode_register_inferred,向40005034写10000的bootmode条件动作,lk_bllk.bin:+0x36b4 / VA0x611036b4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611036b4,执行VA与所取字节的装载VA一致
+0x611036c4,LK,get_boot_mode_inferred,根据4804003c状态形成F0-F3 bootmode,lk_bllk.bin:+0x36c4 / VA0x611036c4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611036c4,执行VA与所取字节的装载VA一致
+0x61103730,LK,boot_verify_init_inferred,选择安全mode、设公钥callback并派生key组,lk_bllk.bin:+3730..3873,0x61103730,执行VA与所取字节的装载VA一致
+0x611038bc,LK,boot_verify_inferred,获取公钥并校验hash、注册PRAK和key组后调用IM*H验证,lk_bllk.bin:+38bc..39e5,0x611038bc,执行VA与所取字节的装载VA一致
+0x61103a10,LK,antirollback_init_stub_inferred,常量return0,lk_bllk.bin:+3a10:00207047,0x61103a10,执行VA与所取字节的装载VA一致
+0x61103a14,LK,antirollback_verify_stub_inferred,常量return0,lk_bllk.bin:+3a14:00207047,0x61103a14,执行VA与所取字节的装载VA一致
+0x61103f14,LK,partition_record_commit_inferred,递增通用记录序号、重算CRC并写交替副本,lk_bllk.bin:+3f14..3fc9,0x61103f14,执行VA与所取字节的装载VA一致
+0x61103fd8,LK,partition_ram_buffer_inferred,将crashcnt等名称映射到RAM缓存,lk_bllk.bin:+3fd8..405d,0x61103fd8,执行VA与所取字节的装载VA一致
+0x61107094,LK,panic_inferred,输出caller和可变参数后进入halt,lk_bllk.bin:+0x7094 / VA0x61107094; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61107094,执行VA与所取字节的装载VA一致
+0x611070e8,LK,log_level_printf_inferred,按有符号level过滤并输出前缀与格式化文本,lk_bllk.bin:+0x70e8 / VA0x611070e8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611070e8,执行VA与所取字节的装载VA一致
+0x611076fc,LK,fastboot_command_loop_inferred,等待64B命令、匹配前缀并分派callback,lk_bllk.bin:+0x76fc / VA0x611076fc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x611076fc,执行VA与所取字节的装载VA一致
+0x61107828,LK,fastboot_transport_init_inferred,设置transport函数表及端点请求对象,lk_bllk.bin:+0x7828 / VA0x61107828; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61107828,执行VA与所取字节的装载VA一致
+0x611079c8,LK,pubkey_ram_callback_inferred,从61118cc8复制0x400字节,lk_bllk.bin:+79c8..79e5;+79e8,0x611079c8,执行VA与所取字节的装载VA一致
+0x61107a4c,LK,classify_modem_partition_inferred,比较分区名并返回分派id,lk_bllk.bin:+0x7a4c / VA0x61107a4c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61107a4c,执行VA与所取字节的装载VA一致
+0x61108568,LK,fastboot_register_commands_inferred,注册命令和getvar字段,lk_bllk.bin:+0x8568 / VA0x61108568; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x61108568,执行VA与所取字节的装载VA一致
+0x6110a408,LK,rsa3072_verify_inferred,384B签名与96word模幂运算,lk_bllk.bin:+a408..a55f,0x6110a408,执行VA与所取字节的装载VA一致
+0x6110a78c,LK,counter_cmac_kdf_inferred,以counter/label/context/长度构造CMAC输入,lk_bllk.bin:+a78c..a863,0x6110a78c,执行VA与所取字节的装载VA一致
+0x6110ac88,LK,crypto_oneshot_inferred,配置/流式处理/完成硬件crypto会话,lk_bllk.bin:+ac88..accb,0x6110ac88,执行VA与所取字节的装载VA一致
+0x6110acd0,LK,verify_signature_inferred,调用RSA3072验证并规范化返回值,lk_bllk.bin:+acd0..acf3,0x6110acd0,执行VA与所取字节的装载VA一致
+0x6110ada8,LK,copy_plain_chunks_inferred,不解密分支按chunk记录复制,lk_bllk.bin:+ada8..ae55,0x6110ada8,执行VA与所取字节的装载VA一致
+0x6110ae64,LK,decrypt_chunks_and_digest_inferred,解scramble并按chunk目标处理payload、比较处理链digest与header字段（该字段匹配密文payload）,lk_bllk.bin:+ae64..b041,0x6110ae64,执行VA与所取字节的装载VA一致
+0x6110b078,LK,verify_imah_inferred,校验头、RSA签名后调用payload处理,lk_bllk.bin:+b078..b213,0x6110b078,执行VA与所取字节的装载VA一致
+0x6110b248,LK,check_destination_range_inferred,检查目标起止是否包含于允许区间表,lk_bllk.bin:+0xb248 / VA0x6110b248; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110b248,执行VA与所取字节的装载VA一致
+0x6110b284,LK,keyslot_lookup_inferred,在RSA与对称槽阵列按id查找,lk_bllk.bin:+b284..b2c9,0x6110b284,执行VA与所取字节的装载VA一致
+0x6110b2e4,LK,keyslot_insert_inferred,验证key结构并占用空槽，满槽报no key slot,lk_bllk.bin:+b2e4..b38b,0x6110b2e4,执行VA与所取字节的装载VA一致
+0x6110b39c,LK,keyslot_lookup_material_inferred,查key并返回slot+20材料指针,lk_bllk.bin:+b39c..b3b7,0x6110b39c,执行VA与所取字节的装载VA一致
+0x6110b3b8,LK,derive_image_key_group_inferred,按label/id组调用CMAC型KDF,lk_bllk.bin:+b3b8..b43b,0x6110b3b8,执行VA与所取字节的装载VA一致
+0x6110b454,LK,register_image_key_group_inferred,注册派生key组，忽略单次注册返回值,lk_bllk.bin:+b454..b497,0x6110b454,执行VA与所取字节的装载VA一致
+0x6110bb70,LK,verify_secure_wrapper_inferred,读取镜像长度及名字后调用boot_verify,lk_bllk.bin:+0xbb70 / VA0x6110bb70; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110bb70,执行VA与所取字节的装载VA一致
+0x6110bba8,LK,parse_sdrh_groups_inferred,处理SDRH分组与命令脚本并核验CRC,lk_bllk.bin:+0xbba8 / VA0x6110bba8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110bba8,执行VA与所取字节的装载VA一致
+0x6110bc64,LK,stage_sdrh_wrapper_inferred,外层参数镜像装载包装,lk_bllk.bin:+0xbc64 / VA0x6110bc64; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110bc64,执行VA与所取字节的装载VA一致
+0x6110bc84,LK,secure_stage_and_dispatch_inferred,统一验证装载后TBB分派AP链装和三个核kickoff,lk_bllk.bin:+0xbc84 / VA0x6110bc84; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt,0x6110bc84,执行VA与所取字节的装载VA一致
+0x0000112e,AP,fault_capture,保存普通及浮点上下文,ap_bllk.bin:+0xd2e,0x0000112e,执行VA与所取字节的装载VA一致
+0x0000121a,AP,common_fault_entry,汇合异常handler并决定恢复,ap_bllk.bin:+0xe1a,0x0000121a,执行VA与所取字节的装载VA一致
+0x000037dc,AP,Reset_Handler,设置VTOR并启动runtime,ap_bllk.bin:+0x33dc,0x000037dc,执行VA与所取字节的装载VA一致
+0x0000587c,AP,log_dispatch,格式化限长后调用level回调并入输出队列,ap_bllk.bin:+0x547c;VA0x587c,0x0000587c,执行VA与所取字节的装载VA一致
+0x0000902c,AP,app_main_task_init,从0x48098配置创建主任务,ap_bllk.bin:+0x8c2c,0x0000902c,执行VA与所取字节的装载VA一致
+0x00009ff8,AP,board_initialize,平台与IPC初始化,ap_bllk.bin:+0x9bf8,0x00009ff8,执行VA与所取字节的装载VA一致
+0x0000a3bc,AP,soft_wdt_init,初始化表中软watchdog回调,ap_bllk.bin:+0x9fbc,0x0000a3bc,执行VA与所取字节的装载VA一致
+0x00027744,AP,ap_main,初始化内核和软件timer后启动调度,ap_bllk.bin:+0x27344,0x00027744,执行VA与所取字节的装载VA一致
+0x00027d6c,AP,app_main_entry,按返回值初始化board/protocol/hdvt/gfsk,ap_bllk.bin:+0x2796c,0x00027d6c,执行VA与所取字节的装载VA一致
+0x000355b0,AP,usb_manage_init0,注册USB管理实例0,ap_bllk.bin:+0x351b0,0x000355b0,执行VA与所取字节的装载VA一致
+0x000355f8,AP,usb_manage_init1,注册USB管理实例1,ap_bllk.bin:+0x351f8,0x000355f8,执行VA与所取字节的装载VA一致
+0x0003ddb8,AP,workqueue_init,从name=wq的0x4599c配置创建工作队列服务,ap_bllk.bin:+0x3d9b8,0x0003ddb8,执行VA与所取字节的装载VA一致
+0x000005d8,CP,Reset_Handler,低地址MSP与reset初始化后进入C runtime,cp_bllk.bin:+0x5d8,0x700005d8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00000f4a,CP,cp_scheduler_start,建立初始任务和上下文,cp_bllk.bin:+0xf4a,0x70000f4a,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00001dba,CP,os_sysd,任务/IRQ表注册入口,cp_bllk.bin:+0x6841c entry=0x1dbb; local=0x1dba,0x70001dba,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00002db4,CP,cp_main,调用调度器初始化,cp_bllk.bin:+0x2db4,0x70002db4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000034a4,CP,cp_cpu_init,VTOR/FPU/MPU/cache初始化,cp_bllk.bin:+0x34a4,0x700034a4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000034ec,CP,ap2cp,任务/IRQ表注册入口,cp_bllk.bin:+0x68550 entry=0x34ed; local=0x34ec,0x700034ec,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0000353c,CP,log_recv,任务/IRQ表注册入口,cp_bllk.bin:+0x684e0 entry=0x353d; local=0x353c,0x7000353c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003654,CP,hlc,任务/IRQ表注册入口,cp_bllk.bin:+0x684fc entry=0x3655; local=0x3654,0x70003654,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003b3c,CP,hmac,任务/IRQ表注册入口,cp_bllk.bin:+0x685a4 entry=0x3b3d; local=0x3b3c,0x70003b3c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003bc0,CP,Idle,任务/IRQ表注册入口,cp_bllk.bin:+0x68400 entry=0x3bc1; local=0x3bc0,0x70003bc0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003bcc,CP,l1c2cp,任务/IRQ表注册入口,cp_bllk.bin:+0x68534 entry=0x3bcd; local=0x3bcc,0x70003bcc,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003da4,CP,lmac,任务/IRQ表注册入口,cp_bllk.bin:+0x6856c entry=0x3da5; local=0x3da4,0x70003da4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003e58,CP,mac0_int,任务/IRQ表注册入口,cp_bllk.bin:+0x68454 entry=0x3e59; local=0x3e58,0x70003e58,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003e58,CP,mac1_int,任务/IRQ表注册入口,cp_bllk.bin:+0x68470 entry=0x3e59; local=0x3e58,0x70003e58,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003e58,CP,mac2_int,任务/IRQ表注册入口,cp_bllk.bin:+0x6848c entry=0x3e59; local=0x3e58,0x70003e58,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003e58,CP,mac3_int,任务/IRQ表注册入口,cp_bllk.bin:+0x684a8 entry=0x3e59; local=0x3e58,0x70003e58,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003ea0,CP,mac_rx,任务/IRQ表注册入口,cp_bllk.bin:+0x68588 entry=0x3ea1; local=0x3ea0,0x70003ea0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003f44,CP,mac_sche_int,任务/IRQ表注册入口,cp_bllk.bin:+0x684c4 entry=0x3f45; local=0x3f44,0x70003f44,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0000400c,CP,platform,任务/IRQ表注册入口,cp_bllk.bin:+0x68518 entry=0x400d; local=0x400c,0x7000400c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00004070,CP,Timer0_Int,任务/IRQ表注册入口,cp_bllk.bin:+0x68438 entry=0x4071; local=0x4070,0x70004070,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0000c1fc,CP,channel_send_candidate,检查channel descriptor并发送,cp_bllk.bin:+0xc1fc,0x7000c1fc,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0000c260,CP,channel_notify_candidate,检查descriptor并调用传输primitive,cp_bllk.bin:+0xc260,0x7000c260,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000612e0,CP,cp_assert,保留首次错误并发RTOS错误通知,cp_bllk.bin:+0x612e0,0x700612e0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00000688,L1C,Reset_Handler,先调用L1C2初始化再进runtime,l1c_bllk.bin:+0x688,0x71000688,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00001f7a,L1C,os_sysd,任务/IRQ表注册入口,l1c_bllk.bin:+0x487fc entry=0x1f7b; local=0x1f7a,0x71001f7a,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003da4,L1C,l1c_main,启动内核调度初始化,l1c_bllk.bin:+0x3da4,0x71003da4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000071e8,L1C,cch0_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x48888 entry=0x71e9; local=0x71e8,0x710071e8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00007220,L1C,cch1_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x488a4 entry=0x7221; local=0x7220,0x71007220,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00008f2e,L1C,ce0_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x488f8 entry=0x8f2f; local=0x8f2e,0x71008f2e,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00009188,L1C,ce1_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x48914 entry=0x9189; local=0x9188,0x71009188,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00016720,L1C,sch0_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x488c0 entry=0x16721; local=0x16720,0x71016720,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00016924,L1C,rx_buffer_config_candidate,按参数对73200000/73280000区编缓冲表,l1c_bllk.bin:+0x16924,0x71016924,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00017458,L1C,txbrp0_int0,任务/IRQ表注册入口,l1c_bllk.bin:+0x48930 entry=0x17459; local=0x17458,0x71017458,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00017474,L1C,txbrp1_int0,任务/IRQ表注册入口,l1c_bllk.bin:+0x4894c entry=0x17475; local=0x17474,0x71017474,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000185c0,L1C,txdfe_int0,任务/IRQ表注册入口,l1c_bllk.bin:+0x48968 entry=0x185c1; local=0x185c0,0x710185c0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0001876c,L1C,txdfe_int0,任务/IRQ表注册入口,l1c_bllk.bin:+0x48984 entry=0x1876d; local=0x1876c,0x7101876c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0001befc,L1C,Int0 Process,任务/IRQ表注册入口,l1c_bllk.bin:+0x489a0 entry=0x1befd; local=0x1befc,0x7101befc,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0001befc,L1C,Int1 Process,任务/IRQ表注册入口,l1c_bllk.bin:+0x489bc entry=0x1befd; local=0x1befc,0x7101befc,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0001befc,L1C,Int2 Process,任务/IRQ表注册入口,l1c_bllk.bin:+0x489d8 entry=0x1befd; local=0x1befc,0x7101befc,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00036f5c,L1C,rxdfe_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x488dc entry=0x36f5d; local=0x36f5c,0x71036f5c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000422ec,L1C,rfc_core2_err,任务/IRQ表注册入口,l1c_bllk.bin:+0x48850 entry=0x422ed; local=0x422ec,0x710422ec,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000422f2,L1C,rfc_core2_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x48834 entry=0x422f3; local=0x422f2,0x710422f2,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044338,L1C,Idle,任务/IRQ表注册入口,l1c_bllk.bin:+0x487e0 entry=0x44339; local=0x44338,0x71044338,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0004433c,L1C,cp_2_l1c,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a80 entry=0x4433d; local=0x4433c,0x7104433c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044450,L1C,dsp_2_l1c,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a9c entry=0x44451; local=0x44450,0x71044450,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044564,L1C,l1c_measure,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a48 entry=0x44565; local=0x44564,0x71044564,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0004471c,L1C,l1c_para_calc,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a2c entry=0x4471d; local=0x4471c,0x7104471c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0004476c,L1C,l1c_period,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a10 entry=0x4476d; local=0x4476c,0x7104476c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044af4,L1C,l1c_urgent,任务/IRQ表注册入口,l1c_bllk.bin:+0x489f4 entry=0x44af5; local=0x44af4,0x71044af4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044df0,L1C,mac4_int,任务/IRQ表注册入口,l1c_bllk.bin:+0x4886c entry=0x44df1; local=0x44df0,0x71044df0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00044e20,L1C,Timer0_Int,任务/IRQ表注册入口,l1c_bllk.bin:+0x48818 entry=0x44e21; local=0x44e20,0x71044e20,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00045780,L1C,l1c_assert,cache维护及断言日志与错误记录,l1c_bllk.bin:+0x45780,0x71045780,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00046884,L1C,fault_recovery_mmio,故障循环中写4805200c和500110xx,l1c_bllk.bin:+0x46884,0x71046884,核内VA；对应转储装载视图另列（不认证总线别名）
+0x730188ac,L1C,l1c_cpu_init,第二块中的平台/VTOR/MPU初始化,l1c_seg1+0x8ac,0x730188ac,执行VA与所取字节的装载VA一致
+0x7304497c,L1C,l1c_background,任务/IRQ表注册入口,l1c_bllk.bin:+0x48a64 entry=0x7304497d; local=0x7304497c,0x7304497c,执行VA与所取字节的装载VA一致
+0x000000e8,SCP,Reset_Handler,初始化内存并进入框架,scp_blm0.bin:+0xe8,0x620000e8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000003d8,SCP,fault_dump,输出硬件栈帧与stack dump,scp_blm0.bin:+0x3d8,0x620003d8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000006b0,SCP,scp_main,平台初始化与模块框架启动,scp_blm0.bin:+0x6b0,0x620006b0,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00000c10,SCP,fwk_module_init,模块和元素初始化/绑定/start,scp_blm0.bin:+0xc10,0x62000c10,核内VA；对应转储装载视图另列（不认证总线别名）
+0x0000191c,SCP,fwk_thread_init,建立48B事件对象池,scp_blm0.bin:+0x191c,0x6200191c,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00001984,SCP,fwk_event_loop,双pending队列及module callback分发,scp_blm0.bin:+0x1984,0x62001984,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00001b80,SCP,fwk_thread_put_event,校验并复制事件入队,scp_blm0.bin:+0x1b80,0x62001b80,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000024f8,SCP,pd_list,列电源域命令,scp_blm0.bin:+0x24f8,0x620024f8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00002504,SCP,pd_get,查询电源域状态命令,scp_blm0.bin:+0x2504,0x62002504,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000026b4,SCP,pd_set,设置电源域状态命令,scp_blm0.bin:+0x26b4,0x620026b4,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003708,SCP,panic_console,配置panic控制台prompt与入口,scp_blm0.bin:+0x3708,0x62003708,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00003a10,SCP,fwk_log_error,框架错误日志包装,scp_blm0.bin:+0x3a10,0x62003a10,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000042c8,SCP,log_printf,按bitmask过滤日志并格式化输出,scp_blm0.bin:+0x42c8,0x620042c8,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00004408,SCP,scmi_dispatch,读取transport header/payload并分发协议,scp_blm0.bin:+0x4408,0x62004408,核内VA；对应转储装载视图另列（不认证总线别名）
+0x00006328,SCP,pd_start,电源域模块start,scp_blm0.bin:+0x6328,0x62006328,核内VA；对应转储装载视图另列（不认证总线别名）
+0x000079ec,SCP,m0_wdt_exception,一次性dump后写watchdog寄存器,scp_blm0.bin:+0x79ec,0x620079ec,核内VA；对应转储装载视图另列（不认证总线别名）

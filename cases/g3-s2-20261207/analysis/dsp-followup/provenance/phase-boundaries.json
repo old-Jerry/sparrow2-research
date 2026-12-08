@@ -1,0 +1,73 @@
+{
+  "source_sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+  "dtype": "<i2",
+  "frame_stride": 8,
+  "lanes": [
+    2,
+    3
+  ],
+  "complex_definition": "lane2 + 1j*lane3 (numerical diagnostic; not confirmed physical I/Q)",
+  "reference_increment_rad": 0.5093187471030695,
+  "chunk_bytes_assumed": 4096,
+  "all_boundaries": 59,
+  "late_condition": "transition destination file_offset > 0x4000",
+  "numpy_version": "2.4.6",
+  "late_boundary": {
+    "count": 55,
+    "quantiles_rad": [
+      5.711849952638737e-05,
+      0.004723044504394314,
+      0.008017381862381101,
+      0.010788042534325276,
+      0.01666124555374269,
+      0.02117435047080954,
+      0.02423319825334891
+    ],
+    "fraction_gt_0_5_rad": 0.0
+  },
+  "late_other": {
+    "count": 28496,
+    "quantiles_rad": [
+      0.0,
+      0.0031625418161950747,
+      0.006749616403489367,
+      0.01156281782484829,
+      0.016542813821124852,
+      0.01956625019670383,
+      0.036568449721749836
+    ],
+    "fraction_gt_0_5_rad": 0.0
+  },
+  "early_boundary_errors": [
+    {
+      "file_offset": "0x1000",
+      "load_va": "0x73201000",
+      "phase_increment_rad": 1.948238362119924,
+      "reference_error_rad": 1.4389196150168546
+    },
+    {
+      "file_offset": "0x2000",
+      "load_va": "0x73202000",
+      "phase_increment_rad": 0.6767369475568605,
+      "reference_error_rad": 0.16741820045379108
+    },
+    {
+      "file_offset": "0x3000",
+      "load_va": "0x73203000",
+      "phase_increment_rad": 0.510198084695649,
+      "reference_error_rad": 0.000879337592579521
+    },
+    {
+      "file_offset": "0x4000",
+      "load_va": "0x73204000",
+      "phase_increment_rad": 0.49341011913467375,
+      "reference_error_rad": 0.015908627968395702
+    }
+  ],
+  "limits": [
+    "4KiB is dumper default, historical CLI chunk-size override not preserved",
+    "phase continuity does not prove no DMA, nor prove original DSP image identity",
+    "early boundaries at 0x1000 and 0x2000 show larger phase errors; no unique causal attribution",
+    "no conclusion that DMA kept writing throughout UART dump"
+  ]
+}

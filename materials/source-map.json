@@ -1,0 +1,1820 @@
+[
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/report.md",
+    "repository": "cases/g3-s2-20261207/report.md",
+    "source_sha256": "7b5b5bb9e3766586341ae15f13314ec33772214f70a5d984fd699772e1676e6a",
+    "export_sha256": "7b5b5bb9e3766586341ae15f13314ec33772214f70a5d984fd699772e1676e6a",
+    "bytes": 8022,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/ap_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/ap_bllk.bin",
+    "source_sha256": "27596243cca71a0ed1b17208ad5eb2f67a7fce37beebe4526ef78aa3a922d78f",
+    "export_sha256": "27596243cca71a0ed1b17208ad5eb2f67a7fce37beebe4526ef78aa3a922d78f",
+    "bytes": 326048,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/cp_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/cp_bllk.bin",
+    "source_sha256": "ffc573f0c4b8f229c9a342c8e036bc8c13df2e578fc3511921314c2c201708a1",
+    "export_sha256": "ffc573f0c4b8f229c9a342c8e036bc8c13df2e578fc3511921314c2c201708a1",
+    "bytes": 524288,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/cp_seg1.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/cp_seg1.bin",
+    "source_sha256": "2273fee1bc6435270e43ad454c0213f70f4ce5aa5077f6c1b4f6255b1cb9c542",
+    "export_sha256": "2273fee1bc6435270e43ad454c0213f70f4ce5aa5077f6c1b4f6255b1cb9c542",
+    "bytes": 32768,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/dsp_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/dsp_bllk.bin",
+    "source_sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+    "export_sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+    "bytes": 244800,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/l1c_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/l1c_bllk.bin",
+    "source_sha256": "23dc6bd13ff201373b5bbd693785eca8459eebdf29fea8bd82b373bd3f24c517",
+    "export_sha256": "23dc6bd13ff201373b5bbd693785eca8459eebdf29fea8bd82b373bd3f24c517",
+    "bytes": 524288,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/l1c_seg1.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/l1c_seg1.bin",
+    "source_sha256": "006682f47bd8a2f95d2ca72ce9791f9dd4d8e99065654e6f878761d5d47acc04",
+    "export_sha256": "006682f47bd8a2f95d2ca72ce9791f9dd4d8e99065654e6f878761d5d47acc04",
+    "bytes": 295168,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/lk_blfa.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/lk_blfa.bin",
+    "source_sha256": "06721d2d9b5e8c8986d9c2c65f2a4e238f0ec61e26fce386f633d5119a52be12",
+    "export_sha256": "06721d2d9b5e8c8986d9c2c65f2a4e238f0ec61e26fce386f633d5119a52be12",
+    "bytes": 128,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/lk_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/lk_bllk.bin",
+    "source_sha256": "8896cacb4d65c8604f14b51e4893054117dbc236f1690a8c71efc6ff90e96ce2",
+    "export_sha256": "8896cacb4d65c8604f14b51e4893054117dbc236f1690a8c71efc6ff90e96ce2",
+    "bytes": 87088,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/manifest.json",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/manifest.json",
+    "source_sha256": "94b13c7e1943266e1df38edbffbfe649f538931cf106ec357415a283510f0a75",
+    "export_sha256": "94b13c7e1943266e1df38edbffbfe649f538931cf106ec357415a283510f0a75",
+    "bytes": 2338,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_final/scp_blm0.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_final/scp_blm0.bin",
+    "source_sha256": "a2f2029810bd13cb8d537fb260cc982769530b3de292f2d79db09bdd3ad3a9cc",
+    "export_sha256": "a2f2029810bd13cb8d537fb260cc982769530b3de292f2d79db09bdd3ad3a9cc",
+    "bytes": 46188,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_rest/dsp_bllk.bin",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_rest/dsp_bllk.bin",
+    "source_sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+    "export_sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+    "bytes": 244800,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/artifacts/g3_s2_rest/lk_uart_stage.log",
+    "repository": "cases/g3-s2-20261207/artifacts/g3_s2_rest/lk_uart_stage.log",
+    "source_sha256": "28ae1e62f08d09019e90659c1f0830f2d84ea88f22efa7574ebfd2f845e09285",
+    "export_sha256": "28ae1e62f08d09019e90659c1f0830f2d84ea88f22efa7574ebfd2f845e09285",
+    "bytes": 599,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-001-manual_g3-s2-ram-manifest.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-001-manual_g3-s2-ram-manifest.meta.json",
+    "source_sha256": "6cd48eba8c0711641dc1c994345fb2a9faabf90bd1e76ab6bf72a4fd554dfafa",
+    "export_sha256": "6cd48eba8c0711641dc1c994345fb2a9faabf90bd1e76ab6bf72a4fd554dfafa",
+    "bytes": 248,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-001-manual_g3-s2-ram-manifest.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-001-manual_g3-s2-ram-manifest.txt",
+    "source_sha256": "ebd5813cefcc045d2e616a437ff72fc127a796b04834805e3b6581d26cafba65",
+    "export_sha256": "ebd5813cefcc045d2e616a437ff72fc127a796b04834805e3b6581d26cafba65",
+    "bytes": 2533,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-002-manual_g3-lk-verify-kickoff-log.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-002-manual_g3-lk-verify-kickoff-log.meta.json",
+    "source_sha256": "a09e5adbb27398455d4156c7c25389ad9c009da178e68557f78eef29edf30ff5",
+    "export_sha256": "a09e5adbb27398455d4156c7c25389ad9c009da178e68557f78eef29edf30ff5",
+    "bytes": 317,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-002-manual_g3-lk-verify-kickoff-log.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-002-manual_g3-lk-verify-kickoff-log.txt",
+    "source_sha256": "3b34590b88672d20d353280c41bffe56d52bc936a5fc9144d2759ea981c62dda",
+    "export_sha256": "3b34590b88672d20d353280c41bffe56d52bc936a5fc9144d2759ea981c62dda",
+    "bytes": 3385,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-003-manual_g3-restore-receipt.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-003-manual_g3-restore-receipt.meta.json",
+    "source_sha256": "3d22bb102b27b143d3dbec314cb720243061edd17328b06fa7bd0589c2158bd4",
+    "export_sha256": "3d22bb102b27b143d3dbec314cb720243061edd17328b06fa7bd0589c2158bd4",
+    "bytes": 305,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-003-manual_g3-restore-receipt.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-003-manual_g3-restore-receipt.txt",
+    "source_sha256": "3346c5c31d13ca70502e7318d049d212745d9f32d2b52684f66c0ce6e6225df0",
+    "export_sha256": "3346c5c31d13ca70502e7318d049d212745d9f32d2b52684f66c0ce6e6225df0",
+    "bytes": 610,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-004-manual_g3-gate0-identity-tty.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-004-manual_g3-gate0-identity-tty.meta.json",
+    "source_sha256": "0277040ed646f806c23ac758de3d32615181b9e01c516a2fdb64e15eb5764444",
+    "export_sha256": "0277040ed646f806c23ac758de3d32615181b9e01c516a2fdb64e15eb5764444",
+    "bytes": 311,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-004-manual_g3-gate0-identity-tty.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-004-manual_g3-gate0-identity-tty.txt",
+    "source_sha256": "285cd7655af34205e0d656f352b4402d93f179ab3f54c6bd5db95c3fee9290ec",
+    "export_sha256": "285cd7655af34205e0d656f352b4402d93f179ab3f54c6bd5db95c3fee9290ec",
+    "bytes": 1140,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-005-manual_g3-bootrom-brload-receipt.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-005-manual_g3-bootrom-brload-receipt.meta.json",
+    "source_sha256": "b0de89a20c06b87f20d3d536db393e87519497ca26357508ce5217c41f6e2f13",
+    "export_sha256": "b0de89a20c06b87f20d3d536db393e87519497ca26357508ce5217c41f6e2f13",
+    "bytes": 319,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-005-manual_g3-bootrom-brload-receipt.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-005-manual_g3-bootrom-brload-receipt.txt",
+    "source_sha256": "7e0eaac3d5bb24b4874af043b2c79ec1acb43df4084d15f4613f66a896d06072",
+    "export_sha256": "7e0eaac3d5bb24b4874af043b2c79ec1acb43df4084d15f4613f66a896d06072",
+    "bytes": 422,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-006-manual_g3-lk-console-command-table.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-006-manual_g3-lk-console-command-table.meta.json",
+    "source_sha256": "54da5dee5525ce191c7a9bba9965567f3d561035e6e85609762ac82d7bbc6ddc",
+    "export_sha256": "54da5dee5525ce191c7a9bba9965567f3d561035e6e85609762ac82d7bbc6ddc",
+    "bytes": 323,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-006-manual_g3-lk-console-command-table.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-006-manual_g3-lk-console-command-table.txt",
+    "source_sha256": "a53bd27b9b3f293dc246d399aa83a3c9b1132ef27e77c637625de86ea94466c0",
+    "export_sha256": "a53bd27b9b3f293dc246d399aa83a3c9b1132ef27e77c637625de86ea94466c0",
+    "bytes": 1188,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-007-manual_g3-tbb-patch-readback.meta.json",
+    "repository": "cases/g3-s2-20261207/evidence/E-007-manual_g3-tbb-patch-readback.meta.json",
+    "source_sha256": "a7d84baf8d8c34ae013b50420438f43b27917abc49c352260b6816c37b527217",
+    "export_sha256": "a7d84baf8d8c34ae013b50420438f43b27917abc49c352260b6816c37b527217",
+    "bytes": 311,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/E-007-manual_g3-tbb-patch-readback.txt",
+    "repository": "cases/g3-s2-20261207/evidence/E-007-manual_g3-tbb-patch-readback.txt",
+    "source_sha256": "d60791c8898827f5ae92e1632fb73fa148f494f6061e20d28f8313a6c4adb8ca",
+    "export_sha256": "d60791c8898827f5ae92e1632fb73fa148f494f6061e20d28f8313a6c4adb8ca",
+    "bytes": 261,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate3-bytes.txt",
+    "repository": "cases/g3-s2-20261207/evidence/gate3-bytes.txt",
+    "source_sha256": "dfad2b09544da1cddee0e498dc36296ed764b5eccf6429088ee30e53975bcdea",
+    "export_sha256": "dfad2b09544da1cddee0e498dc36296ed764b5eccf6429088ee30e53975bcdea",
+    "bytes": 380,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate4-console-full.log",
+    "repository": "cases/g3-s2-20261207/evidence/gate4-console-full.log",
+    "source_sha256": "912bb606a9964b7faf434b74e27dd3bbd22bd4c9777f6ebbeec2bab631c73f1f",
+    "export_sha256": "912bb606a9964b7faf434b74e27dd3bbd22bd4c9777f6ebbeec2bab631c73f1f",
+    "bytes": 3194,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate4-device-hashes.txt",
+    "repository": "cases/g3-s2-20261207/evidence/gate4-device-hashes.txt",
+    "source_sha256": "1a1c6033fc01af26c03666d359a5e6601b82d5eff294271c4d3d43cb66c0483e",
+    "export_sha256": "1a1c6033fc01af26c03666d359a5e6601b82d5eff294271c4d3d43cb66c0483e",
+    "bytes": 1068,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate4-flashall.log",
+    "repository": "cases/g3-s2-20261207/evidence/gate4-flashall.log",
+    "source_sha256": "3e0a794998c26b37cb25e2c373e25f706779feb4c0a0295ee464ff59fb11c525",
+    "export_sha256": "3e0a794998c26b37cb25e2c373e25f706779feb4c0a0295ee464ff59fb11c525",
+    "bytes": 858,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate4-inputs.txt",
+    "repository": "cases/g3-s2-20261207/evidence/gate4-inputs.txt",
+    "source_sha256": "fac1efa9bd439fae4046e06d6ac0ff74778337f7226ac407a927773e2f9a2f41",
+    "export_sha256": "fac1efa9bd439fae4046e06d6ac0ff74778337f7226ac407a927773e2f9a2f41",
+    "bytes": 2065,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/lk-help.txt",
+    "repository": "cases/g3-s2-20261207/evidence/lk-help.txt",
+    "source_sha256": "d8a74d908c00d155814e170ae696b8373ad339f5cd0d2211a68022f504edc275",
+    "export_sha256": "d8a74d908c00d155814e170ae696b8373ad339f5cd0d2211a68022f504edc275",
+    "bytes": 1008,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/lk-vector.txt",
+    "repository": "cases/g3-s2-20261207/evidence/lk-vector.txt",
+    "source_sha256": "23457f749da87fc90b909da6e9d1c05f46d0b323788db0421049f45d5e68fe48",
+    "export_sha256": "23457f749da87fc90b909da6e9d1c05f46d0b323788db0421049f45d5e68fe48",
+    "bytes": 52,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/round2-ap-console.log",
+    "repository": "cases/g3-s2-20261207/evidence/round2-ap-console.log",
+    "source_sha256": "aa5293d11da3348bf080a01bdc87a7ebc2429d26d2df03a44a90d92b7006aee9",
+    "export_sha256": "aa5293d11da3348bf080a01bdc87a7ebc2429d26d2df03a44a90d92b7006aee9",
+    "bytes": 133,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/round2-ap-flash.log",
+    "repository": "cases/g3-s2-20261207/evidence/round2-ap-flash.log",
+    "source_sha256": "acbd647d513014a52f4122575d8082ac8e867c6f71bdab43b35cc2e352112635",
+    "export_sha256": "acbd647d513014a52f4122575d8082ac8e867c6f71bdab43b35cc2e352112635",
+    "bytes": 84,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/ap.md",
+    "repository": "cases/g3-s2-20261207/analysis/ap.md",
+    "source_sha256": "fcda0452f0004cd17645dc4e410e6100e26c5b2418c1822a281c8b1e3cc7adf7",
+    "export_sha256": "fcda0452f0004cd17645dc4e410e6100e26c5b2418c1822a281c8b1e3cc7adf7",
+    "bytes": 8011,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/bootchain.md",
+    "repository": "cases/g3-s2-20261207/analysis/bootchain.md",
+    "source_sha256": "be49c9b21248b7f917a0682ccb442832533f1f64c2f721bcbd57d2b5a3e2fcdc",
+    "export_sha256": "be49c9b21248b7f917a0682ccb442832533f1f64c2f721bcbd57d2b5a3e2fcdc",
+    "bytes": 11975,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/containers.md",
+    "repository": "cases/g3-s2-20261207/analysis/containers.md",
+    "source_sha256": "6e09f763e1a4c85e8d0776f51db5c0e373f3500fbb52f072b85872aa9a199d5d",
+    "export_sha256": "6e09f763e1a4c85e8d0776f51db5c0e373f3500fbb52f072b85872aa9a199d5d",
+    "bytes": 7082,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/core-functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/core-functions.csv",
+    "source_sha256": "f3833279ee0b56034c975a1fd6759624224c97695624284462c8734e700d9cb1",
+    "export_sha256": "f3833279ee0b56034c975a1fd6759624224c97695624284462c8734e700d9cb1",
+    "bytes": 7726,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cp.md",
+    "repository": "cases/g3-s2-20261207/analysis/cp.md",
+    "source_sha256": "de03ac4bef2db6337c615c720fba11faef08e124806fdf8349cb84981850eb54",
+    "export_sha256": "de03ac4bef2db6337c615c720fba11faef08e124806fdf8349cb84981850eb54",
+    "bytes": 8486,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp.md",
+    "repository": "cases/g3-s2-20261207/analysis/dsp.md",
+    "source_sha256": "efd554c40021d23a41be3059289cd09ba29a93740e07baf5fb219966e24a09bb",
+    "export_sha256": "efd554c40021d23a41be3059289cd09ba29a93740e07baf5fb219966e24a09bb",
+    "bytes": 9169,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/functions.csv",
+    "source_sha256": "02ac7bccd8e9d63dc43f8c814c7beeea6e6f491b9c313495b42bd12b1df2f1ec",
+    "export_sha256": "02ac7bccd8e9d63dc43f8c814c7beeea6e6f491b9c313495b42bd12b1df2f1ec",
+    "bytes": 28315,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/integrity.json",
+    "repository": "cases/g3-s2-20261207/analysis/integrity.json",
+    "source_sha256": "34719d81c348f098f3f477e38ecb2dba319caa3b7dbfcc44cff66d17a258b733",
+    "export_sha256": "34719d81c348f098f3f477e38ecb2dba319caa3b7dbfcc44cff66d17a258b733",
+    "bytes": 1834,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/l1c.md",
+    "repository": "cases/g3-s2-20261207/analysis/l1c.md",
+    "source_sha256": "2d0fa67be8bf59ad244f10096050b443eb637f6a07e32b545569e7ff41953214",
+    "export_sha256": "2d0fa67be8bf59ad244f10096050b443eb637f6a07e32b545569e7ff41953214",
+    "bytes": 7988,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/lk.md",
+    "repository": "cases/g3-s2-20261207/analysis/lk.md",
+    "source_sha256": "5d1173aa3c20bdf2ea297e0f4d83824e16d3b91e3447e95f3c13c0c93cb3c78e",
+    "export_sha256": "5d1173aa3c20bdf2ea297e0f4d83824e16d3b91e3447e95f3c13c0c93cb3c78e",
+    "bytes": 18205,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/scp.md",
+    "repository": "cases/g3-s2-20261207/analysis/scp.md",
+    "source_sha256": "52fdc4765016cf99cd1a8569674441c93017b039c7ca47179691f48410b8d3c8",
+    "export_sha256": "52fdc4765016cf99cd1a8569674441c93017b039c7ca47179691f48410b8d3c8",
+    "bytes": 7953,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/security-functions.csv",
+    "source_sha256": "0fd28aff7b3c1cea3b30e8185f472ff2e4f73bcb2c47c166d46fbc30ba05c9b6",
+    "export_sha256": "0fd28aff7b3c1cea3b30e8185f472ff2e4f73bcb2c47c166d46fbc30ba05c9b6",
+    "bytes": 2682,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security.md",
+    "repository": "cases/g3-s2-20261207/analysis/security.md",
+    "source_sha256": "d4f0451a28302bfb5ac364fd8efc90230d2faa3d20b2297eca812f421b81282c",
+    "export_sha256": "d4f0451a28302bfb5ac364fd8efc90230d2faa3d20b2297eca812f421b81282c",
+    "bytes": 16089,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/unresolved.md",
+    "repository": "cases/g3-s2-20261207/analysis/unresolved.md",
+    "source_sha256": "beef3e0e2ab95f99f75ea32a4320c831084158d9acae8e35437358a86286a827",
+    "export_sha256": "beef3e0e2ab95f99f75ea32a4320c831084158d9acae8e35437358a86286a827",
+    "bytes": 10349,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/validate_analysis.py",
+    "repository": "cases/g3-s2-20261207/analysis/validate_analysis.py",
+    "source_sha256": "abd2f94ac7bfec644c40e662a9596cdccc5f578536c5ed394fe2f3e47aae24ac",
+    "export_sha256": "abd2f94ac7bfec644c40e662a9596cdccc5f578536c5ed394fe2f3e47aae24ac",
+    "bytes": 4172,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/validation.txt",
+    "repository": "cases/g3-s2-20261207/analysis/validation.txt",
+    "source_sha256": "0c5d75635fcc2b785417f6623b7d894b1b99007fa931cda60a10f39ae55d0209",
+    "export_sha256": "0c5d75635fcc2b785417f6623b7d894b1b99007fa931cda60a10f39ae55d0209",
+    "bytes": 759,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/lk-data/collect_lk.py",
+    "repository": "cases/g3-s2-20261207/analysis/lk-data/collect_lk.py",
+    "source_sha256": "b5ff86d965b73718b8c0d9f44b0aa268c9266361936b6966de050f926b8cc672",
+    "export_sha256": "b5ff86d965b73718b8c0d9f44b0aa268c9266361936b6966de050f926b8cc672",
+    "bytes": 3818,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/lk-data/lk-focus.asm",
+    "repository": "cases/g3-s2-20261207/analysis/lk-data/lk-focus.asm",
+    "source_sha256": "42ae446486612a2e914d03b89dcd9e059391a10af1b9b0276254b6c69c8d16d1",
+    "export_sha256": "42ae446486612a2e914d03b89dcd9e059391a10af1b9b0276254b6c69c8d16d1",
+    "bytes": 62938,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/lk-data/lk-functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/lk-data/lk-functions.csv",
+    "source_sha256": "69bd766d6df58a2e7cd3854c43f057e37044f107be14c360b5e5c8aff517ae8d",
+    "export_sha256": "69bd766d6df58a2e7cd3854c43f057e37044f107be14c360b5e5c8aff517ae8d",
+    "bytes": 8065,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/SecExport.java",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/SecExport.java",
+    "source_sha256": "82257f2d4a21b5a98716860c8251c7d526b3604926783b8b1b61376e7f1a437f",
+    "export_sha256": "82257f2d4a21b5a98716860c8251c7d526b3604926783b8b1b61376e7f1a437f",
+    "bytes": 1659,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/SecSeed.java",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/SecSeed.java",
+    "source_sha256": "0a4f6f420aecdb6dbb19113de2e9708b8de2adc5431521273aa5a27faab22b95",
+    "export_sha256": "0a4f6f420aecdb6dbb19113de2e9708b8de2adc5431521273aa5a27faab22b95",
+    "bytes": 588,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/evidence-selfcheck.txt",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/evidence-selfcheck.txt",
+    "source_sha256": "7581dd4c96bf70996f226a2e0bd4730b99990bf45cacd756a89df0e5626b6067",
+    "export_sha256": "7581dd4c96bf70996f226a2e0bd4730b99990bf45cacd756a89df0e5626b6067",
+    "bytes": 147,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/lk-assembly.txt",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/lk-assembly.txt",
+    "source_sha256": "eafb46a2c9cd6d61d236b991dda9e1cf4157909ce094ae9cbcafe1d53ceea47c",
+    "export_sha256": "eafb46a2c9cd6d61d236b991dda9e1cf4157909ce094ae9cbcafe1d53ceea47c",
+    "bytes": 601493,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/lk-decompiled.c",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/lk-decompiled.c",
+    "source_sha256": "715366ac564a7dfe1e17182efacdc07bdd0ffb33c505c7a3f45452fa4ba8349e",
+    "export_sha256": "715366ac564a7dfe1e17182efacdc07bdd0ffb33c505c7a3f45452fa4ba8349e",
+    "bytes": 454468,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/lk-functions.txt",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/lk-functions.txt",
+    "source_sha256": "68894ff00b23d757611b61e2ce014dd749db970e0740e2c5ae3c440ffc0b5515",
+    "export_sha256": "68894ff00b23d757611b61e2ce014dd749db970e0740e2c5ae3c440ffc0b5515",
+    "bytes": 19323,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/lk-xrefs.txt",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/lk-xrefs.txt",
+    "source_sha256": "50aba307d32aba542ee67b9151e5b6fdd009b92f5915375df916518c8509b8d0",
+    "export_sha256": "50aba307d32aba542ee67b9151e5b6fdd009b92f5915375df916518c8509b8d0",
+    "bytes": 300926,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/payload-digest-selfcheck.txt",
+    "repository": "cases/g3-s2-20261207/analysis/security-data/payload-digest-selfcheck.txt",
+    "source_sha256": "0a068c8b54f8681a7f1e92c986e8eee78c7ff231f258b02e660bf92a0af97acd",
+    "export_sha256": "0a068c8b54f8681a7f1e92c986e8eee78c7ff231f258b02e660bf92a0af97acd",
+    "bytes": 1024,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-container-data/analyze_samples.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-container-data/analyze_samples.py",
+    "source_sha256": "d90649fcdb71cf3f35a10c4e7ded6659ad70f59a1e8b30afd9a6371ab5d83c08",
+    "export_sha256": "d90649fcdb71cf3f35a10c4e7ded6659ad70f59a1e8b30afd9a6371ab5d83c08",
+    "bytes": 4769,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-container-data/containers.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-container-data/containers.json",
+    "source_sha256": "27a5fb9c07dfcac9c7abb245bd971845b2914330143b337b37b4f491fe773be4",
+    "export_sha256": "27a5fb9c07dfcac9c7abb245bd971845b2914330143b337b37b4f491fe773be4",
+    "bytes": 5806,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-container-data/dsp-head-words.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-container-data/dsp-head-words.tsv",
+    "source_sha256": "5c4792b6d35bd7863a15008ee728893150e9e1be74c6a3075cf786dbdb6c41e8",
+    "export_sha256": "5c4792b6d35bd7863a15008ee728893150e9e1be74c6a3075cf786dbdb6c41e8",
+    "bytes": 4343,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-container-data/dsp-stats.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-container-data/dsp-stats.json",
+    "source_sha256": "276ba91d12be9890c19554500a2cf565db728ac7fcf042624ff3d5d7af73a54c",
+    "export_sha256": "276ba91d12be9890c19554500a2cf565db728ac7fcf042624ff3d5d7af73a54c",
+    "bytes": 4709,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/dsp-startup.md",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/dsp-startup.md",
+    "source_sha256": "1264c0a7619df466973afcee1095a7e3562f9e993fc8211680ee54bc679bd2ea",
+    "export_sha256": "1264c0a7619df466973afcee1095a7e3562f9e993fc8211680ee54bc679bd2ea",
+    "bytes": 9258,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter-destinations.md",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter-destinations.md",
+    "source_sha256": "c568915f7072e2f8b97006c60deec34fec497f156a3a8421ad217c6e9848c85b",
+    "export_sha256": "52e1670f648fb54b2b9908cd62d7db51d13fb886920cdf4435fa0f2703682cb1",
+    "bytes": 15098,
+    "transformations": [
+      "excluded-database link redirected to materials/EXCLUDED.md"
+    ]
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/write-chain.md",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/write-chain.md",
+    "source_sha256": "3c9d2e41145b92316464bccb494f102e235ca01cdba0cb6eb7ff19c12a401794",
+    "export_sha256": "3c9d2e41145b92316464bccb494f102e235ca01cdba0cb6eb7ff19c12a401794",
+    "bytes": 19635,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/WriteExport.java",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/WriteExport.java",
+    "source_sha256": "cf8b5bee71b5f71ba2f22990f22ceacf3dfa98705ed27255399733c253f8fbe3",
+    "export_sha256": "cf8b5bee71b5f71ba2f22990f22ceacf3dfa98705ed27255399733c253f8fbe3",
+    "bytes": 1577,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/assembly-index.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/assembly-index.json",
+    "source_sha256": "01572efd875011bd59a400bc976dde99b68f67d2b4a25c2f1325d45869bee695",
+    "export_sha256": "01572efd875011bd59a400bc976dde99b68f67d2b4a25c2f1325d45869bee695",
+    "bytes": 203094,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/check_writes.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/check_writes.py",
+    "source_sha256": "b9f51631aca75d900c418bd88c1647a16c9234a9f5e8ae520d64199360b2f45f",
+    "export_sha256": "b9f51631aca75d900c418bd88c1647a16c9234a9f5e8ae520d64199360b2f45f",
+    "bytes": 4407,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/collect_write_evidence.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/collect_write_evidence.py",
+    "source_sha256": "a0bf8908b52c3aef4e252c26f4203c851ab350b1ee4c481d1249daa54bda4162",
+    "export_sha256": "a0bf8908b52c3aef4e252c26f4203c851ab350b1ee4c481d1249daa54bda4162",
+    "bytes": 2561,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fixed-direct-calls.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fixed-direct-calls.json",
+    "source_sha256": "fb02c4fe087b410abd37032a77e2e5fe8b43dd0286be649e0b1c0caa86e1624d",
+    "export_sha256": "fb02c4fe087b410abd37032a77e2e5fe8b43dd0286be649e0b1c0caa86e1624d",
+    "bytes": 1438,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00000728.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00000728.asm",
+    "source_sha256": "dc914b3bfdd8007efa90f30a9aed3cdad79ac4bc01ed543402a895aad01cd6de",
+    "export_sha256": "dc914b3bfdd8007efa90f30a9aed3cdad79ac4bc01ed543402a895aad01cd6de",
+    "bytes": 185,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-0000075c.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-0000075c.asm",
+    "source_sha256": "9b8634bcf090c2febbc15c905e3f463361211b4c4f8b8f525c0f7fdf6e7683e3",
+    "export_sha256": "9b8634bcf090c2febbc15c905e3f463361211b4c4f8b8f525c0f7fdf6e7683e3",
+    "bytes": 3234,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-0000100e.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-0000100e.asm",
+    "source_sha256": "c24a1cb484c1fa850afd66ba34fc8c0bb6c28d7508bb52ac35229d9a2f5613ab",
+    "export_sha256": "c24a1cb484c1fa850afd66ba34fc8c0bb6c28d7508bb52ac35229d9a2f5613ab",
+    "bytes": 1931,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-000010a6.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-000010a6.asm",
+    "source_sha256": "46fc0b60f7e7d37a02e2eacd245ddc0d7950cffc0a41ad7505c843b6047d18b0",
+    "export_sha256": "46fc0b60f7e7d37a02e2eacd245ddc0d7950cffc0a41ad7505c843b6047d18b0",
+    "bytes": 2750,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00003da4.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00003da4.asm",
+    "source_sha256": "39cf663e56bc7b8d8979f2483bd56567239f139f9f9894cc6db02bc7a40bd3d3",
+    "export_sha256": "39cf663e56bc7b8d8979f2483bd56567239f139f9f9894cc6db02bc7a40bd3d3",
+    "bytes": 144,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00003f2c.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00003f2c.asm",
+    "source_sha256": "06e0ab72734dabaa631b8254e72c63be4c577b3f865bf174d72e42bd637fada5",
+    "export_sha256": "06e0ab72734dabaa631b8254e72c63be4c577b3f865bf174d72e42bd637fada5",
+    "bytes": 327,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-000150.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-000150.asm",
+    "source_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "export_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "bytes": 1,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-000153e8.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-000153e8.asm",
+    "source_sha256": "514e2e5a7bcb86c1ec0ee8b4d56aec91b0a6204e23328014f31dc107e0edde77",
+    "export_sha256": "514e2e5a7bcb86c1ec0ee8b4d56aec91b0a6204e23328014f31dc107e0edde77",
+    "bytes": 524,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00016924.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00016924.asm",
+    "source_sha256": "3227abbb9196c75cad7594a89149df77c56a7552009f1267b81160aa1581be86",
+    "export_sha256": "3227abbb9196c75cad7594a89149df77c56a7552009f1267b81160aa1581be86",
+    "bytes": 9666,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00016ccc.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00016ccc.asm",
+    "source_sha256": "76238198a19375374e6fe18e28f314973906fad35f3ddf62375312283fc72c1c",
+    "export_sha256": "76238198a19375374e6fe18e28f314973906fad35f3ddf62375312283fc72c1c",
+    "bytes": 240,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-0001b340.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-0001b340.asm",
+    "source_sha256": "696f25f71446c241505dfb77eca8b3563e18296a86cf4286be660506381b6544",
+    "export_sha256": "696f25f71446c241505dfb77eca8b3563e18296a86cf4286be660506381b6544",
+    "bytes": 2468,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00034c3c.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00034c3c.asm",
+    "source_sha256": "a0d6a08a40bd304dd09ac9d24ff07581efd9bd12e9d8b36460eb66b4d3b239f0",
+    "export_sha256": "a0d6a08a40bd304dd09ac9d24ff07581efd9bd12e9d8b36460eb66b4d3b239f0",
+    "bytes": 1864,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00036ea4.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00036ea4.asm",
+    "source_sha256": "fe80d0d8300c18b4a0ae326d4d41f67bf2162820a7dedf7c3dfece1d500b6851",
+    "export_sha256": "fe80d0d8300c18b4a0ae326d4d41f67bf2162820a7dedf7c3dfece1d500b6851",
+    "bytes": 2164,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00036f5c.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00036f5c.asm",
+    "source_sha256": "c7dab1af2416df0be6cc1848daf325b2b4749819f196a95468421e4cc18ba9cd",
+    "export_sha256": "c7dab1af2416df0be6cc1848daf325b2b4749819f196a95468421e4cc18ba9cd",
+    "bytes": 13437,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-00046644.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-00046644.asm",
+    "source_sha256": "08316b574d7ed64dcfb32ca52a71e08f26b644dbf0a09e4d8548f41bd81a2caa",
+    "export_sha256": "08316b574d7ed64dcfb32ca52a71e08f26b644dbf0a09e4d8548f41bd81a2caa",
+    "bytes": 524,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7301e354.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7301e354.asm",
+    "source_sha256": "51de4422d6ea0d42a35230efb8a5c025d716ea4fff5e2055b7da8b4e1c30d600",
+    "export_sha256": "51de4422d6ea0d42a35230efb8a5c025d716ea4fff5e2055b7da8b4e1c30d600",
+    "bytes": 1106,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7301e402.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7301e402.asm",
+    "source_sha256": "274278d52fceef55d74ec35f72e5898924e8ab18c491275411892f1fc9184c33",
+    "export_sha256": "274278d52fceef55d74ec35f72e5898924e8ab18c491275411892f1fc9184c33",
+    "bytes": 230,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7301e588.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7301e588.asm",
+    "source_sha256": "798ce6db4d6b17a843f66c94539dec57d273a623ed3845d0818fba100f0eca46",
+    "export_sha256": "798ce6db4d6b17a843f66c94539dec57d273a623ed3845d0818fba100f0eca46",
+    "bytes": 6834,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7301e808.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7301e808.asm",
+    "source_sha256": "39bfe307b56cb9bc35338bc60c87e3b8029a4d40ecaee4462ee9440b9a8239e0",
+    "export_sha256": "39bfe307b56cb9bc35338bc60c87e3b8029a4d40ecaee4462ee9440b9a8239e0",
+    "bytes": 4113,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-730471f2.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-730471f2.asm",
+    "source_sha256": "fafb75ae27e496487102a05afcdf9c4b95c309e90b73b4806c8e4299acf0cda4",
+    "export_sha256": "fafb75ae27e496487102a05afcdf9c4b95c309e90b73b4806c8e4299acf0cda4",
+    "bytes": 2985,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7304f830.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7304f830.asm",
+    "source_sha256": "ef5c13b1ea48f79185cb22ead7fddb45c4188ced7ebd9b7d90ba48410f50502d",
+    "export_sha256": "ef5c13b1ea48f79185cb22ead7fddb45c4188ced7ebd9b7d90ba48410f50502d",
+    "bytes": 143,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7304f8b6.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7304f8b6.asm",
+    "source_sha256": "6fbc488674a24188716e2019e29c8a436ad39dc8617c196ac7f8f785a5d1c29c",
+    "export_sha256": "6fbc488674a24188716e2019e29c8a436ad39dc8617c196ac7f8f785a5d1c29c",
+    "bytes": 1946,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-7305202a.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-7305202a.asm",
+    "source_sha256": "83f32d9320d0977e0cca17a5ef9c3bd6b6a993280247c893d5e125637a8b3845",
+    "export_sha256": "83f32d9320d0977e0cca17a5ef9c3bd6b6a993280247c893d5e125637a8b3845",
+    "bytes": 15585,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/fn-73052818.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/fn-73052818.asm",
+    "source_sha256": "4394d63b399c5171ee42a5f0b5a62b96db32fb25d4d6d72e74209c758cd37afb",
+    "export_sha256": "4394d63b399c5171ee42a5f0b5a62b96db32fb25d4d6d72e74209c758cd37afb",
+    "bytes": 3823,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/functions.csv",
+    "source_sha256": "9c590b657a5e207d3eb0c1508c0ca5e39510f802b87ed94584eb07f8dab59d30",
+    "export_sha256": "9c590b657a5e207d3eb0c1508c0ca5e39510f802b87ed94584eb07f8dab59d30",
+    "bytes": 1940,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/write-calls.tsv",
+    "source_sha256": "fea25a2ef1cd80111d6c67c50c1fed6f4801123b7feaf8cc3cceedbc39daed64",
+    "export_sha256": "fea25a2ef1cd80111d6c67c50c1fed6f4801123b7feaf8cc3cceedbc39daed64",
+    "bytes": 125316,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-emulation.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/write-emulation.json",
+    "source_sha256": "5dd9e7e63be9245a17904f4ee61a52b6195fd7686313b67f278d821c4ffb698e",
+    "export_sha256": "5dd9e7e63be9245a17904f4ee61a52b6195fd7686313b67f278d821c4ffb698e",
+    "bytes": 407799,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-evidence.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/write-evidence.asm",
+    "source_sha256": "ce347907b40e47047ac35e2e8925f92c7bf0eb63bc41cdceaf487940f1e505e0",
+    "export_sha256": "ce347907b40e47047ac35e2e8925f92c7bf0eb63bc41cdceaf487940f1e505e0",
+    "bytes": 84426,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/write-focus.c",
+    "source_sha256": "f467e15d1acb72e26b970723e311c6829a0e4f75bb351764b8bb1596c99e0651",
+    "export_sha256": "f467e15d1acb72e26b970723e311c6829a0e4f75bb351764b8bb1596c99e0651",
+    "bytes": 24192,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/write-xrefs.tsv",
+    "source_sha256": "16f10bfa9f625aaef274185c6f76aa8790f4801e758863709cde541b81c852cd",
+    "export_sha256": "16f10bfa9f625aaef274185c6f76aa8790f4801e758863709cde541b81c852cd",
+    "bytes": 321,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/capture.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/capture.json",
+    "source_sha256": "3eae13bc855b2e47220fc9ef4055c8ac564d5f06ad197f528a7c4f089e074b92",
+    "export_sha256": "3eae13bc855b2e47220fc9ef4055c8ac564d5f06ad197f528a7c4f089e074b92",
+    "bytes": 3550,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/check_loader_records.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/check_loader_records.py",
+    "source_sha256": "cc28969a8b182c31c668cc208c957a9125b20a4954fe966119064904a1c29d8c",
+    "export_sha256": "cc28969a8b182c31c668cc208c957a9125b20a4954fe966119064904a1c29d8c",
+    "bytes": 2049,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/check_read_boundaries.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/check_read_boundaries.py",
+    "source_sha256": "08e8f1cb9cef135e4d73afdf1b46446640ddd3ee6d9b1f388b79b7386f4c2133",
+    "export_sha256": "08e8f1cb9cef135e4d73afdf1b46446640ddd3ee6d9b1f388b79b7386f4c2133",
+    "bytes": 2447,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/inspect_capture.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/inspect_capture.py",
+    "source_sha256": "54da0e389f82c5b10c5acede0d9914cdeba8c887ec6b17a551c46fdeca19c43e",
+    "export_sha256": "54da0e389f82c5b10c5acede0d9914cdeba8c887ec6b17a551c46fdeca19c43e",
+    "bytes": 2337,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/loader-record-check.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/loader-record-check.json",
+    "source_sha256": "9205f2489613fdecef57e9b7a39f957b5e40eeff5021f146b6e51569193d737b",
+    "export_sha256": "9205f2489613fdecef57e9b7a39f957b5e40eeff5021f146b6e51569193d737b",
+    "bytes": 1986,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/phase-boundaries.csv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/phase-boundaries.csv",
+    "source_sha256": "863270b81c9b114129148b78524a8781bfce6885cbaddb3f6f2ae214e19f434b",
+    "export_sha256": "863270b81c9b114129148b78524a8781bfce6885cbaddb3f6f2ae214e19f434b",
+    "bytes": 3583,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/provenance/phase-boundaries.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/provenance/phase-boundaries.json",
+    "source_sha256": "8bd0c86fc597d5373c7ec109a3a0fc7096ab87e8aadd5d5d1fa7e87981fea399",
+    "export_sha256": "8bd0c86fc597d5373c7ec109a3a0fc7096ab87e8aadd5d5d1fa7e87981fea399",
+    "bytes": 2104,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/73100000-3c308-decompress.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/73100000-3c308-decompress.bin.nonzero-words.json",
+    "source_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/73190000-1f70-copy.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/73190000-1f70-copy.bin.nonzero-words.json",
+    "source_sha256": "6ca97a2ed116d65db873ead4de98c269eab4a11c05c2aa64096315263fb7f613",
+    "export_sha256": "6ca97a2ed116d65db873ead4de98c269eab4a11c05c2aa64096315263fb7f613",
+    "bytes": 64392,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/73191f70-24dd4-decompress.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/73191f70-24dd4-decompress.bin.nonzero-words.json",
+    "source_sha256": "16bfb8480c01b3ad28f8bb3bd533c0fad0f6c635c0c715ce38a708d74b94d451",
+    "export_sha256": "16bfb8480c01b3ad28f8bb3bd533c0fad0f6c635c0c715ce38a708d74b94d451",
+    "bytes": 17577,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/731d0000-1b24-copy.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/731d0000-1b24-copy.bin.nonzero-words.json",
+    "source_sha256": "4d6444d22b35bb151cfbddd7e45872b770ddd4e3ec5853e953f4b9e065a4f3fe",
+    "export_sha256": "4d6444d22b35bb151cfbddd7e45872b770ddd4e3ec5853e953f4b9e065a4f3fe",
+    "bytes": 34430,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/731d1b24-2494-decompress.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/731d1b24-2494-decompress.bin.nonzero-words.json",
+    "source_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/731d5c00-7b0-decompress.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/731d5c00-7b0-decompress.bin.nonzero-words.json",
+    "source_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/733c6000-3a10-decompress.bin.nonzero-words.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/733c6000-3a10-decompress.bin.nonzero-words.json",
+    "source_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "export_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/consumers.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/consumers.asm",
+    "source_sha256": "76505b854297a3f1ad9b7bda6a3a94dee54367fc5094d040824da7c1a04fd923",
+    "export_sha256": "76505b854297a3f1ad9b7bda6a3a94dee54367fc5094d040824da7c1a04fd923",
+    "bytes": 48721,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/consumers.c",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/consumers.c",
+    "source_sha256": "10c5e7b2805c112d330c001084058e3d2ba04978114e9208077a96b9ee477fa2",
+    "export_sha256": "10c5e7b2805c112d330c001084058e3d2ba04978114e9208077a96b9ee477fa2",
+    "bytes": 32568,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/direct-execution-search.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/direct-execution-search.json",
+    "source_sha256": "1b03f1c18a6927d51b30c4ebc07812a310aeac1b505d7f7b5565b5e7f48ec779",
+    "export_sha256": "1b03f1c18a6927d51b30c4ebc07812a310aeac1b505d7f7b5565b5e7f48ec779",
+    "bytes": 482,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/functions.csv",
+    "source_sha256": "fd4b0a24418c7b2e5294048b29be81a29ce808fee93a48c80bea6be280d3a92e",
+    "export_sha256": "fd4b0a24418c7b2e5294048b29be81a29ce808fee93a48c80bea6be280d3a92e",
+    "bytes": 2135,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/literal-consumers.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/literal-consumers.json",
+    "source_sha256": "a0a0c9ede24925611b249db0bb85803f8d5928e2853d4c112f988fd03c05e134",
+    "export_sha256": "a0a0c9ede24925611b249db0bb85803f8d5928e2853d4c112f988fd03c05e134",
+    "bytes": 64393,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/pointer-candidates.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/pointer-candidates.json",
+    "source_sha256": "030258a86003ea698f89774c44e95e09cd44d7045b9d37901642e36a8cc2f7b1",
+    "export_sha256": "030258a86003ea698f89774c44e95e09cd44d7045b9d37901642e36a8cc2f7b1",
+    "bytes": 7262,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/references.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/references.tsv",
+    "source_sha256": "ff5fc82e7df9a7d22c4cf42a3095e940d4164b238db5e14fdd8d5561bfa65d3a",
+    "export_sha256": "ff5fc82e7df9a7d22c4cf42a3095e940d4164b238db5e14fdd8d5561bfa65d3a",
+    "bytes": 58403,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/report-check.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/report-check.json",
+    "source_sha256": "7406213a38cc4a7443d464028500198496f0cec7f0d48f96976e4d1889e51f0a",
+    "export_sha256": "7406213a38cc4a7443d464028500198496f0cec7f0d48f96976e4d1889e51f0a",
+    "bytes": 2974,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/run.zsh",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/run.zsh",
+    "source_sha256": "3fe2a51e62c02290038c85938a73573f2d37e634bb873f51be2f9570c8db1135",
+    "export_sha256": "3fe2a51e62c02290038c85938a73573f2d37e634bb873f51be2f9570c8db1135",
+    "bytes": 1276,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/secondary-loader-record-check.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/secondary-loader-record-check.json",
+    "source_sha256": "8511ba28f4271e79d9ab1d7a29d495f504bc511bd5677cba39870c02c0bb2928",
+    "export_sha256": "8511ba28f4271e79d9ab1d7a29d495f504bc511bd5677cba39870c02c0bb2928",
+    "bytes": 2072,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/secondary-record-data-offset.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/secondary-record-data-offset.asm",
+    "source_sha256": "3db3e52b6e80c1a352d48781209742b555a1c7d881c695ed940f1b93d32c3d42",
+    "export_sha256": "3db3e52b6e80c1a352d48781209742b555a1c7d881c695ed940f1b93d32c3d42",
+    "bytes": 324,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/statistics.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/statistics.json",
+    "source_sha256": "549c4fd86e5a3c32ec89d38d0dad6b26cdad6436aa2aef90ac2288cae6ee959f",
+    "export_sha256": "549c4fd86e5a3c32ec89d38d0dad6b26cdad6436aa2aef90ac2288cae6ee959f",
+    "bytes": 8908,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/supplementary.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/supplementary.asm",
+    "source_sha256": "435ef66168ddbb5e09708bee92dca6ae2d83ba9eebd3c7ed5cb1f994e0b9dd68",
+    "export_sha256": "435ef66168ddbb5e09708bee92dca6ae2d83ba9eebd3c7ed5cb1f994e0b9dd68",
+    "bytes": 6566,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/scripts/ScatterConsumers.java",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/scatter/scripts/ScatterConsumers.java",
+    "source_sha256": "d70ceba78377d2e041a14fbe1b82fc81b4ac6edf15b096e3a2118cad93346e48",
+    "export_sha256": "d70ceba78377d2e041a14fbe1b82fc81b4ac6edf15b096e3a2118cad93346e48",
+    "bytes": 2655,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/StartupFocus.java",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/StartupFocus.java",
+    "source_sha256": "a57c339ef8dc30c209d03ba420e5094b949723cb7faa5bb052c72180fb90837c",
+    "export_sha256": "a57c339ef8dc30c209d03ba420e5094b949723cb7faa5bb052c72180fb90837c",
+    "bytes": 1303,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/check_startup.py",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/check_startup.py",
+    "source_sha256": "0ea48bca61b28f457d49a4e751e66d6b29e488315519a06c68633756ac522421",
+    "export_sha256": "0ea48bca61b28f457d49a4e751e66d6b29e488315519a06c68633756ac522421",
+    "bytes": 2456,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/functions.csv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/functions.csv",
+    "source_sha256": "a232aa1551504d032cd73b4022168b0c5fddf2fa9d0b757228860b3a2c33b486",
+    "export_sha256": "a232aa1551504d032cd73b4022168b0c5fddf2fa9d0b757228860b3a2c33b486",
+    "bytes": 1795,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/literal-search.json",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/literal-search.json",
+    "source_sha256": "24584e010aec48cda5a210475415089736a5ec6231e64c9c4c9affbff14e8095",
+    "export_sha256": "24584e010aec48cda5a210475415089736a5ec6231e64c9c4c9affbff14e8095",
+    "bytes": 554,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/startup-byte-evidence.asm",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/startup-byte-evidence.asm",
+    "source_sha256": "7d5e25b6de1720913c52c792d20d8cfb781b4d7bfae90daaeaf2c97cedf4caa3",
+    "export_sha256": "7d5e25b6de1720913c52c792d20d8cfb781b4d7bfae90daaeaf2c97cedf4caa3",
+    "bytes": 38954,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/pass1-startup-focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/ap_bllk/pass1-startup-focus.c",
+    "source_sha256": "00520cb775a29dd7467c8ac62e4b3d8207b69d83e45019fb62fd050e579767bf",
+    "export_sha256": "00520cb775a29dd7467c8ac62e4b3d8207b69d83e45019fb62fd050e579767bf",
+    "bytes": 3641,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/pass1-startup-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/ap_bllk/pass1-startup-xrefs.tsv",
+    "source_sha256": "cee025896c37543637f12495f287e67745d87b7bd937bb48798b793125b7e82c",
+    "export_sha256": "cee025896c37543637f12495f287e67745d87b7bd937bb48798b793125b7e82c",
+    "bytes": 1516,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/startup-focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/ap_bllk/startup-focus.c",
+    "source_sha256": "1fa14d23c4c1b32e428f010a41e38828f1528a2d5cb3973d277a144edf658634",
+    "export_sha256": "1fa14d23c4c1b32e428f010a41e38828f1528a2d5cb3973d277a144edf658634",
+    "bytes": 5884,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/startup-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/ap_bllk/startup-xrefs.tsv",
+    "source_sha256": "a27db5dd11dd4416d4a03f71cbf7a17fd2ff5984798a74ec472caf86aa170b82",
+    "export_sha256": "a27db5dd11dd4416d4a03f71cbf7a17fd2ff5984798a74ec472caf86aa170b82",
+    "bytes": 1649,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/startup-focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/scp_blm0/startup-focus.c",
+    "source_sha256": "2a9dc09e5dcbeed51e54d574a7ac961a43a8fd0fc36189d7a62f1b18b7f71de5",
+    "export_sha256": "2a9dc09e5dcbeed51e54d574a7ac961a43a8fd0fc36189d7a62f1b18b7f71de5",
+    "bytes": 9471,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/startup-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/dsp-followup/startup/scp_blm0/startup-xrefs.tsv",
+    "source_sha256": "a89294d06c157a144a46b12a1f81e870c7eef89d44742cd343278f3033809c7d",
+    "export_sha256": "a89294d06c157a144a46b12a1f81e870c7eef89d44742cd343278f3033809c7d",
+    "bytes": 2879,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/check_scatter_unicorn.py",
+    "repository": "cases/g3-s2-20261207/analysis/cores/check_scatter_unicorn.py",
+    "source_sha256": "705eccda684cd040e79c24deececaeb6a1d1d700b4cb5b33d7e4d9ed82994566",
+    "export_sha256": "705eccda684cd040e79c24deececaeb6a1d1d700b4cb5b33d7e4d9ed82994566",
+    "bytes": 1777,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp-tasks.csv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp-tasks.csv",
+    "source_sha256": "5d3ad41e16ae0139cedf5df2f22e6271cfd7fe10d266a1a746e34af71ddacb26",
+    "export_sha256": "5d3ad41e16ae0139cedf5df2f22e6271cfd7fe10d266a1a746e34af71ddacb26",
+    "bytes": 2110,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/final.zsh",
+    "repository": "cases/g3-s2-20261207/analysis/cores/final.zsh",
+    "source_sha256": "7e1f532315cbfdd3b35b8f2afda2ebf04f29e200fcbf38e5020f0be3b690fbf6",
+    "export_sha256": "7e1f532315cbfdd3b35b8f2afda2ebf04f29e200fcbf38e5020f0be3b690fbf6",
+    "bytes": 4640,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/focus.zsh",
+    "repository": "cases/g3-s2-20261207/analysis/cores/focus.zsh",
+    "source_sha256": "551f0b651d6383058f60a7cbe163c51d8733d180c5dead5332ca86f02eac4ab5",
+    "export_sha256": "551f0b651d6383058f60a7cbe163c51d8733d180c5dead5332ca86f02eac4ab5",
+    "bytes": 4050,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c-tasks.csv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c-tasks.csv",
+    "source_sha256": "8a840a1b7eb711900e0557ac837a731f6af996427685829cc630fe5992e9249a",
+    "export_sha256": "8a840a1b7eb711900e0557ac837a731f6af996427685829cc630fe5992e9249a",
+    "bytes": 3497,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/refs.py",
+    "repository": "cases/g3-s2-20261207/analysis/cores/refs.py",
+    "source_sha256": "96d8e0733533a29bb8c93314c3fce6ced8b308334fe8776eb8db4d1607f59fd7",
+    "export_sha256": "96d8e0733533a29bb8c93314c3fce6ced8b308334fe8776eb8db4d1607f59fd7",
+    "bytes": 1189,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/run.zsh",
+    "repository": "cases/g3-s2-20261207/analysis/cores/run.zsh",
+    "source_sha256": "7569b5a2e97aa5e8d13962e799a2889f3d315da66feb82189905c11b12ddeb24",
+    "export_sha256": "7569b5a2e97aa5e8d13962e799a2889f3d315da66feb82189905c11b12ddeb24",
+    "bytes": 5463,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scatter-unicorn-check.json",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scatter-unicorn-check.json",
+    "source_sha256": "b95b9ee75d7e0f8a321cc8ebccd7024e3b228dce23446631c806c7e1b8af8c19",
+    "export_sha256": "b95b9ee75d7e0f8a321cc8ebccd7024e3b228dce23446631c806c7e1b8af8c19",
+    "bytes": 2547,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scatter.py",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scatter.py",
+    "source_sha256": "f1c7cf33560c35c4093fa06b8faae398eae2a6ac6fdbdca9e4dfd898df119ee5",
+    "export_sha256": "f1c7cf33560c35c4093fa06b8faae398eae2a6ac6fdbdca9e4dfd898df119ee5",
+    "bytes": 2760,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/focus-calls.tsv",
+    "source_sha256": "b0ff2bdb767581f99c6000a4c7f4a79af98959e152be76a8f5976b819ba76b82",
+    "export_sha256": "b0ff2bdb767581f99c6000a4c7f4a79af98959e152be76a8f5976b819ba76b82",
+    "bytes": 324,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/focus.c",
+    "source_sha256": "e36bd9a13da9600f0de981f39a8f3130e0710985e03a3d46289566dc04c27890",
+    "export_sha256": "e36bd9a13da9600f0de981f39a8f3130e0710985e03a3d46289566dc04c27890",
+    "bytes": 6084,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/functions.asm",
+    "source_sha256": "ea753c6aab6ae9b9c4b6bd6406b4beed8f732f446e698b160f05ea008c0314ca",
+    "export_sha256": "ea753c6aab6ae9b9c4b6bd6406b4beed8f732f446e698b160f05ea008c0314ca",
+    "bytes": 7986076,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/functions.tsv",
+    "source_sha256": "1f5c4554cbd4dfd0ab196e21bb525dc5c034365cc2457966c2c9021d582c7511",
+    "export_sha256": "1f5c4554cbd4dfd0ab196e21bb525dc5c034365cc2457966c2c9021d582c7511",
+    "bytes": 228538,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/selected.c",
+    "source_sha256": "00e3d61c724f7ae2134e1e7a6a5a8f78e98f0c0f713df9307f5808d81b8ca685",
+    "export_sha256": "00e3d61c724f7ae2134e1e7a6a5a8f78e98f0c0f713df9307f5808d81b8ca685",
+    "bytes": 3496,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/strings-xrefs.tsv",
+    "source_sha256": "743b5fa3959927329b0f12890fb1dc7bdd3138a1fb3abb6e8e45bfc9560b48d7",
+    "export_sha256": "743b5fa3959927329b0f12890fb1dc7bdd3138a1fb3abb6e8e45bfc9560b48d7",
+    "bytes": 65234,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/focus-calls.tsv",
+    "source_sha256": "e2502c3436bd4d74afe09b3d16cf4ed222ccfaf51bd1f09a3d9576f1c16577a6",
+    "export_sha256": "e2502c3436bd4d74afe09b3d16cf4ed222ccfaf51bd1f09a3d9576f1c16577a6",
+    "bytes": 2502,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/focus.c",
+    "source_sha256": "dbaf627a72c0b6abd80f07832a00a1317bf427148a91e4905f9e25f3c13d68a4",
+    "export_sha256": "dbaf627a72c0b6abd80f07832a00a1317bf427148a91e4905f9e25f3c13d68a4",
+    "bytes": 21357,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/functions.asm",
+    "source_sha256": "99edd5e37b3c66dd072423a2f73ae6e45442f32b86aa13da7d398f25e7605e11",
+    "export_sha256": "99edd5e37b3c66dd072423a2f73ae6e45442f32b86aa13da7d398f25e7605e11",
+    "bytes": 8645271,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/functions.tsv",
+    "source_sha256": "444a2e220f6b23f5a310257f964864ec64564948793fe35a99602145a5a297f8",
+    "export_sha256": "444a2e220f6b23f5a310257f964864ec64564948793fe35a99602145a5a297f8",
+    "bytes": 245759,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/selected.c",
+    "source_sha256": "4a88c32107e89ee6c11033f81ef0f8f750a3469b4978de670bf78e431aafbe2f",
+    "export_sha256": "4a88c32107e89ee6c11033f81ef0f8f750a3469b4978de670bf78e431aafbe2f",
+    "bytes": 3334,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_bllk/final/strings-xrefs.tsv",
+    "source_sha256": "63489b20398a578b5eed6b713f1cbe56f6407ca4bd37c051577767924b12a81e",
+    "export_sha256": "63489b20398a578b5eed6b713f1cbe56f6407ca4bd37c051577767924b12a81e",
+    "bytes": 67106,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/focus-calls.tsv",
+    "source_sha256": "85c1cc43f9626bebf8dc8644d7b276ce101baa7b49b3c4a847985a32bc666fa1",
+    "export_sha256": "85c1cc43f9626bebf8dc8644d7b276ce101baa7b49b3c4a847985a32bc666fa1",
+    "bytes": 630,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/focus.c",
+    "source_sha256": "9607fe4c51388abb33324653259c12caedb5d3631b2427eea5122bc68c30b2b3",
+    "export_sha256": "9607fe4c51388abb33324653259c12caedb5d3631b2427eea5122bc68c30b2b3",
+    "bytes": 4862,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/functions.asm",
+    "source_sha256": "c94fdf930096ef4a50a873cd76041471bb2cfd0fa36b75ad94b469cb9db52ac8",
+    "export_sha256": "c94fdf930096ef4a50a873cd76041471bb2cfd0fa36b75ad94b469cb9db52ac8",
+    "bytes": 1701616,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/functions.tsv",
+    "source_sha256": "2de91b437b57fe3180997c816a8fbb7ebc709a9dddd1f2e334554676693eaaa4",
+    "export_sha256": "2de91b437b57fe3180997c816a8fbb7ebc709a9dddd1f2e334554676693eaaa4",
+    "bytes": 74494,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/selected.c",
+    "source_sha256": "456dfeb5ed1165f93a86b2f15d83b6b172eeb32e9730de35f9b780d479028519",
+    "export_sha256": "456dfeb5ed1165f93a86b2f15d83b6b172eeb32e9730de35f9b780d479028519",
+    "bytes": 10042,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/strings-xrefs.tsv",
+    "source_sha256": "10d55fb0567d5fb181a55d47e960daddd2245fcab124bf27c4824ee6e1dd2a18",
+    "export_sha256": "10d55fb0567d5fb181a55d47e960daddd2245fcab124bf27c4824ee6e1dd2a18",
+    "bytes": 164466,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/focus-calls.tsv",
+    "source_sha256": "0d13403d773a7e1ad8bfdcdf37ecd8c251a505aa1a1157798d250d4926bd1d7d",
+    "export_sha256": "0d13403d773a7e1ad8bfdcdf37ecd8c251a505aa1a1157798d250d4926bd1d7d",
+    "bytes": 468,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/focus.c",
+    "source_sha256": "8cb8bab403699637581a4cb52e47db2cb589fe168808ec241af5abcd4b6ed4e8",
+    "export_sha256": "8cb8bab403699637581a4cb52e47db2cb589fe168808ec241af5abcd4b6ed4e8",
+    "bytes": 9879,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/functions.asm",
+    "source_sha256": "f5d50be82de25c6db4f0d92907becb7ca901dfecefc7aa297394b6386f5c1f8e",
+    "export_sha256": "f5d50be82de25c6db4f0d92907becb7ca901dfecefc7aa297394b6386f5c1f8e",
+    "bytes": 1932455,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/functions.tsv",
+    "source_sha256": "d1220eeae41c46b99e680823ea6f7df3f6b6b2cb47d108d3ec6e84cfc191ba61",
+    "export_sha256": "d1220eeae41c46b99e680823ea6f7df3f6b6b2cb47d108d3ec6e84cfc191ba61",
+    "bytes": 96615,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/selected.c",
+    "source_sha256": "098496d142c467c5cfd1400df062f015002f15c303d66a9721e166ac62fa2346",
+    "export_sha256": "098496d142c467c5cfd1400df062f015002f15c303d66a9721e166ac62fa2346",
+    "bytes": 13217,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/ap_bllk/final/strings-xrefs.tsv",
+    "source_sha256": "5b7b38a920e95e3aa902e885b854538e28654b33be9e0685e76202cbc4292023",
+    "export_sha256": "5b7b38a920e95e3aa902e885b854538e28654b33be9e0685e76202cbc4292023",
+    "bytes": 172328,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/20000000-8bc4-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/20000000-8bc4-decompress.bin",
+    "source_sha256": "dec1fa7a0a007ec6bb7178ea34f3a6a0cb19fbfba32edfe701818deef59547d8",
+    "export_sha256": "dec1fa7a0a007ec6bb7178ea34f3a6a0cb19fbfba32edfe701818deef59547d8",
+    "bytes": 35780,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/20008bc4-838b4-zero.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/20008bc4-838b4-zero.bin",
+    "source_sha256": "f63dfcf4f990ef953e9119ffdc1fdf5b2c9cc8da376e3ce479c4bba73ed916a4",
+    "export_sha256": "f63dfcf4f990ef953e9119ffdc1fdf5b2c9cc8da376e3ce479c4bba73ed916a4",
+    "bytes": 538804,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/7026ec00-d14-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/7026ec00-d14-decompress.bin",
+    "source_sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "export_sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "bytes": 3348,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/7307f400-18-copy.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/7307f400-18-copy.bin",
+    "source_sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+    "export_sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+    "bytes": 24,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/73100000-3c308-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73100000-3c308-decompress.bin",
+    "source_sha256": "f8f2130076f5465b8aaaaf6cda28056fab47d36f3cc130ed2bc3bdd593732fa3",
+    "export_sha256": "f8f2130076f5465b8aaaaf6cda28056fab47d36f3cc130ed2bc3bdd593732fa3",
+    "bytes": 246536,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/73190000-1f70-copy.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73190000-1f70-copy.bin",
+    "source_sha256": "8f1492bcf84637c772b03f57610182c78cb7c420480035d406c0984a1c63da2c",
+    "export_sha256": "8f1492bcf84637c772b03f57610182c78cb7c420480035d406c0984a1c63da2c",
+    "bytes": 8048,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/73191f70-24dd4-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73191f70-24dd4-decompress.bin",
+    "source_sha256": "02a35269914d243be7f5933cb78dfdb633dad207bb41673affe57f086475598f",
+    "export_sha256": "02a35269914d243be7f5933cb78dfdb633dad207bb41673affe57f086475598f",
+    "bytes": 150996,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/731d0000-1b24-copy.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d0000-1b24-copy.bin",
+    "source_sha256": "397a8ca821b8e77b5b316ce9abb58d5d481f74ef4bda925410a8d49e86126ac7",
+    "export_sha256": "397a8ca821b8e77b5b316ce9abb58d5d481f74ef4bda925410a8d49e86126ac7",
+    "bytes": 6948,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/731d1b24-2494-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d1b24-2494-decompress.bin",
+    "source_sha256": "e5aafc9960fd3d9ae1be5d1a2497fb3dbd1d637a41f9d9b5e3f87710157db386",
+    "export_sha256": "e5aafc9960fd3d9ae1be5d1a2497fb3dbd1d637a41f9d9b5e3f87710157db386",
+    "bytes": 9364,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/731d5c00-7b0-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d5c00-7b0-decompress.bin",
+    "source_sha256": "ad03396ba1f4627e67e662a75714170df3466d9aca8a4c3a8485f906fa8ebfe6",
+    "export_sha256": "ad03396ba1f4627e67e662a75714170df3466d9aca8a4c3a8485f906fa8ebfe6",
+    "bytes": 1968,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/733c6000-3a10-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/733c6000-3a10-decompress.bin",
+    "source_sha256": "8e06b06010fac7a4fb1f5364fbef545a22a5dcb11db4d1ffbf1224e725efbd3b",
+    "export_sha256": "8e06b06010fac7a4fb1f5364fbef545a22a5dcb11db4d1ffbf1224e725efbd3b",
+    "bytes": 14864,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_scatter/manifest.json",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/manifest.json",
+    "source_sha256": "a4e826bce4cd5d79fa9f823a973986b3cfdb35f24d8467ce50be3448f350d509",
+    "export_sha256": "a4e826bce4cd5d79fa9f823a973986b3cfdb35f24d8467ce50be3448f350d509",
+    "bytes": 3496,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_scatter/20000000-1c04-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_scatter/20000000-1c04-decompress.bin",
+    "source_sha256": "1329e5e74092730e4968a13b8af8b42ab19918c26db95610bdf2345d571e0595",
+    "export_sha256": "1329e5e74092730e4968a13b8af8b42ab19918c26db95610bdf2345d571e0595",
+    "bytes": 7172,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_scatter/20001c04-9ec-copy.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_scatter/20001c04-9ec-copy.bin",
+    "source_sha256": "fd6797a11c6e1c9b2d7ffc7956187191fe5225876d4cf32f772d1eded0aeb3f1",
+    "export_sha256": "fd6797a11c6e1c9b2d7ffc7956187191fe5225876d4cf32f772d1eded0aeb3f1",
+    "bytes": 2540,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_scatter/2006ec00-d14-decompress.bin",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_scatter/2006ec00-d14-decompress.bin",
+    "source_sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "export_sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+    "bytes": 3348,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_scatter/manifest.json",
+    "repository": "cases/g3-s2-20261207/analysis/cores/cp_scatter/manifest.json",
+    "source_sha256": "41698f9b5e86d8763f05f91ad8f677f2efe97dc881fd8df7e9613f3061ba3552",
+    "export_sha256": "41698f9b5e86d8763f05f91ad8f677f2efe97dc881fd8df7e9613f3061ba3552",
+    "bytes": 1172,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/focus-calls.tsv",
+    "source_sha256": "65f395a3dee40a14e03c6c51609b3a4ac2bb8ea513a3ee2dc9ad2e29078ed658",
+    "export_sha256": "65f395a3dee40a14e03c6c51609b3a4ac2bb8ea513a3ee2dc9ad2e29078ed658",
+    "bytes": 360,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/focus.c",
+    "source_sha256": "5d523130f041331b74f991a719144ad2ec32d81349f11f68539e0cc85e40ea44",
+    "export_sha256": "5d523130f041331b74f991a719144ad2ec32d81349f11f68539e0cc85e40ea44",
+    "bytes": 15486,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/functions.asm",
+    "source_sha256": "60e770069f781c8f4c04c497371ede8ee774410dd6d4a18e6b8b38ac61f7fa59",
+    "export_sha256": "60e770069f781c8f4c04c497371ede8ee774410dd6d4a18e6b8b38ac61f7fa59",
+    "bytes": 3763928,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/functions.tsv",
+    "source_sha256": "10838488056fd032c4f102930db86c6e6018d73656760dc9d83f90e25b38bf1b",
+    "export_sha256": "10838488056fd032c4f102930db86c6e6018d73656760dc9d83f90e25b38bf1b",
+    "bytes": 91328,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/selected.c",
+    "source_sha256": "b0209f584473c8bad5a74ea74f8f76d2da52c26b7b94525fc42ea2fd84ee7c88",
+    "export_sha256": "b0209f584473c8bad5a74ea74f8f76d2da52c26b7b94525fc42ea2fd84ee7c88",
+    "bytes": 578,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/strings-xrefs.tsv",
+    "source_sha256": "950a82bc603639246a86b2f5ea9761fc0ccef41af37cdd8946dda88c7b843321",
+    "export_sha256": "950a82bc603639246a86b2f5ea9761fc0ccef41af37cdd8946dda88c7b843321",
+    "bytes": 25783,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/focus-calls.tsv",
+    "source_sha256": "346080afec6b3f127113ae222ec1eb9f4141147928feeab1d8f20163cfc4e076",
+    "export_sha256": "346080afec6b3f127113ae222ec1eb9f4141147928feeab1d8f20163cfc4e076",
+    "bytes": 990,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/focus.c",
+    "source_sha256": "5a6173ce1a06ac89be6e1671c1508272c79630a307ebd2364ab972da82b6adf4",
+    "export_sha256": "5a6173ce1a06ac89be6e1671c1508272c79630a307ebd2364ab972da82b6adf4",
+    "bytes": 8232,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/functions.asm",
+    "source_sha256": "02837224770749964212274adeac2fe9b6d1cbaf98c3e5e27b0d9eaa01e3d423",
+    "export_sha256": "02837224770749964212274adeac2fe9b6d1cbaf98c3e5e27b0d9eaa01e3d423",
+    "bytes": 8823238,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/functions.tsv",
+    "source_sha256": "8c8955a8b4ef5c2a63839dec85bb4d89eaae2d5cec6956bb5732ad70013b484d",
+    "export_sha256": "8c8955a8b4ef5c2a63839dec85bb4d89eaae2d5cec6956bb5732ad70013b484d",
+    "bytes": 199019,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/selected.c",
+    "source_sha256": "3e6d70fe4e1914df44da91fe5e8261ee97300da518da39cfb729247187aa228f",
+    "export_sha256": "3e6d70fe4e1914df44da91fe5e8261ee97300da518da39cfb729247187aa228f",
+    "bytes": 3933,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/l1c_bllk/final/strings-xrefs.tsv",
+    "source_sha256": "2cbe756ceea9c2cc9435de03804c6ff730a288185892ee874a35876607977e75",
+    "export_sha256": "2cbe756ceea9c2cc9435de03804c6ff730a288185892ee874a35876607977e75",
+    "bytes": 54401,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scripts/CoreExport.java",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scripts/CoreExport.java",
+    "source_sha256": "ce051fde670b7f71965edbf1a9893c9eb8f16edadb6d0bf6e1ff1bca6f71e93c",
+    "export_sha256": "ce051fde670b7f71965edbf1a9893c9eb8f16edadb6d0bf6e1ff1bca6f71e93c",
+    "bytes": 2907,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scripts/CoreFocus.java",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scripts/CoreFocus.java",
+    "source_sha256": "d2fedb375b10ef7417e58f22b4e33e41825cb66ca90b0362d4284e2ea6e3b596",
+    "export_sha256": "d2fedb375b10ef7417e58f22b4e33e41825cb66ca90b0362d4284e2ea6e3b596",
+    "bytes": 1683,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scripts/CorePrepare.java",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scripts/CorePrepare.java",
+    "source_sha256": "8ce093312f123fead5cfe0acf0d3be198d73daf941486ae7848b4e12f27b3307",
+    "export_sha256": "8ce093312f123fead5cfe0acf0d3be198d73daf941486ae7848b4e12f27b3307",
+    "bytes": 1179,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/focus-calls.tsv",
+    "source_sha256": "56c66d7e46d6a4df79b25d6aa9a504576b3e8fb592c09a1d1325d4a09a4aa8a3",
+    "export_sha256": "56c66d7e46d6a4df79b25d6aa9a504576b3e8fb592c09a1d1325d4a09a4aa8a3",
+    "bytes": 720,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/focus.c",
+    "source_sha256": "bbb5552a7e8dbc55a943c31a93e16eed5e5a00a4528f55307e2e150df79766be",
+    "export_sha256": "bbb5552a7e8dbc55a943c31a93e16eed5e5a00a4528f55307e2e150df79766be",
+    "bytes": 13269,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/functions.asm",
+    "source_sha256": "3615043118f048a5455e6d0388b0afb0dc9158c186970c3ca842144d900875e9",
+    "export_sha256": "3615043118f048a5455e6d0388b0afb0dc9158c186970c3ca842144d900875e9",
+    "bytes": 465933,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/functions.tsv",
+    "source_sha256": "f4e26bd02bcb4453503d5df24ef99e2ce19c990e889983e9822e86a6d3a4ff6c",
+    "export_sha256": "f4e26bd02bcb4453503d5df24ef99e2ce19c990e889983e9822e86a6d3a4ff6c",
+    "bytes": 13871,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/selected.c",
+    "source_sha256": "546b9ff55b36f549f8e1268645270e57803a44bfb3c2f54c71538819379fadb4",
+    "export_sha256": "546b9ff55b36f549f8e1268645270e57803a44bfb3c2f54c71538819379fadb4",
+    "bytes": 28533,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/strings-xrefs.tsv",
+    "source_sha256": "75a67b537bafc695ba8c6a3217e6a9f921989474b772ef0dc0e72fadc6dabb23",
+    "export_sha256": "75a67b537bafc695ba8c6a3217e6a9f921989474b772ef0dc0e72fadc6dabb23",
+    "bytes": 22856,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/focus-calls.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/focus-calls.tsv",
+    "source_sha256": "8b09a506af4b4b3c9f171b6432cee201345797ca89640102ab1ed8e3233db0bc",
+    "export_sha256": "8b09a506af4b4b3c9f171b6432cee201345797ca89640102ab1ed8e3233db0bc",
+    "bytes": 450,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/focus.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/focus.c",
+    "source_sha256": "76294071886031585fc9f23c9eadfe93619456c617993dc62c221630e2f5cfcd",
+    "export_sha256": "76294071886031585fc9f23c9eadfe93619456c617993dc62c221630e2f5cfcd",
+    "bytes": 23718,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/functions.asm",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/functions.asm",
+    "source_sha256": "4e45619548ee116710656d2f1099d44ab4889549c88849b31e9090a4f3472fce",
+    "export_sha256": "4e45619548ee116710656d2f1099d44ab4889549c88849b31e9090a4f3472fce",
+    "bytes": 522535,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/functions.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/functions.tsv",
+    "source_sha256": "639ae5e66442f1907418865a7bf99d7695affb1851e88018ec4722168cc8f751",
+    "export_sha256": "639ae5e66442f1907418865a7bf99d7695affb1851e88018ec4722168cc8f751",
+    "bytes": 15259,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/selected.c",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/selected.c",
+    "source_sha256": "04cc0e838a83d1c73d6d17267e0c5f0171a7a559bca60defa503146cd6083c83",
+    "export_sha256": "04cc0e838a83d1c73d6d17267e0c5f0171a7a559bca60defa503146cd6083c83",
+    "bytes": 38774,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/strings-xrefs.tsv",
+    "repository": "cases/g3-s2-20261207/analysis/cores/scp_blm0/final/strings-xrefs.tsv",
+    "source_sha256": "e3e35ddd8bfaab4aa8d49b07358c14b57f33643d656929f4d292585f14e8cfd7",
+    "export_sha256": "e3e35ddd8bfaab4aa8d49b07358c14b57f33643d656929f4d292585f14e8cfd7",
+    "bytes": 23377,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/root_common/bootarea.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/root_common/bootarea.img",
+    "source_sha256": "d2d6bbc6341962c3ee36be9eb47b9f8073bdc1f229b96bf026c31764cb6f4b8c",
+    "export_sha256": "d2d6bbc6341962c3ee36be9eb47b9f8073bdc1f229b96bf026c31764cb6f4b8c",
+    "bytes": 131072,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/ap.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/ap.img",
+    "source_sha256": "59c3ef0eca0274e4bb0573c4e553a64a77c918a858d8d8ceb0ecfedf7739c078",
+    "export_sha256": "59c3ef0eca0274e4bb0573c4e553a64a77c918a858d8d8ceb0ecfedf7739c078",
+    "bytes": 326048,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/cp.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/cp.img",
+    "source_sha256": "7bb2ac6a146c8da7e2c7691a0fead0079d95740845e9c5cfad8137f9f81fb83b",
+    "export_sha256": "7bb2ac6a146c8da7e2c7691a0fead0079d95740845e9c5cfad8137f9f81fb83b",
+    "bytes": 440960,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/l1c.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/l1c.img",
+    "source_sha256": "058d4058985046bc070e5c8862d8502ac875d1c53d3c46d82f8460f145cdafc7",
+    "export_sha256": "058d4058985046bc070e5c8862d8502ac875d1c53d3c46d82f8460f145cdafc7",
+    "bytes": 618464,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/dsp.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/dsp.img",
+    "source_sha256": "3ada623ab03914382d00364b7e657b35239a7343fff7e8409fb27f575d97aede",
+    "export_sha256": "3ada623ab03914382d00364b7e657b35239a7343fff7e8409fb27f575d97aede",
+    "bytes": 245408,
+    "transformations": []
+  },
+  {
+    "source": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/scp.img",
+    "repository": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/scp.img",
+    "source_sha256": "baca472522e14831e13093337ad2d8f71709bfe0750c90df27ad503598d20ffa",
+    "export_sha256": "baca472522e14831e13093337ad2d8f71709bfe0750c90df27ad503598d20ffa",
+    "bytes": 46816,
+    "transformations": []
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/repo/OpenDJI/sdr/sparrow2_lk_dump.py",
+    "repository": "cases/g3-s2-20261207/repo/OpenDJI/sdr/sparrow2_lk_dump.py",
+    "source_sha256": "6acd6ae5d0b83e932324ad8076850406b75251f5e453d3f05f3fba7720cd90b9",
+    "export_sha256": "6acd6ae5d0b83e932324ad8076850406b75251f5e453d3f05f3fba7720cd90b9",
+    "bytes": 14675,
+    "transformations": []
+  }
+]

@@ -1,0 +1,6 @@
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/root_common/bootarea.img header+0xa0=1b3e060e2bcb70092aaaa28bf1d0adb9192ac86b503885862285a2e5f7dfac85 SHA256(file[0x680:0x15b40])
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/ap.img header+0xa0=c77e019d07a7063d79516aee3902896d081b5241ad8f205f7738a9351696d892 SHA256(file[0x260:0x4f9a0])
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/cp.img header+0xa0=f56fa275b2280e994abe0c4886aa85883c9473c30cb0b0977c8e8dd385f4a616 SHA256(file[0x280:0x6ba80])
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/l1c.img header+0xa0=4bd8d6ebf10bc0586cce363e55ae3350896dd06adf50b3ba1c5e03c2574df03d SHA256(file[0x280:0x96fe0])
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/dsp.img header+0xa0=2788dd83757c27b2281773f78789ffac11ad9cb3a0d97bac92616c82e9971ac1 SHA256(file[0x260:0x3bea0])
+OK _snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/scp.img header+0xa0=47bad0f3cfe489803d8857c52d51d7ae61dbca095a037a84c4d7070dbd71f963 SHA256(file[0x260:0xb6e0])

@@ -1,0 +1,119 @@
+{
+  "files": [
+    {
+      "path": "artifacts/g3_s2_final/manifest.json",
+      "length": 2338,
+      "sha256": "94b13c7e1943266e1df38edbffbfe649f538931cf106ec357415a283510f0a75",
+      "mtime_ns": 1796655499744943713
+    },
+    {
+      "path": "artifacts/g3_s2_final/dsp_bllk.bin",
+      "length": 244800,
+      "sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+      "mtime_ns": 1796655499653458057
+    },
+    {
+      "path": "artifacts/g3_s2_rest/dsp_bllk.bin",
+      "length": 244800,
+      "sha256": "0c9b3ed130844ee68fef72bad14e250dc60fc906bfb642fa626ba60ed5e7903d",
+      "mtime_ns": 1796655450024590301
+    },
+    {
+      "path": "artifacts/g3_s2_rest/lk_uart_stage.log",
+      "length": 599,
+      "sha256": "28ae1e62f08d09019e90659c1f0830f2d84ea88f22efa7574ebfd2f845e09285",
+      "mtime_ns": 1796655471088026437
+    },
+    {
+      "path": "evidence/gate4-console-full.log",
+      "length": 3194,
+      "sha256": "912bb606a9964b7faf434b74e27dd3bbd22bd4c9777f6ebbeec2bab631c73f1f",
+      "mtime_ns": 1796655063802115482
+    },
+    {
+      "path": "evidence/gate4-flashall.log",
+      "length": 858,
+      "sha256": "3e0a794998c26b37cb25e2c373e25f706779feb4c0a0295ee464ff59fb11c525",
+      "mtime_ns": 1796655049575256053
+    },
+    {
+      "path": "repo/OpenDJI/sdr/sparrow2_lk_dump.py",
+      "length": 14675,
+      "sha256": "6acd6ae5d0b83e932324ad8076850406b75251f5e453d3f05f3fba7720cd90b9",
+      "mtime_ns": 1796654645347466447
+    },
+    {
+      "path": "report.md",
+      "length": 8022,
+      "sha256": "7b5b5bb9e3766586341ae15f13314ec33772214f70a5d984fd699772e1676e6a",
+      "mtime_ns": 1796655579133748692
+    }
+  ],
+  "stage_log_anchors": [
+    {
+      "file_offset": "0x2b",
+      "line": 3,
+      "bytes_hex": "66 6c 61 73 68 3a 6d 6f 64 65 6d 2d 70 75 62 5f 6b 65 79",
+      "text": "flash:modem-pub_key"
+    },
+    {
+      "file_offset": "0x7d",
+      "line": 9,
+      "bytes_hex": "66 6c 61 73 68 3a 6d 6f 64 65 6d 2d 73 70 61 72 72 6f 77 2d 73 63 70",
+      "text": "flash:modem-sparrow-scp"
+    },
+    {
+      "file_offset": "0x11c",
+      "line": 21,
+      "bytes_hex": "66 6c 61 73 68 3a 6d 6f 64 65 6d 2d 73 70 61 72 72 6f 77 2d 64 73 70",
+      "text": "flash:modem-sparrow-dsp"
+    },
+    {
+      "file_offset": "0x1a8",
+      "line": 31,
+      "bytes_hex": "66 6c 61 73 68 3a 6d 6f 64 65 6d 2d 73 70 61 72 72 6f 77 2d 6c 31 63",
+      "text": "flash:modem-sparrow-l1c"
+    },
+    {
+      "file_offset": "0x233",
+      "line": 41,
+      "bytes_hex": "6b 69 63 6b 20 6f 66 66 20 6c 31 63",
+      "text": "kick off l1c"
+    },
+    {
+      "file_offset": "0xe0",
+      "line": 17,
+      "bytes_hex": "56 65 72 69 66 79 20 73 75 63 63 65 73 73 2e",
+      "text": "Verify success."
+    },
+    {
+      "file_offset": "0x16c",
+      "line": 27,
+      "bytes_hex": "56 65 72 69 66 79 20 73 75 63 63 65 73 73 2e",
+      "text": "Verify success."
+    },
+    {
+      "file_offset": "0x246",
+      "line": 43,
+      "bytes_hex": "56 65 72 69 66 79 20 73 75 63 63 65 73 73 2e",
+      "text": "Verify success."
+    }
+  ],
+  "script_ast_loops": [
+    {
+      "kind": "dump",
+      "start": 374,
+      "end": 379
+    },
+    {
+      "kind": "stage",
+      "start": 356,
+      "end": 372
+    }
+  ],
+  "limitations": [
+    "文件mtime不是可信采集时刻；清单captured_at不是逐段时间戳",
+    "目录中的同hash副本+同目录日志支持关联，但缺原始CLI收据/逐hexdump时间戳",
+    "只证明当前脚本先stage后dump，没有执行它，不证明历史逐指令轨迹"
+  ]
+}

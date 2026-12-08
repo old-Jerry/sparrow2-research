@@ -1,0 +1,15 @@
+地址,核,命名,一句话职责,证据
+0x00016924,L1C,buffer_config_a,生成732区地址长度表并编程默认52110000窗口及d0控制,BLLK+16924 local16924 load71016924; writers/write-evidence.asm
+0x00016ccc,L1C,buffer_config_b,按point和带宽生成带偏移缓冲地址并编程同窗口24控制,BLLK+16ccc local16ccc load71016ccc; writers/write-evidence.asm
+0x00036ea4,L1C,advance_buffer_stage,递增配置阶段并按使能位调用两套buffer配置,BLLK+36ea4 local36ea4 load71036ea4
+0x00034c3c,L1C,urgent_c003_apply,在配置谓词通过后调用阶段推进,BLLK+34c3c local34c3c load71034c3c; caller44b62
+0x00044af4,L1C,l1c_urgent,接收并分派c002起的紧急消息其中c003调34c3c,BLLK+44af4 local44af4 load71044af4; task record489f4
+0x0001b340,L1C,secondary_payload_loader,扫描73200000记录并将命中73340000的payload复制后设置控制窗口,BLLK+1b340 local1b340 load7101b340; check_writes.py loader case
+0x00046644,L1C,early_secondary_and_tick_init,首任务初始化调用loader后忽略返回值并继续配置SysTick,BLLK+46644 local46644 load71046644; caller1104
+0x00002788,L1C,task_entry_trampoline,当前任务id为0时调用10a6初始化然后调用任务入口,BLLK+2788 local2788 load71002788
+0x7301e354,L1C,dump_engine_config,用参数地址长度编程默认50020000窗口,L1C2+6354 local/load7301e354
+0x7301e402,L1C,dump_engine_stop_request,向默认dump窗口38写1,L1C2+6402 local/load7301e402
+0x7301e808,L1C,dump_completion_poll,读取dump窗口5c及计数完成后复制头并发送完成描述,L1C2+6808 local/load7301e808
+0x73052818,L1C,dump_command_dispatch,子命令81复制配置后尾调dump配置链,L1C2+3a818 local/load73052818
+0x7304f8b6,L1C,select_buffer_state,选择732和731区缓冲地址并写软件状态20083ba0,L1C2+378b6 local/load7304f8b6
+0x7305202a,L1C,build_memory_job_descriptor,构造含732区基址及多通道地址的工作描述符,L1C2+3a02a local/load7305202a

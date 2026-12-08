@@ -1,0 +1,46 @@
+地址,核,命名,一句话职责,证据
+0x61100de0,LK,reset_handler,有条件初始化data、清BSS后进入lk_main,lk_bllk.bin:+0xde0 / VA0x61100de0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110106c,LK,lk_main_inferred,初始化LK子系统并创建bootstrap2线程,lk_bllk.bin:+0x106c / VA0x6110106c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100fec,LK,bootstrap2_inferred,完成arch/platform/target和apps初始化,lk_bllk.bin:+0xfec / VA0x61100fec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61101168,LK,apps_init_inferred,遍历20B app记录初始化并启动线程,lk_bllk.bin:+0x1168 / VA0x61101168; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611011d0,LK,fastboot_entry_inferred,打印entry日志后进入命令循环,lk_bllk.bin:+0x11d0 / VA0x611011d0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611011ec,LK,fastboot_init_inferred,注册命令并建立transport,lk_bllk.bin:+0x11ec / VA0x611011ec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611076fc,LK,fastboot_command_loop_inferred,等待64B命令、匹配前缀并分派callback,lk_bllk.bin:+0x76fc / VA0x611076fc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61107828,LK,fastboot_transport_init_inferred,设置transport函数表及端点请求对象,lk_bllk.bin:+0x7828 / VA0x61107828; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61108568,LK,fastboot_register_commands_inferred,注册命令和getvar字段,lk_bllk.bin:+0x8568 / VA0x61108568; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61101fe0,LK,thread_bootstrap_init_inferred,初始化线程队列与bootstrap线程结构,lk_bllk.bin:+0x1fe0 / VA0x61101fe0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61101e74,LK,thread_create_inferred,分配栈及初始化线程控制块,lk_bllk.bin:+0x1e74 / VA0x61101e74; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61101edc,LK,thread_resume_inferred,将线程转入可运行队列,lk_bllk.bin:+0x1edc / VA0x61101edc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611020b0,LK,thread_become_idle_inferred,调度后在空闲路径WFI,lk_bllk.bin:+0x20b0 / VA0x611020b0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100acc,LK,arch_early_init_inferred,配置VTOR及NVIC/系统异常优先级,lk_bllk.bin:+0xacc / VA0x61100acc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100b60,LK,arch_init_inferred,启用架构功能并输出CONTROL状态,lk_bllk.bin:+0xb60 / VA0x61100b60; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100298,LK,platform_early_init_inferred,初始化平台并读取复位原因,lk_bllk.bin:+0x298 / VA0x61100298; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611001f0,LK,platform_init_inferred,硬件版本及平台外设初始化,lk_bllk.bin:+0x1f0 / VA0x611001f0; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100f4c,LK,run_init_hooks_inferred,按flags和level选择16B hook记录调用,lk_bllk.bin:+0xf4c / VA0x61100f4c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110012c,LK,disable_irq_before_boot_ap,关闭IRQ与SysTick使能,lk_bllk.bin:+0x12c / VA0x6110012c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100bb8,LK,chain_vectors_inferred,读取向量SP/Reset、设置当前SP并BX,lk_bllk.bin:+0xbb8 / VA0x61100bb8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61102ba8,LK,console_chain_inferred,控制台chain命令调用向量链装helper,lk_bllk.bin:+0x2ba8 / VA0x61102ba8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110bc84,LK,secure_stage_and_dispatch_inferred,统一验证装载后TBB分派AP链装和三个核kickoff,lk_bllk.bin:+0xbc84 / VA0x6110bc84; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110bb70,LK,verify_secure_wrapper_inferred,读取镜像长度及名字后调用boot_verify,lk_bllk.bin:+0xbb70 / VA0x6110bb70; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61107a4c,LK,classify_modem_partition_inferred,比较分区名并返回分派id,lk_bllk.bin:+0x7a4c / VA0x61107a4c; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110bba8,LK,parse_sdrh_groups_inferred,处理SDRH分组与命令脚本并核验CRC,lk_bllk.bin:+0xbba8 / VA0x6110bba8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110bc64,LK,stage_sdrh_wrapper_inferred,外层参数镜像装载包装,lk_bllk.bin:+0xbc64 / VA0x6110bc64; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100524,LK,validate_execute_sdrh_commands_inferred,验证参数header并遍历20B记录,lk_bllk.bin:+0x524 / VA0x61100524; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611002fc,LK,execute_sdrh_command_inferred,执行宽度寄存器操作、等待、延时和复制命令,lk_bllk.bin:+0x2fc / VA0x611002fc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100074,LK,check_parameter_crc_inferred,初值3692的表驱动CRC并比较尾部两字节,lk_bllk.bin:+0x74 / VA0x61100074; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x6110b248,LK,check_destination_range_inferred,检查目标起止是否包含于允许区间表,lk_bllk.bin:+0xb248 / VA0x6110b248; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611070e8,LK,log_level_printf_inferred,按有符号level过滤并输出前缀与格式化文本,lk_bllk.bin:+0x70e8 / VA0x611070e8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61107094,LK,panic_inferred,输出caller和可变参数后进入halt,lk_bllk.bin:+0x7094 / VA0x61107094; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611000e4,LK,platform_halt_inferred,关闭IRQ、选择全局复位或WFI等待,lk_bllk.bin:+0xe4 / VA0x611000e4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611000bc,LK,ap_global_reset_inferred,输出日志并写全局控制寄存器,lk_bllk.bin:+0xbc / VA0x611000bc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100bdc,LK,dump_exception_frame_inferred,按固定寄存器帧布局打印r0-r12/LR/PC/PSR,lk_bllk.bin:+0xbdc / VA0x61100bdc; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100da4,LK,hardfault_vector_wrapper,保存r4-r11并进入C fault处理,lk_bllk.bin:+0xda4 / VA0x61100da4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100c40,LK,hardfault_handler_inferred,打印异常帧与SCB状态后halt,lk_bllk.bin:+0xc40 / VA0x61100c40; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100dae,LK,memmanage_vector_wrapper,保存r4-r11并进入内存异常处理,lk_bllk.bin:+0xdae / VA0x61100dae; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100c70,LK,memmanage_handler_inferred,解析CFSR与MMFAR后halt,lk_bllk.bin:+0xc70 / VA0x61100c70; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100db8,LK,busfault_vector_wrapper,保存r4-r11并进入总线异常处理,lk_bllk.bin:+0xdb8 / VA0x61100db8; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100cec,LK,busfault_handler_inferred,打印总线异常帧并halt,lk_bllk.bin:+0xcec / VA0x61100cec; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100dc2,LK,usagefault_vector_wrapper,保存r4-r11并进入用法异常处理,lk_bllk.bin:+0xdc2 / VA0x61100dc2; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x61100d08,LK,usagefault_handler_inferred,解析CFSR高半并halt,lk_bllk.bin:+0xd08 / VA0x61100d08; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611036c4,LK,get_boot_mode_inferred,根据4804003c状态形成F0-F3 bootmode,lk_bllk.bin:+0x36c4 / VA0x611036c4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt
+0x611036b4,LK,prepare_usb_mode_register_inferred,向40005034写10000的bootmode条件动作,lk_bllk.bin:+0x36b4 / VA0x611036b4; lk.md / lk-data/lk-focus.asm / security-data/lk-assembly.txt

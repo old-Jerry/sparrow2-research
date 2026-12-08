@@ -1,0 +1,39 @@
+/cali/sdr/nvram/:
+total 952
+-rw------- 1 root root 428128 1970-01-01 08:00 amt.bin
+-rw------- 1 root root 428128 1970-01-01 08:00 amt_bak.bin
+-rw------- 2 root root   1120 2026-12-04 18:59 cp_nvram.bin
+-rw------- 1 root root   1120 1970-01-01 08:00 cp_nvram_bak.bin
+drwx------ 2 root root   4096 1970-01-01 08:00 nvram_wa520
+drwx------ 2 root root   4096 2026-06-02 11:45 nvram_wm1695
+drwx------ 2 root root   4096 2026-06-03 16:43 nvram_za530_lite
+drwx------ 2 root root   4096 2026-06-03 15:31 nvram_za530_pro
+-rw------- 1 root root      9 2026-06-03 16:43 pigeon_current_type
+-rw------- 1 root root  10336 2025-04-24 00:46 rf_nvram.bin
+-rw------- 1 root root  10336 1970-01-01 08:00 rf_nvram_bak.bin
+-rw------- 1 root root     80 2026-12-04 18:59 share_info.bin
+-rw------- 1 root root     80 1970-01-01 08:00 share_info_bak.bin
+
+/vendor/modem_firmware/sparrow2/:
+total 2376
+-rw-r--r-- 1 root root  428128 1970-01-01 08:00 amt.bin
+-rw-r--r-- 2 root root  326048 1970-01-01 08:00 ap.img
+-rw-r--r-- 1 root root  131072 2026-12-04 16:24 bootarea.img
+-rw-r--r-- 2 root root  440960 1970-01-01 08:00 cp.img
+-rw-r--r-- 2 root root    1120 1970-01-01 08:00 cp_nvram.bin
+-rw-r--r-- 2 root root  245408 1970-01-01 08:00 dsp.img
+-rw-r--r-- 2 root root     864 1970-01-01 08:00 ipc.bin
+-rw-r--r-- 2 root root  618464 1970-01-01 08:00 l1c.img
+-rw-r--r-- 2 root root  123248 1970-01-01 08:00 pwr.bin
+-rw-r--r-- 2 root root   10336 1970-01-01 08:00 rf_nvram.bin
+-rw-r--r-- 2 root root   46816 2026-12-04 16:12 scp.img
+-rw-r--r-- 2 root root      80 1970-01-01 08:00 share_info.bin
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa020
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa140
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa233
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa520
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa521
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wa530
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 wm1695
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 za530_lite
+drwxr-xr-x 2 root shell   4096 1970-01-01 08:00 za530_pro

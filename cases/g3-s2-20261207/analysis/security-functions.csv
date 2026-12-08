@@ -1,0 +1,25 @@
+地址,核,命名,一句话职责,证据
+0x61103730,LK,boot_verify_init_inferred,选择安全mode、设公钥callback并派生key组,lk_bllk.bin:+3730..3873
+0x611038bc,LK,boot_verify_inferred,获取公钥并校验hash、注册PRAK和key组后调用IM*H验证,lk_bllk.bin:+38bc..39e5
+0x611079c8,LK,pubkey_ram_callback_inferred,从61118cc8复制0x400字节,lk_bllk.bin:+79c8..79e5;+79e8
+0x6110b078,LK,verify_imah_inferred,校验头、RSA签名后调用payload处理,lk_bllk.bin:+b078..b213
+0x6110ae64,LK,decrypt_chunks_and_digest_inferred,解scramble并按chunk目标处理payload、比较处理链digest与header字段（该字段匹配密文payload）,lk_bllk.bin:+ae64..b041
+0x6110ada8,LK,copy_plain_chunks_inferred,不解密分支按chunk记录复制,lk_bllk.bin:+ada8..ae55
+0x6110ac88,LK,crypto_oneshot_inferred,配置/流式处理/完成硬件crypto会话,lk_bllk.bin:+ac88..accb
+0x6110acd0,LK,verify_signature_inferred,调用RSA3072验证并规范化返回值,lk_bllk.bin:+acd0..acf3
+0x6110a408,LK,rsa3072_verify_inferred,384B签名与96word模幂运算,lk_bllk.bin:+a408..a55f
+0x6110b284,LK,keyslot_lookup_inferred,在RSA与对称槽阵列按id查找,lk_bllk.bin:+b284..b2c9
+0x6110b2e4,LK,keyslot_insert_inferred,验证key结构并占用空槽，满槽报no key slot,lk_bllk.bin:+b2e4..b38b
+0x6110b39c,LK,keyslot_lookup_material_inferred,查key并返回slot+20材料指针,lk_bllk.bin:+b39c..b3b7
+0x6110b3b8,LK,derive_image_key_group_inferred,按label/id组调用CMAC型KDF,lk_bllk.bin:+b3b8..b43b
+0x6110b454,LK,register_image_key_group_inferred,注册派生key组，忽略单次注册返回值,lk_bllk.bin:+b454..b497
+0x6110a78c,LK,counter_cmac_kdf_inferred,以counter/label/context/长度构造CMAC输入,lk_bllk.bin:+a78c..a863
+0x611006b4,LK,prepare_security_transfer_inferred,构造SAAK及四个SEC ROOT等label派生输出，清零临时数据,lk_bllk.bin:+6b4..abf
+0x61103a14,LK,antirollback_verify_stub_inferred,常量return0,lk_bllk.bin:+3a14:00207047
+0x61103a10,LK,antirollback_init_stub_inferred,常量return0,lk_bllk.bin:+3a10:00207047
+0x61102e50,LK,efuse_group_read_inferred,通过48043008/48043018选择并读取group,lk_bllk.bin:+2e50..2e8d
+0x6110186e,LK,crypto_engine_config_inferred,配置49318000引擎密钥IV模式,lk_bllk.bin:+186e..1907
+0x61101918,LK,crypto_engine_stream_inferred,读写引擎FIFO,lk_bllk.bin:+1918..1993
+0x61101994,LK,crypto_engine_finish_inferred,等待状态并读取32B digest,lk_bllk.bin:+1994..19d5
+0x61103fd8,LK,partition_ram_buffer_inferred,将crashcnt等名称映射到RAM缓存,lk_bllk.bin:+3fd8..405d
+0x61103f14,LK,partition_record_commit_inferred,递增通用记录序号、重算CRC并写交替副本,lk_bllk.bin:+3f14..3fc9

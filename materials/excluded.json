@@ -1,0 +1,118 @@
+[
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/security-data/sec-lk.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/scatter/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/focus-pass2.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/ap_bllk/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/focus-pass2.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/focus-pass3.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/startup/scp_blm0/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/cp_bllk/final/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/ap_bllk/final/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/l1c_bllk/final/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/core.gpr",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/focus.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  },
+  {
+    "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/cores/scp_blm0/final/ghidra.log",
+    "reason": "database/cache/log/unsupported artifact excluded"
+  }
+]

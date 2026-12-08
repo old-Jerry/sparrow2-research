@@ -1,0 +1,13 @@
+<copied from file: /Users/oldjerry/Documents/DJI产品研究/Goggles3/helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/evidence/gate1-run.log>
+AGENT_AFTER_STOP: 0 0
+PULSE_DONE
+BOOTROM_FOUND iter=2 node=/dev/bus/usb/001/004 path=/sys/bus/usb/devices/1-1
+brload: 131072 bytes
+  enuflag sent
+  got 'D'
+  header sent
+  got 'J'
+  image sent (131072 bytes)
+  got 'I'
+brload OK
+BRLOAD_RC=0

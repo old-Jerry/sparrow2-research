@@ -1,0 +1,15 @@
+地址,核,命名,一句话职责,证据
+0x0000432c,AP,amt_nvram_read_dispatch_inferred,按请求索引选择amt/rf/im读callback,ap_bllk.bin:+0x3f2c/VA0x432c;table+48ff8
+0x00004518,AP,amt_nvram_write_dispatch_inferred,按请求索引选择amt/rf/im写callback,ap_bllk.bin:+0x4118/VA0x4518;table+49010
+0x000311d0,AP,im_window_read_inferred,从73200000+offset复制到调用方buffer,ap_bllk.bin:+0x30dd0/VA0x311d0
+0x00031294,AP,im_window_write_inferred,从调用方buffer复制到73200000+offset,ap_bllk.bin:+0x30e94/VA0x31294
+0x0002dc28,AP,mpu_disable_inferred,DSB/ISB后清MPU_CTRL.bit0,ap_bllk.bin:+0x2d828/VA0x2dc28
+0x0002dc40,AP,mpu_enable_inferred,DSB/ISB后写MPU_CTRL并置bit0,ap_bllk.bin:+0x2d840/VA0x2dc40
+0x000026b4,SCP,console_pd_set_inferred,解析pd_id/state并调用通用domain set,scp_blm0.bin:+0x26b4/local0x26b4/load0x620026b4
+0x00005880,SCP,power_domain_set_inferred,按on/off调用底层电源序列和idle握手,scp_blm0.bin:+0x5880/local0x5880/load0x62005880
+0x00002aa0,SCP,power_domain_on_inferred,按config执行switch/clock/reset/isolation及ack等待,scp_blm0.bin:+0x2aa0/local0x2aa0/load0x62002aa0
+0x00002bcc,SCP,power_domain_off_inferred,按config关闭clock隔离复位与switch,scp_blm0.bin:+0x2bcc/local0x2bcc/load0x62002bcc
+0x00005b24,SCP,pd_element_init_inferred,安装配置并按两个auto flag决定上电或断电,scp_blm0.bin:+0x5b24/local0x5b24/load0x62005b24
+0x00005a58,SCP,pd_requested_state_inferred,框架状态回调转发on/off并回应,scp_blm0.bin:+0x5a58/local0x5a58/load0x62005a58
+0x00008898,SCP,wait_mask_set_inferred,轮询掩码全部置位直至超时,scp_blm0.bin:+0x8898/local0x8898/load0x62008898
+0x000088cc,SCP,wait_mask_clear_inferred,轮询掩码全部清零直至超时,scp_blm0.bin:+0x88cc/local0x88cc/load0x620088cc

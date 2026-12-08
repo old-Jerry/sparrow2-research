@@ -1,0 +1,20 @@
+地址,装载VA,核,命名,一句话职责,证据
+0x1575c,0x7101575c,L1C,load_hw_table_52041800,从73190000/73190100装入硬件参数窗口,l1c_bllk.bin:+0x1575c; literals+0x15804/08/0c
+0x1b564,0x7101b564,L1C,lookup_numeric_key_73190360,按8B条目查key返回byte值,l1c_bllk.bin:+0x1b564; literal+0x1b588
+0x73018b84,0x73018b84,L1C,load_hw_table_52083f00,从73191f70复制0x100B硬件表,l1c_seg1.bin:+0xb84; literal+0xc58
+0x2e0a8,0x7102e0a8,L1C,state_slot_6c,返回731b36f8+id*0x6c,l1c_bllk.bin:+0x2e0a8
+0x2e0d0,0x7102e0d0,L1C,state_slot_68,返回731b37d0+id*0x68,l1c_bllk.bin:+0x2e0d0
+0x43c38,0x71043c38,L1C,load_grouped_coefficients,以0x480分组从731d0000写硬件系数,l1c_bllk.bin:+0x43c38; literal+0x43da4
+0x7303f7e8,0x7303f7e8,L1C,apply_short_correction_table,读取731d1b0c修正数值计算,l1c_seg1.bin:+0x277e8
+0x3413c,0x7103413c,L1C,state_slot_128,返回731d3d68+id*0x128,l1c_bllk.bin:+0x3413c
+0x34150,0x71034150,L1C,state_subslot_48,返回731d3d68+id*0x128+subid*0x48+8,l1c_bllk.bin:+0x34150
+0x41f80,0x71041f80,L1C,move_instance_state,移动清零731dxxxx内的状态字段,l1c_bllk.bin:+0x41f80
+0x38a40,0x71038a40,L1C,update_descriptor_16,更新731d6300的16B实例描述符,l1c_bllk.bin:+0x38a40
+0x30414,0x71030414,L1C,parse_descriptor_input,解析位域并可保存16B到731d62e0,l1c_bllk.bin:+0x30414
+0x3f92c,0x7103f92c,L1C,rotate_packet_workarea,在731d5c80选择0x210/0xb0步长工作区,l1c_bllk.bin:+0x3f92c
+0x298b4,0x710298b4,L1C,shared_slot_e08,返回733c6000+id*0xe08+0xa00,l1c_bllk.bin:+0x298b4
+0xbc8c,0x7100bc8c,L1C,ring_available_bytes,根据50020054指针计算733c8610..9610环可读量,l1c_bllk.bin:+0xbc8c
+0x458fc,0x710458fc,L1C,collect_ring_records_55aa,每16B检查0x55aa并收集环记录指针,l1c_bllk.bin:+0x458fc
+0x35ea4,0x71035ea4,L1C,build_data_buffer_message,以73100000+descriptor_word2*8构造消息buffer指针,l1c_bllk.bin:+0x35ea4
+0x7304f5d4,0x7304f5d4,L1C,assign_data_buffers,按参数从731xxxxx生成对齐buffer地址,l1c_seg1.bin:+0x375d4
+0x73052a30,0x73052a30,L1C,init_data_capture_state,初始化731b6850状态及73100000地址字段,l1c_seg1.bin:+0x3aa30
