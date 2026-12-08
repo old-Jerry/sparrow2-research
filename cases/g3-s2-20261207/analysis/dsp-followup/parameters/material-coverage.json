@@ -1,0 +1,133 @@
+{
+  "baseline_commit": "ecacc4543f147e9ce19bdb0cc7281a5dba1728ac",
+  "method": "bounded text search of five saved acquisition logs and report; no hardware observation; no-hit does not imply event did not occur",
+  "patterns": [
+    "\\[DUMP\\]",
+    "dump finish",
+    "731b6850",
+    "5002002c",
+    "0xc003",
+    "0x0082",
+    "cmd.{0,10}0x82"
+  ],
+  "files": [
+    {
+      "path": "cases/g3-s2-20261207/report.md",
+      "bytes": 8022,
+      "sha256": "7b5b5bb9e3766586341ae15f13314ec33772214f70a5d984fd699772e1676e6a",
+      "hits": []
+    },
+    {
+      "path": "cases/g3-s2-20261207/evidence/gate4-console-full.log",
+      "bytes": 3194,
+      "sha256": "912bb606a9964b7faf434b74e27dd3bbd22bd4c9777f6ebbeec2bab631c73f1f",
+      "hits": []
+    },
+    {
+      "path": "cases/g3-s2-20261207/evidence/gate4-flashall.log",
+      "bytes": 858,
+      "sha256": "3e0a794998c26b37cb25e2c373e25f706779feb4c0a0295ee464ff59fb11c525",
+      "hits": []
+    },
+    {
+      "path": "cases/g3-s2-20261207/evidence/round2-ap-console.log",
+      "bytes": 133,
+      "sha256": "aa5293d11da3348bf080a01bdc87a7ebc2429d26d2df03a44a90d92b7006aee9",
+      "hits": []
+    },
+    {
+      "path": "cases/g3-s2-20261207/evidence/round2-ap-flash.log",
+      "bytes": 84,
+      "sha256": "acbd647d513014a52f4122575d8082ac8e867c6f71bdab43b35cc2e352112635",
+      "hits": []
+    },
+    {
+      "path": "cases/g3-s2-20261207/artifacts/g3_s2_rest/lk_uart_stage.log",
+      "bytes": 599,
+      "sha256": "28ae1e62f08d09019e90659c1f0830f2d84ea88f22efa7574ebfd2f845e09285",
+      "hits": []
+    }
+  ],
+  "runtime_addresses": [
+    {
+      "address": "0x731b6850",
+      "captured_regions_containing_address": []
+    },
+    {
+      "address": "0x20007eb4",
+      "captured_regions_containing_address": []
+    },
+    {
+      "address": "0x20003464",
+      "captured_regions_containing_address": []
+    },
+    {
+      "address": "0x20002474",
+      "captured_regions_containing_address": []
+    },
+    {
+      "address": "0x50020000",
+      "captured_regions_containing_address": []
+    },
+    {
+      "address": "0x73340000",
+      "captured_regions_containing_address": []
+    }
+  ],
+  "containers": [
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/root_common/bootarea.img",
+      "bytes": 131072,
+      "sha256": "d2d6bbc6341962c3ee36be9eb47b9f8073bdc1f229b96bf026c31764cb6f4b8c",
+      "imh_offset": "0x400",
+      "field_98_offset": "0x498",
+      "field_98_bytes": "42 79 a5 a9",
+      "field_98_u32_le": "0xa9a57942"
+    },
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/ap.img",
+      "bytes": 326048,
+      "sha256": "59c3ef0eca0274e4bb0573c4e553a64a77c918a858d8d8ceb0ecfedf7739c078",
+      "imh_offset": "0x0",
+      "field_98_offset": "0x98",
+      "field_98_bytes": "73 92 c3 25",
+      "field_98_u32_le": "0x25c39273"
+    },
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/cp.img",
+      "bytes": 440960,
+      "sha256": "7bb2ac6a146c8da7e2c7691a0fead0079d95740845e9c5cfad8137f9f81fb83b",
+      "imh_offset": "0x0",
+      "field_98_offset": "0x98",
+      "field_98_bytes": "99 a3 d2 fb",
+      "field_98_u32_le": "0xfbd2a399"
+    },
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/dsp.img",
+      "bytes": 245408,
+      "sha256": "3ada623ab03914382d00364b7e657b35239a7343fff7e8409fb27f575d97aede",
+      "imh_offset": "0x0",
+      "field_98_offset": "0x98",
+      "field_98_bytes": "ed 65 6d eb",
+      "field_98_u32_le": "0xeb6d65ed"
+    },
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/l1c.img",
+      "bytes": 618464,
+      "sha256": "058d4058985046bc070e5c8862d8502ac875d1c53d3c46d82f8460f145cdafc7",
+      "imh_offset": "0x0",
+      "field_98_offset": "0x98",
+      "field_98_bytes": "31 b2 c3 bf",
+      "field_98_u32_le": "0xbfc3b231"
+    },
+    {
+      "path": "_snapshots/01.00.1300_20261203/za530_pro_fw/za530_pro/scp.img",
+      "bytes": 46816,
+      "sha256": "baca472522e14831e13093337ad2d8f71709bfe0750c90df27ad503598d20ffa",
+      "imh_offset": "0x0",
+      "field_98_offset": "0x98",
+      "field_98_bytes": "b3 59 05 59",
+      "field_98_u32_le": "0x590559b3"
+    }
+  ]
+}

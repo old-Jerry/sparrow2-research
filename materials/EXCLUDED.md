@@ -6,6 +6,6 @@
 - 原始容器仅收录分析实际使用的6个IM*H；本机校准参数与其余库存附件未整体打包。
 - 缺少BootROM、可靠73340000程序区转储、732暂存区“释放其它核前”的独立快照、本次消息/参数/MMIO运行轨迹；不能用派生块替代。
 - CP第4条scatter与DSP实际覆盖归因仍未决；其错误/边界回执保留。
-- 社区仅登记两个入口，未宣称逐PR/commit审核完成。
+- 社区当前可访问PR/fork/分支审计已收录，覆盖与未取得项见[sources/community.md](../sources/community.md)；未取得作者完整硬件轨迹或不同release的认证明文。
 
 文件级排除清单：[excluded.json](excluded.json)。该清单记录已遍历分析目录中的文件排除项；被整目录剪枝的`.rep`缓存和导出自身不逐内部文件列出。Markdown指向未收录数据库的链接改指本页，原/导出哈希及变更原因见[source-map](source-map.tsv)。

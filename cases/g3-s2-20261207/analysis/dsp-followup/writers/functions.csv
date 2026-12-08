@@ -10,6 +10,6 @@
 0x7301e354,L1C,dump_engine_config,用参数地址长度编程默认50020000窗口,L1C2+6354 local/load7301e354
 0x7301e402,L1C,dump_engine_stop_request,向默认dump窗口38写1,L1C2+6402 local/load7301e402
 0x7301e808,L1C,dump_completion_poll,读取dump窗口5c及计数完成后复制头并发送完成描述,L1C2+6808 local/load7301e808
-0x73052818,L1C,dump_command_dispatch,子命令81复制配置后尾调dump配置链,L1C2+3a818 local/load73052818
+0x73052818,L1C,dump_command_dispatch,子命令82复制配置后尾调dump配置链；81为返回项,L1C2+3a818 local/load73052818
 0x7304f8b6,L1C,select_buffer_state,选择732和731区缓冲地址并写软件状态20083ba0,L1C2+378b6 local/load7304f8b6
 0x7305202a,L1C,build_memory_job_descriptor,构造含732区基址及多通道地址的工作描述符,L1C2+3a02a local/load7305202a

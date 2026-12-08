@@ -1,0 +1,81 @@
+{
+  "direct_branch_candidates": [
+    {
+      "file": "l1c_seg1.bin",
+      "offset": "0x3a9a8",
+      "va": "0x730529a8",
+      "bytes": "36e7",
+      "mnemonic": "b",
+      "operands": "#0x73052818",
+      "warning": "candidate, no reachability proof"
+    }
+  ],
+  "absolute_pointer_search": [
+    {
+      "file": "cases/g3-s2-20261207/artifacts/g3_s2_final/l1c_bllk.bin",
+      "sha256": "23dc6bd13ff201373b5bbd693785eca8459eebdf29fea8bd82b373bd3f24c517",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/artifacts/g3_s2_final/l1c_seg1.bin",
+      "sha256": "006682f47bd8a2f95d2ca72ce9791f9dd4d8e99065654e6f878761d5d47acc04",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/20000000-8bc4-decompress.bin",
+      "sha256": "dec1fa7a0a007ec6bb7178ea34f3a6a0cb19fbfba32edfe701818deef59547d8",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/20008bc4-838b4-zero.bin",
+      "sha256": "f63dfcf4f990ef953e9119ffdc1fdf5b2c9cc8da376e3ce479c4bba73ed916a4",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/7026ec00-d14-decompress.bin",
+      "sha256": "731ead1274a698bed3566a00e851d73d8c816adb7a4a6b8dd768a405fe47082f",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/7307f400-18-copy.bin",
+      "sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73100000-3c308-decompress.bin",
+      "sha256": "f8f2130076f5465b8aaaaf6cda28056fab47d36f3cc130ed2bc3bdd593732fa3",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73190000-1f70-copy.bin",
+      "sha256": "8f1492bcf84637c772b03f57610182c78cb7c420480035d406c0984a1c63da2c",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/73191f70-24dd4-decompress.bin",
+      "sha256": "02a35269914d243be7f5933cb78dfdb633dad207bb41673affe57f086475598f",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d0000-1b24-copy.bin",
+      "sha256": "397a8ca821b8e77b5b316ce9abb58d5d481f74ef4bda925410a8d49e86126ac7",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d1b24-2494-decompress.bin",
+      "sha256": "e5aafc9960fd3d9ae1be5d1a2497fb3dbd1d637a41f9d9b5e3f87710157db386",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/731d5c00-7b0-decompress.bin",
+      "sha256": "ad03396ba1f4627e67e662a75714170df3466d9aca8a4c3a8485f906fa8ebfe6",
+      "hits": []
+    },
+    {
+      "file": "cases/g3-s2-20261207/analysis/cores/l1c_scatter/733c6000-3a10-decompress.bin",
+      "sha256": "8e06b06010fac7a4fb1f5364fbef545a22a5dcb11db4d1ffbf1224e725efbd3b",
+      "hits": []
+    }
+  ],
+  "warning": "negative search does not establish unreachability; indirect/computed/relative/runtime references are not excluded"
+}

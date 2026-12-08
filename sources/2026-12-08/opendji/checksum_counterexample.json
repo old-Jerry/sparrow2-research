@@ -1,0 +1,15 @@
+{
+  "purpose": "Show equality of an additive 32-bit checksum cannot prove byte identity",
+  "kind": "offline synthetic integer arithmetic; no vendor firmware or hardware",
+  "a": {
+    "hex": "0100000002000000",
+    "sum32": 3,
+    "sha256": "34fb5c825de7ca4aea6e712f19d439c1da0c92c37b423936c5f618545ca4fa1f"
+  },
+  "b": {
+    "hex": "0000000003000000",
+    "sum32": 3,
+    "sha256": "9ae4c9d0864c30005acac91f21015f39e35691a056d606a097c8cf8380275a17"
+  },
+  "bytes_equal": false
+}

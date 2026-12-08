@@ -1,0 +1,10 @@
+local_va,load_va,file_offset,core,analysis_name,role,evidence
+0x73052980,0x73052980,0x3a980,L1C,dump_read_write_router,msg+0x12 bit0 routes to write or read side; upstream unresolved,byte-evidence.asm
+0x73052818,0x73052818,0x3a818,L1C,dump_write_dispatch,subcommand0x82 copies44B;0x81 returns,byte-evidence.asm
+0x7301e588,0x7301e588,0x6588,L1C,dump_config_consumer,Q+4 target and Q+8 length to config; conditional early return,byte-evidence.asm
+0x7301e354,0x7301e354,0x6354,L1C,dump_window_config,enable-dependent window+0x28/+0x2c writes,byte-evidence.asm
+0x7301e808,0x7301e808,0x6808,L1C,dump_completion_description,conditional header copy and28B local descriptor,byte-evidence.asm
+0x73059f40,0x73059f40,0x41f40,L1C,send_local_descriptor_thunk,Thumb thunk to local452a0,byte-evidence.asm
+0x000452a0,0x710452a0,0x452a0,L1C,send_local_descriptor,skip8B local header and transmit even-rounded u16 length,byte-evidence.asm
+0x00045860,0x71045860,0x45860,L1C,send_via_handle,handle20007d60 to ring writer;RTOS path not emulated,independent-excerpts/fn-00045860.asm
+0x00046740,0x71046740,0x46740,L1C,ring_write_candidate,copy with wrap and update write cursor;conditional notify,independent-excerpts/fn-00046740.asm

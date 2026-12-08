@@ -1,0 +1,92 @@
+[
+  {
+    "path": "README.md",
+    "size": 5777,
+    "expected_size": 5777,
+    "git_blob_sha": "f7170e918fc119d3d507bfa5fad9eca8bd6a44bf",
+    "expected_git_blob_sha": "f7170e918fc119d3d507bfa5fad9eca8bd6a44bf",
+    "match": true,
+    "sha256": "007d6752fea91e2a29b270dd85c023d0a77839450f12eebdbbc70a85b27db99e"
+  },
+  {
+    "path": "sim/sim.c",
+    "size": 5813,
+    "expected_size": 5813,
+    "git_blob_sha": "3890e660308548fe6e47dfee1c31820925fd5d7d",
+    "expected_git_blob_sha": "3890e660308548fe6e47dfee1c31820925fd5d7d",
+    "match": true,
+    "sha256": "4ec45c9086ebdca6c2ef52a68c1dec1c6b57f77b0a01a2a5aaf63190bd51b76e"
+  },
+  {
+    "path": "captures/bringup.log",
+    "size": 2000,
+    "expected_size": 2000,
+    "git_blob_sha": "16e05d042617b0c99de85b2639de4731a75bbe01",
+    "expected_git_blob_sha": "16e05d042617b0c99de85b2639de4731a75bbe01",
+    "match": true,
+    "sha256": "72496edc12ca66b20dff0fe74602e1ad2bf69b019dbc386482bf200e6354e2db"
+  },
+  {
+    "path": "notes/reproduce.md",
+    "size": 6556,
+    "expected_size": 6556,
+    "git_blob_sha": "73ca90ccf39294426a59303e962cc12b9f3e6495",
+    "expected_git_blob_sha": "73ca90ccf39294426a59303e962cc12b9f3e6495",
+    "match": true,
+    "sha256": "9006a4577c340f8fe4ddb8f138531b8f290f5c4aa368003bde7050c486d5b3a7"
+  },
+  {
+    "path": "notes/sparrow2-1600-hashes.md",
+    "size": 853,
+    "expected_size": 853,
+    "git_blob_sha": "7864faa8cfd38fcb248a47a528b8325ed085c1cb",
+    "expected_git_blob_sha": "7864faa8cfd38fcb248a47a528b8325ed085c1cb",
+    "match": true,
+    "sha256": "580a0b248211bf4def076d90e622a7d1c71bcabea48758b7e82897908b72a683"
+  },
+  {
+    "path": "notes/sim-findings.md",
+    "size": 8798,
+    "expected_size": 8798,
+    "git_blob_sha": "fdd668bdf4231e1c580c3803b6aa2175e7b8cf36",
+    "expected_git_blob_sha": "fdd668bdf4231e1c580c3803b6aa2175e7b8cf36",
+    "match": true,
+    "sha256": "0c4a89c2c230ccb3cfdf53fb977ff9d2b4fe1d7d02082b859285da7b93cc53fd"
+  },
+  {
+    "path": "notes/root-on-1600.md",
+    "size": 2190,
+    "expected_size": 2190,
+    "git_blob_sha": "295ae719cd4622299cbb1f5659688272259223bb",
+    "expected_git_blob_sha": "295ae719cd4622299cbb1f5659688272259223bb",
+    "match": true,
+    "sha256": "95d3ca8fb5e9c14ec8c59cf3ed1a019b0f03a69f26d8d67217ea0bca2f3043bf"
+  },
+  {
+    "path": "captures/sparrow2_1600/SHA256SUMS",
+    "size": 669,
+    "expected_size": 669,
+    "git_blob_sha": "37608f5b68e0b9588bd4acad6f8eebe2b80810f8",
+    "expected_git_blob_sha": "37608f5b68e0b9588bd4acad6f8eebe2b80810f8",
+    "match": true,
+    "sha256": "f5ba38f6e4743d294cd075940d06a55d6753847c269ff021ecbc30a95f9f40c3"
+  },
+  {
+    "path": "notes/research/README.md",
+    "size": 298,
+    "expected_size": 298,
+    "git_blob_sha": "052d295be300d114e80aa155c291dea9354ffa4f",
+    "expected_git_blob_sha": "052d295be300d114e80aa155c291dea9354ffa4f",
+    "match": true,
+    "sha256": "7db414af053021312913d6d999b78784fd2f13ccd3b15a26a6c648d14569e050"
+  },
+  {
+    "path": "notes/research/dji-radio-tx.md",
+    "size": 14091,
+    "expected_size": 14091,
+    "git_blob_sha": "921f5ed7343d2ca82f3068c2c85b932028d6b212",
+    "expected_git_blob_sha": "921f5ed7343d2ca82f3068c2c85b932028d6b212",
+    "match": true,
+    "sha256": "fd10473986885454677a9ea4448471b6224ffce9b4bc1f68c09184524890d778"
+  }
+]

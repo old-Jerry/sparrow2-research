@@ -1,0 +1,9 @@
+{
+  "fixed_commit": "ecacc4543f147e9ce19bdb0cc7281a5dba1728ac",
+  "queried_at": "2026-12-08T03:18:26.965903+00:00",
+  "blob_count": 519,
+  "tree_entries": 573,
+  "problems": [],
+  "shards_reconstructed": 272,
+  "method": "GitHub authenticated read; token URL channel discontinued after auto-review rejection; remaining content via GitHub connector; byte-exact shards reconstructed from verified originals and metadata"
+}

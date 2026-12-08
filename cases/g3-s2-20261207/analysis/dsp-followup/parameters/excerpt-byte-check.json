@@ -1,0 +1,55 @@
+{
+  "checked": "all hexadecimal instruction byte rows in extracted existing assembly against certified raw bytes",
+  "checks": [
+    {
+      "excerpt": "fn-00046740.asm",
+      "instruction_byte_rows": 59
+    },
+    {
+      "excerpt": "fn-73052980.asm",
+      "instruction_byte_rows": 20
+    },
+    {
+      "excerpt": "fn-00044450.asm",
+      "instruction_byte_rows": 110
+    },
+    {
+      "excerpt": "fn-00046674.asm",
+      "instruction_byte_rows": 17
+    },
+    {
+      "excerpt": "fn-73052698.asm",
+      "instruction_byte_rows": 136
+    },
+    {
+      "excerpt": "fn-000452a0.asm",
+      "instruction_byte_rows": 11
+    },
+    {
+      "excerpt": "fn-7305202a.asm",
+      "instruction_byte_rows": 474
+    },
+    {
+      "excerpt": "fn-00046080.asm",
+      "instruction_byte_rows": 93
+    },
+    {
+      "excerpt": "fn-00045fb4.asm",
+      "instruction_byte_rows": 2
+    },
+    {
+      "excerpt": "fn-00045860.asm",
+      "instruction_byte_rows": 58
+    },
+    {
+      "excerpt": "fn-0004433c.asm",
+      "instruction_byte_rows": 110
+    },
+    {
+      "excerpt": "fn-73059f40.asm",
+      "instruction_byte_rows": 3
+    }
+  ],
+  "total_rows": 1093,
+  "method": "static byte comparison; no Ghidra rerun, no hardware execution"
+}

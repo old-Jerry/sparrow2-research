@@ -557,9 +557,11 @@
     "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/write-chain.md",
     "repository": "cases/g3-s2-20261207/analysis/dsp-followup/write-chain.md",
     "source_sha256": "3c9d2e41145b92316464bccb494f102e235ca01cdba0cb6eb7ff19c12a401794",
-    "export_sha256": "3c9d2e41145b92316464bccb494f102e235ca01cdba0cb6eb7ff19c12a401794",
-    "bytes": 19635,
-    "transformations": []
+    "export_sha256": "3bf8f57f410741293758a99fede523de5550ea2673d038784f9fde761a448775",
+    "bytes": 19952,
+    "transformations": [
+      "2026-12-08: raw TBB bytes correct write-side dump subcommand 0x81 to 0x82; link parameter/completion evidence; raw samples unchanged"
+    ]
   },
   {
     "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/WriteExport.java",
@@ -797,9 +799,11 @@
     "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/functions.csv",
     "repository": "cases/g3-s2-20261207/analysis/dsp-followup/writers/functions.csv",
     "source_sha256": "9c590b657a5e207d3eb0c1508c0ca5e39510f802b87ed94584eb07f8dab59d30",
-    "export_sha256": "9c590b657a5e207d3eb0c1508c0ca5e39510f802b87ed94584eb07f8dab59d30",
-    "bytes": 1940,
-    "transformations": []
+    "export_sha256": "84cec414ace8fbd7948aeb6f90bbceb1dbb730ea2dbe9360fd2bbd7c926e7d7f",
+    "bytes": 1957,
+    "transformations": [
+      "2026-12-08: correct dump_command_dispatch semantics from subcommand81 to82 using S+3a836 TBB"
+    ]
   },
   {
     "source": "helmd-cases/2026-12-07-从-DJI-Goggles-3-e3t_zv902-导出-Sparrow2-射频-die-的固件/analysis/dsp-followup/writers/write-calls.tsv",

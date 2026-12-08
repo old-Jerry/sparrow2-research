@@ -40,6 +40,7 @@ RAM清单版本：`e3t_zv902 / 10.00.59.40`。下表原始bin无变换；九段�
 | 基线启动总图 | [bootchain.md](../cases/g3-s2-20261207/analysis/bootchain.md) |
 | 各核专题 | [LK](../cases/g3-s2-20261207/analysis/lk.md) · [AP](../cases/g3-s2-20261207/analysis/ap.md) · [CP](../cases/g3-s2-20261207/analysis/cp.md) · [L1C](../cases/g3-s2-20261207/analysis/l1c.md) · [SCP](../cases/g3-s2-20261207/analysis/scp.md) |
 | 安全/容器 | [安全](../cases/g3-s2-20261207/analysis/security.md) · [容器](../cases/g3-s2-20261207/analysis/containers.md) |
+| 本轮dump参数/完成描述 | [配置子命令0x82与20B发送体](../cases/g3-s2-20261207/analysis/dsp-followup/dump-command-parameters.md) · [原字节与离线验证](../cases/g3-s2-20261207/analysis/dsp-followup/parameters/validation.json) |
 | 当前DSP后续 | [写入与二级装载](../cases/g3-s2-20261207/analysis/dsp-followup/write-chain.md) · [scatter目的区](../cases/g3-s2-20261207/analysis/dsp-followup/scatter-destinations.md) · [其它核排查](../cases/g3-s2-20261207/analysis/dsp-followup/dsp-startup.md) |
 | 基线函数条目152条/147个核+地址 | [functions.csv](../cases/g3-s2-20261207/analysis/functions.csv) |
 | 新函数片段，尚未与基线去重合并 | [scatter19条](../cases/g3-s2-20261207/analysis/dsp-followup/scatter/functions.csv) · [startup14条](../cases/g3-s2-20261207/analysis/dsp-followup/startup/functions.csv) · [writers14条](../cases/g3-s2-20261207/analysis/dsp-followup/writers/functions.csv) |
@@ -53,3 +54,12 @@ RAM清单版本：`e3t_zv902 / 10.00.59.40`。下表原始bin无变换；九段�
 - 历史采集器保留其来源字节与SHA；未声称它对应已审核的上游PR/commit。不可默认执行其ADB/USB/UART路径。
 - 派生数据、初始化内存重建、合成record及仿真输入不等于本次实测RAM；报告中的核内VA/装载VA必须同时保留。
 - 索引材料为稳定快照；后续研究需更新STATUS、session、相关索引和实际Git提交。
+
+## 2026-12-08新增研究索引
+
+- [社区固定快照与逐主题对照](../sources/community.md)。
+- [本轮session](../sessions/2026-12-08-dump-parameters-and-community.md)：TBB纠错、推断边界、执行能力与交接。
+- [本轮9项函数补充](../cases/g3-s2-20261207/analysis/dsp-followup/parameters/functions.csv)：保留local/load/文件offset，分析命名不冒充厂商符号。
+- [本轮新增/修订材料摘要清单](research-updates-2026-12-08.json)：新文件SHA256及旧映射变更原因。
+
+原始样本与历史采集日志未改动。write-chain.md及writers/functions.csv的0x81表述改为原字节支持的0x82；source-map保留原始source SHA，更新export SHA并登记修订原因。

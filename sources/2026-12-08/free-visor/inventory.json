@@ -1,0 +1,135 @@
+{
+  "query_time_utc": "2026-12-08T03:15:11Z",
+  "query_time_asia_shanghai": "2026-12-08 11:15:11 +08:00",
+  "repository": "mojavemesa-lgtm/free-visor",
+  "default_branch": "main",
+  "commit": "85a52d0ee8cd515e0ff3684c67af5cbb6da3efb4",
+  "tree_truncated": false,
+  "coverage": {
+    "pulls": {
+      "state": "all",
+      "per_page": 100,
+      "pages": [
+        {
+          "page": 1,
+          "count": 0
+        },
+        {
+          "page": 2,
+          "count": 0
+        }
+      ],
+      "open": 0,
+      "closed_unmerged": 0,
+      "merged": 0
+    },
+    "branches": {
+      "per_page": 100,
+      "pages": [
+        {
+          "page": 1,
+          "count": 1
+        },
+        {
+          "page": 2,
+          "count": 0
+        }
+      ],
+      "branches": [
+        {
+          "name": "main",
+          "sha": "85a52d0ee8cd515e0ff3684c67af5cbb6da3efb4"
+        }
+      ]
+    },
+    "commits": {
+      "reachable_from": "85a52d0ee8cd515e0ff3684c67af5cbb6da3efb4",
+      "per_page": 100,
+      "pages": [
+        {
+          "page": 1,
+          "count": 4
+        },
+        {
+          "page": 2,
+          "count": 0
+        }
+      ],
+      "oldest": "20186b249565265dae3f6cb504966bdee4f8d0fa"
+    },
+    "forks": {
+      "rest_forks_endpoint": "connector rejected URL with HTTP400 INVALID_ARGUMENT",
+      "metadata_forks_count": 0,
+      "metadata_network_count": 0,
+      "search_query": "\"free-visor\" in:name fork:true",
+      "search_pages": [
+        {
+          "page": 1,
+          "count": 2
+        },
+        {
+          "page": 2,
+          "count": 0
+        }
+      ],
+      "search_relevant_repositories": [
+        "mojavemesa-lgtm/free-visor"
+      ],
+      "excluded_name_match": "harianandtech/FreeVisor_local: unrelated repository name match",
+      "limit": "No direct fork listing; renamed, private or unindexed forks not covered."
+    },
+    "issues": {
+      "state": "all",
+      "per_page": 100,
+      "page": 1,
+      "count": 0
+    },
+    "tags": {
+      "status": "connector rejected URL with HTTP400 INVALID_ARGUMENT"
+    },
+    "discussion": {
+      "pulls": "none returned",
+      "all_four_commit_comment_count": 0,
+      "commit_comment_endpoints": [
+        {
+          "sha": "20186b249565265dae3f6cb504966bdee4f8d0fa",
+          "page": 1,
+          "count": 0
+        },
+        {
+          "sha": "2dcbba0bd0a3afa092d692552eaadcd9c1d12f2e",
+          "page": 1,
+          "count": 0
+        }
+      ]
+    }
+  },
+  "receiver_provenance": {
+    "base_repository": "LAP87/OpenDJI",
+    "base_commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "claimed_additions": [
+      "PR #4",
+      "PR #5",
+      "PR #6",
+      "PR #11 guard files"
+    ],
+    "single_receiver_tree_sha_published": false,
+    "source": "notes/reproduce.md"
+  },
+  "community_sample": {
+    "product": "DJI Goggles 3",
+    "product_id": "e3t_zv902",
+    "version": "01.00.1600",
+    "build": 38460,
+    "profile": "za530_pro",
+    "raw_firmware_present": false,
+    "manifest_count": 9
+  },
+  "independence_limit": "Architecture statements in notes/research/dji-radio-tx.md derive from OpenDJI; free-visor text plus OpenDJI text are not independent evidence. Captures and logs are community-reported artifacts, not this session's hardware measurements.",
+  "not_performed": [
+    "No device connection",
+    "No firmware flashing",
+    "No receiver/transmitter/simulator execution",
+    "No local firmware byte validation"
+  ]
+}

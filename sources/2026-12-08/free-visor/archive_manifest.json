@@ -1,0 +1,156 @@
+{
+  "archive": "free-visor-source-audit-2026-12-08.tar.gz",
+  "archive_sha256": "61a1917fe6ad42820ea0733c02d43e0c41015ed1cadb2bdc3f436a95374c7022",
+  "members": [
+    {
+      "path": "raw/branches-p1.json",
+      "bytes": 1253,
+      "sha256": "968a02024036cd4885645f3567c53e3ab371f82ea4115b1ddf920be7aa830507"
+    },
+    {
+      "path": "raw/branches-p2.json",
+      "bytes": 809,
+      "sha256": "7b842b6b6c923a063e8cdebc2412a72f70782d6d5105385a9f3f6de360907100"
+    },
+    {
+      "path": "raw/commit-20186b249565265dae3f6cb504966bdee4f8d0fa.json",
+      "bytes": 343855,
+      "sha256": "cd58bbaac602a1e83ce24fe6db7ef295e9b1658d190a54a3a7b89a92bbf8b933"
+    },
+    {
+      "path": "raw/commit-2dcbba0bd0a3afa092d692552eaadcd9c1d12f2e.json",
+      "bytes": 174853,
+      "sha256": "e6a41b3794d35b0282076d5ea8de955db372b393a0ae4b583ddbb418f80919ab"
+    },
+    {
+      "path": "raw/commit-85a52d0ee8cd515e0ff3684c67af5cbb6da3efb4.json",
+      "bytes": 10301,
+      "sha256": "6c7867a6ec54116902767dfa46e9001afe31d9478e18bb154cd847916b914853"
+    },
+    {
+      "path": "raw/commit-f72ea63d2f1c33426be9d2b1c408d7654d8b7f98.json",
+      "bytes": 10117,
+      "sha256": "7abd94fcaa7d63340f70a56033294eba1bd844ae027d78b977340f0a3b4a2527"
+    },
+    {
+      "path": "raw/commits-p1.json",
+      "bytes": 29142,
+      "sha256": "b6bdb615d1d8824f5646780c2319d247ac63214236680dbbe2aa6d50b75b0a8c"
+    },
+    {
+      "path": "raw/commits-p2.json",
+      "bytes": 982,
+      "sha256": "6985b067900bb11b2dfe5d43777f59a6502652745064d1f61afeb4f517a53ddf"
+    },
+    {
+      "path": "raw/forks-p1-error.json",
+      "bytes": 545,
+      "sha256": "6e15c8b349c1ec429db9847f0562e1584ec87422370266607690db32361e45d6"
+    },
+    {
+      "path": "raw/issues-all-p1.json",
+      "bytes": 835,
+      "sha256": "7fec81abedf74add6985eddc2782c8ae003100b1df63cf7c1b83b549b465ed8e"
+    },
+    {
+      "path": "raw/pulls-all-p1.json",
+      "bytes": 828,
+      "sha256": "2d50b006f1cf5feb39506533b20b6ae89a0657baabf0b42bfbbc402d11808c75"
+    },
+    {
+      "path": "raw/pulls-all-p2.json",
+      "bytes": 828,
+      "sha256": "ed3f38c39afe7b0dfe111114d7c3ac267cc023229132c5c1e323417a07086188"
+    },
+    {
+      "path": "raw/repo.json",
+      "bytes": 13143,
+      "sha256": "c9d863373ec251016a90203544c5c214bf28805b5b5d7163ff482938de07b25f"
+    },
+    {
+      "path": "raw/search-name-p1.json",
+      "bytes": 3331,
+      "sha256": "67d96d41c89a3f4ef138256ac6f980df960d061e23fc28703c81079c6e14da70"
+    },
+    {
+      "path": "raw/search-name-p2.json",
+      "bytes": 357,
+      "sha256": "c1e64f64c5e963d496ab2e6b97ae0b04cf6c11d3bb65ae555b0a2d4bc7c97bf7"
+    },
+    {
+      "path": "raw/supplemental-queries.json",
+      "bytes": 128691,
+      "sha256": "3d0043672ec04d6d9abcf01341e37b71b872b47c506ba2e376e4cd7fd0c5301c"
+    },
+    {
+      "path": "raw/tags-p1-error.json",
+      "bytes": 544,
+      "sha256": "dcacc96aceaca077ccc4c9cbbbda453f4a0ea3e782d359f549b5265a71b30dd6"
+    },
+    {
+      "path": "raw/timed-inventory.json",
+      "bytes": 48297,
+      "sha256": "44073f96a5d9c889a921401ebd133ab358c09b0d245cc951a0c43a8a5666e1a4"
+    },
+    {
+      "path": "raw/tree-main.json",
+      "bytes": 32155,
+      "sha256": "cf8779bbf8b57e6f558ec3d5887013c967065393a553ddda2c0fbfc33d419d49"
+    },
+    {
+      "path": "files/LICENSE",
+      "bytes": 1282,
+      "sha256": "dae1ece2acc0b02f8219fe895241569cd7fc9037570cdc219f8c30299b399278"
+    },
+    {
+      "path": "files/README.md",
+      "bytes": 5777,
+      "sha256": "007d6752fea91e2a29b270dd85c023d0a77839450f12eebdbbc70a85b27db99e"
+    },
+    {
+      "path": "files/captures/bringup.log",
+      "bytes": 2000,
+      "sha256": "72496edc12ca66b20dff0fe74602e1ad2bf69b019dbc386482bf200e6354e2db"
+    },
+    {
+      "path": "files/captures/sparrow2_1600/SHA256SUMS",
+      "bytes": 669,
+      "sha256": "f5ba38f6e4743d294cd075940d06a55d6753847c269ff021ecbc30a95f9f40c3"
+    },
+    {
+      "path": "files/notes/reproduce.md",
+      "bytes": 6556,
+      "sha256": "9006a4577c340f8fe4ddb8f138531b8f290f5c4aa368003bde7050c486d5b3a7"
+    },
+    {
+      "path": "files/notes/research/README.md",
+      "bytes": 298,
+      "sha256": "7db414af053021312913d6d999b78784fd2f13ccd3b15a26a6c648d14569e050"
+    },
+    {
+      "path": "files/notes/research/dji-radio-tx.md",
+      "bytes": 14091,
+      "sha256": "fd10473986885454677a9ea4448471b6224ffce9b4bc1f68c09184524890d778"
+    },
+    {
+      "path": "files/notes/root-on-1600.md",
+      "bytes": 2190,
+      "sha256": "95d3ca8fb5e9c14ec8c59cf3ed1a019b0f03a69f26d8d67217ea0bca2f3043bf"
+    },
+    {
+      "path": "files/notes/sim-findings.md",
+      "bytes": 8798,
+      "sha256": "0c4a89c2c230ccb3cfdf53fb977ff9d2b4fe1d7d02082b859285da7b93cc53fd"
+    },
+    {
+      "path": "files/notes/sparrow2-1600-hashes.md",
+      "bytes": 853,
+      "sha256": "580a0b248211bf4def076d90e622a7d1c71bcabea48758b7e82897908b72a683"
+    },
+    {
+      "path": "files/sim/sim.c",
+      "bytes": 5813,
+      "sha256": "4ec45c9086ebdca6c2ef52a68c1dec1c6b57f77b0a01a2a5aaf63190bd51b76e"
+    }
+  ]
+}

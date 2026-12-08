@@ -1,0 +1,3 @@
+FUNCTION 00045fb4 FUN_00045fb4
+00045fb4 0068 ldr r0,[r0,#0x0]
+00045fb6 fff7d5bf b.w 0x00045f64

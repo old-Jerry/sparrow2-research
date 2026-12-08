@@ -9,9 +9,10 @@
 3. [材料索引](materials/INDEX.md)：样本、报告、函数、反汇编、脚本与路径映射。
 4. [启动链总图](cases/g3-s2-20261207/analysis/bootchain.md) 和 [LK完整TBB/链装分析](cases/g3-s2-20261207/analysis/lk.md)。
 5. [DSP后续：装载与写入链](cases/g3-s2-20261207/analysis/dsp-followup/write-chain.md)，再读 [scatter目的区](cases/g3-s2-20261207/analysis/dsp-followup/scatter-destinations.md) 与 [AP/CP/SCP排查](cases/g3-s2-20261207/analysis/dsp-followup/dsp-startup.md)。
-6. [TASKS.md](TASKS.md)：按证据依赖排序的后续任务。
+6. [dump配置参数与完成描述](cases/g3-s2-20261207/analysis/dsp-followup/dump-command-parameters.md)：本样本配置子命令0x82、目标/长度字段、20B软件发送体。
+7. [TASKS.md](TASKS.md)：按证据依赖排序的后续任务。
 
-首个推荐任务：只用现有文本和代码，追消息子命令 `0x81` → `0x73052818` → `0x7301e588/0x7301e354` 的参数生产者与完成描述，判断现有材料能否确定曾将目标设置为 `0x73200000`。不要从默认地址或离线仿真直接宣布本次发生覆盖。
+首个推荐任务：沿L1C逻辑发送通道 `0x14` 的20B完成体（消息ID `0x542`）定位CP端消费者，反向追写侧子命令 `0x82` 的生产者和 `0x73052980` 的注册/调用边。本轮已纠正旧任务的0x81误标，并恢复Q+4目标/Q+8长度；采集当时实参仍未决，不能由默认地址或合成测试宣布发生覆盖。
 
 ## 内容组织
 
@@ -19,7 +20,7 @@
 - `_snapshots/`：被现有分析实际使用的六个库存IM*H容器，不是整套设备文件系统。
 - `materials/`：SHA-256、原工作区路径→仓库路径、文本分片索引、排除说明。
 - `sessions/`：发布与研究交接、失败尝试和修订依据。
-- `sources/community.md`：社区入口登记；尚未完成社区PR/commit证据收集。
+- `sources/community.md`：社区PR/fork/分支固定清单、版本冲突及逐主题对照；覆盖缺口明确登记。
 - `tools/`：可在克隆后运行的完整性检查与文本索引工具。
 
 ## 复核

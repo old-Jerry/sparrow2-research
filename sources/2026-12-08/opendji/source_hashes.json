@@ -1,0 +1,74 @@
+[
+  {
+    "path": "main/findings/sdr/sparrow2-architecture.md",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 6859,
+    "git_blob_sha1": "91f1c0f61f285ab023b447812474b3e9f622479d",
+    "git_blob_matches_api": true,
+    "sha256": "464571054288c58f97f1728acb802a66c64b308029e012e539115fcdb0c98a77"
+  },
+  {
+    "path": "main/findings/sdr/rxdfe-and-iq-streaming.md",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 10312,
+    "git_blob_sha1": "0f37bad64936cb1cda47daeb615e41652fc1b0f4",
+    "git_blob_matches_api": true,
+    "sha256": "45f851b279e86cd65d29724e57ac93258978bdf8415e1f0a601109218ec16406"
+  },
+  {
+    "path": "main/sdr/s2_ap_hook.c",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 35109,
+    "git_blob_sha1": "53bb86958b975b2202f177c6d341a25a80c6a972",
+    "git_blob_matches_api": true,
+    "sha256": "57b428c8264244101947bfd2427bbad4b0da902ccf9d014bd48a9a001fef2204"
+  },
+  {
+    "path": "main/sdr/s2_ap_bringup.py",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 11747,
+    "git_blob_sha1": "fbe080c5087a445af565692d92ef5d8560f51368",
+    "git_blob_matches_api": true,
+    "sha256": "053da5218cab4483d3c94023640829516d2a2e9255de550cce610de0e8005bc0"
+  },
+  {
+    "path": "main/sdr/sparrow2_lk_dump.py",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 14675,
+    "git_blob_sha1": "dd34c2599136c4e7b5626b2b5b58d81518860080",
+    "git_blob_matches_api": true,
+    "sha256": "6acd6ae5d0b83e932324ad8076850406b75251f5e453d3f05f3fba7720cd90b9"
+  },
+  {
+    "path": "main/sdr/s2_ap_hook.ld",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 850,
+    "git_blob_sha1": "7ddca42e141c7104117ea0fd40a0af93303c2e3b",
+    "git_blob_matches_api": true,
+    "sha256": "7ea56311f1bc2f48bea296a3f7de0ca26d3e14e39f39a737e26ae0943c13d015"
+  },
+  {
+    "path": "main/sdr/build.sh",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 2579,
+    "git_blob_sha1": "fe2562e023d2c85efd441667b28f9bfdbcd00094",
+    "git_blob_matches_api": true,
+    "sha256": "bde82c47b0ab1dbefc46f7ae8ce6b0239894dd4c51deb6f0772b44cce6e9ecf9"
+  },
+  {
+    "path": "main/LICENSE",
+    "repo": "LAP87/OpenDJI",
+    "commit": "c140dbf24e30af73329390961a078cb39a349c94",
+    "bytes": 1062,
+    "git_blob_sha1": "a1a8118ee563d1b8d7a482b80a8a4b2b1aa79c8d",
+    "git_blob_matches_api": true,
+    "sha256": "4260600024d8481d80dea6a008ad2d4e90302c1d3c87245f04a6a181042c77da"
+  }
+]

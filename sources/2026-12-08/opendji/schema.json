@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenDJI source audit snapshot inventory",
+  "type": "object",
+  "required": [
+    "scope",
+    "query_started_at_utc",
+    "query_finished_at_utc",
+    "upstream",
+    "fork_discovery",
+    "counts",
+    "pull_requests",
+    "forks",
+    "comparisons",
+    "raw_files"
+  ],
+  "properties": {
+    "scope": {
+      "type": "string"
+    },
+    "query_started_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "query_finished_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "upstream": {
+      "type": "object",
+      "required": [
+        "repo",
+        "branch",
+        "sha",
+        "pr_pages",
+        "branch_pages",
+        "commit_pages",
+        "terminal_page_2_empty",
+        "per_page"
+      ],
+      "properties": {
+        "repo": {
+          "const": "LAP87/OpenDJI"
+        },
+        "branch": {
+          "const": "main"
+        },
+        "sha": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "fork_discovery": {
+      "type": "object",
+      "required": [
+        "method",
+        "direct_forks_endpoint",
+        "candidate_count",
+        "confirmed_fork_count",
+        "upstream_forks_count_reported",
+        "limits"
+      ]
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "prs_open",
+        "prs_closed_unmerged",
+        "prs_merged",
+        "forks",
+        "fork_branches",
+        "unique_fork_branch_heads",
+        "ahead_branch_tips"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "pull_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "url",
+          "title",
+          "state",
+          "merged_at",
+          "base_sha",
+          "head_sha",
+          "head_repo",
+          "head_branch",
+          "commits",
+          "files",
+          "discussion_urls",
+          "discussion_count"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "state": {
+            "enum": [
+              "open",
+              "closed"
+            ]
+          },
+          "merged_at": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "base_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "head_sha": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "commits": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "sha",
+                "message"
+              ],
+              "properties": {
+                "sha": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "message": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "changes",
+                "patch_present"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "forks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repo",
+          "parent",
+          "source",
+          "fork",
+          "default_branch",
+          "branches",
+          "pull_requests"
+        ],
+        "properties": {
+          "fork": {
+            "const": true
+          },
+          "parent": {
+            "const": "LAP87/OpenDJI"
+          },
+          "source": {
+            "const": "LAP87/OpenDJI"
+          },
+          "branches": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "sha"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "sha": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repo",
+          "branch",
+          "base",
+          "head",
+          "status",
+          "ahead_by",
+          "behind_by",
+          "commits",
+          "files",
+          "raw"
+        ],
+        "properties": {
+          "base": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "head": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          },
+          "status": {
+            "enum": [
+              "ahead",
+              "behind",
+              "identical",
+              "diverged"
+            ]
+          }
+        }
+      }
+    },
+    "raw_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "bytes",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}
