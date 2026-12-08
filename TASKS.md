@@ -6,6 +6,8 @@
 
 原任务8已完成当前可访问快照：[社区清单](sources/community.md)。fork API受限，名称搜索及归属验证有明确覆盖边界；不宣称取得所有删除/私有历史。
 
+在通用 SoC 文档维度（见 [docs/README.md](docs/README.md) 与 [2026-12-08-soc-docs-and-phase4-sync.md](sessions/2026-12-08-soc-docs-and-phase4-sync.md)），原任务 3、5、7 的部分静态证据边界已收窄：`N=25` 实配 IPC 目录与 19 个 CB 指针、L1C WDT 16 项阈值表、CP SysTick `0x0F`、以及 `0x73200000` 容器记录表与 `0x73340000` `0x520` B 启动桩均已完成静态归档；DSP 真实 ISA、全表分发、运行缓冲切换时点、`0x61001400` bit 7 写者与外挂 RFIC 映射仍保持未决。
+
 | 顺序 | 任务 | 依赖/交付 | 纯离线可完成性 |
 |---|---|---|---|
 | 1 | 从CP端消息0x542/逻辑通道0x14追完成描述消费者，并反向定位0x82请求生产者及73052980注册/间接调用边 | dump-command-parameters.md、parameters/byte-evidence.asm；交付两端字段对应、实际存放/转发路径和未恢复边 | 可继续离线；若现场值未保存仍须UNRESOLVED |

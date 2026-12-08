@@ -16,13 +16,14 @@
 - 完成函数构造28B本地块；452a0只发送其中20B，五个LE u32为`14,542,1,start,length`。handle槽20007d60关联cp_2_l1c登记的逻辑通道0x14；尚未恢复CP端消费者或物理链路。
 - 社区快照完成：OpenDJI 11 open/0 closed-unmerged/0 merged PR，41个发现并验证归属的fork、53个分支；14个新增tip尚未进入固定上游。free-visor为OpenDJI+多PR的派生混合树，不是独立架构互证：[来源清单](sources/community.md)。
 - 本机1300容器AP/L1C的长度与头+98字段匹配社区1300行；不能套用G31400偏移。相同sum32不证明1400/1600明文逐字节相同；该社区主张保留为线索。
+- **净室通用 SoC 参考手册合入（[docs/README.md](docs/README.md)、[交接记录](sessions/2026-12-08-soc-docs-and-phase4-sync.md)）**：新增全片 Memory Map、`4×4` 别名表、PMCTRL/CRG/WDT 16 项阈值表（`0x48052000`）与 CP SysTick `0x0F`、实配 25 通道（`N=25`）IPC 目录与 19 个 CB 指针、DSP `0x73200000` 32 B 记录表与双配置同哈希 `0x520` B 启动桩（`35eb2ce4190da3bb9ac44a7721106aeafa234e6dc8d0da6f57e501cbbf1b6bf3`）、DTCM `49,131/50,752` B 匹配、`0x61001400` 跨会话对照（`0xDAB2D97F/FF`），以及 `wm1695` 兼容配置下 `L1C2`（`0x73190000`）、`rfc_core0..3` IRQ（`0xBC..0xC3`）与 MAC4 环迁移静态锚点。
 
 ## 仍然未决
 
 - **本次是否、何时、由哪个实际writer覆盖DSP暂存区，尚未实测确认。** 52110000链只证明地址/长度/控制配置，方向未知；50020000有独立dump控制链，可参数化目标73200000，但本次实参未知。
-- 73340000目标区不在给定九段RAM中。尚未恢复DSP真实指令字节、ISA、reset/main/异常与IPC实现。
+- 73340000目标区目前仅通过 `0x73200000` 容器表静态解码出 `0x520` B 启动桩；九段基线 RAM 与后续离线样本中均尚未恢复完整 DSP 指令字节、ISA 厂商/型号、并行包规则、全表分发与 `0x73340000` 运行工作缓冲切换时点（`UNRESOLVED`）。`0x61001400` 跨会话 bit 7 写者与 DSP 对 bit 1 的读取确认同样待解。
 - 本次mode、0xc003消息链及独立0x82写侧路径是否执行、运行期状态与DMA方向缺证据；静态或离线指令测试不能替代本次轨迹。
-- BootROM代码与交接ABI、冷启动必经性、全部总线别名/寄存器位定义、有效slot/crash策略仍有缺口。
+- BootROM代码与交接ABI、冷启动必经性、全部总线别名/寄存器位定义、外挂 RFIC/FEM 板级映射与有效slot/crash策略仍有缺口。
 
 ## 本次收录与验证边界
 
@@ -30,4 +31,4 @@ scatter目的区、启动排查、写入链三个局部报告已稳定收录，�
 
 本轮新验证先检查九段RAM和11个既有scatter输出身份，再执行12个dispatch、6个参数场景、4个完成场景、2个发送包装器检查；输入全部合成，MMIO只是内存，未运行DMA、设备或完整ICC。完整初始快照519文件的Git tree与远端相符。
 
-本轮参数消费端/完成格式已闭环；73052980上游生产者仍未恢复，九段RAM不含现场参数结构或窗口寄存器，五个现存采集日志也未找到相应事件证据。当前未登记其它进行中的任务；下一轮认领前仍须重新读取远端。过程与交接见[本轮session](sessions/2026-12-08-dump-parameters-and-community.md)。首次发布与远端核验见[首次session](sessions/2026-12-08-publication.md)。
+本轮补充合入的 `docs/` 仅包含净室通用 SoC 硬件架构手册及 `check_docs_cleanroom.py`，**未向 `cases/` 或 `_snapshots/` 引入外部 P0/P1 原始二进制文件**。`OQ-08`（实配 25 通道 IPC 目录）与 `OQ-12`（容器目的地址及首桩搬运）已收窄，其余未决项及最新边界见 [最新交接](sessions/2026-12-08-soc-docs-and-phase4-sync.md)、[本轮session](sessions/2026-12-08-dump-parameters-and-community.md) 与 [首次session](sessions/2026-12-08-publication.md)。

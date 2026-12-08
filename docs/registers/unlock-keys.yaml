@@ -1,0 +1,74 @@
+# Sparrow2 (S2) 系统解锁口令、魔数与共享标识表
+# 基线: 01.00.1300 / 10.00.59.40
+# 证据级别: static_verified (静态已证实)
+
+soc: Sparrow2 (S2)
+baseline: "01.00.1300 / 10.00.59.40"
+
+write_protect_unlock_keys:
+  - name: UNLOCK_KEY_GHS
+    value: 0x00736867
+    ascii_le: "ghs\\0"
+    width_bits: 32
+    evidence: static_verified
+    description: 全片至少 6 个系统控制块共用的写保护解锁口令
+    registers:
+      - block: SoC_INT_ROUTER
+        address: 0x40000098
+        anchors: ["scp_blm0 +0x2080"]
+      - block: PMCTRL
+        address: 0x40001004
+        anchors: ["scp_blm0 +0x2A7C"]
+      - block: CRG
+        address: 0x40004008
+        anchors: ["scp_blm0 +0x2A90", "lk_bllk +0x00CA", "l1c_seg1 +0xEB1C"]
+      - block: AP_EARLY_SYSCTL
+        address: 0x4000900C
+        anchors: ["ap_bllk +0x2D784"]
+      - block: AP_BOOT_HANDOFF
+        address: 0x48040024
+        anchors: ["lk_bllk +0xBCE0"]
+      - block: CORE_CONTROL
+        address: 0x50013008
+        anchors: ["lk_bllk +0x02D4", "ap_bllk +0x2C894", "l1c_bllk +0x46864"]
+
+reset_and_watchdog_keys:
+  - name: CRG_GLBRST_MAGIC
+    value: 0x31353133
+    ascii_le: "3151"
+    register: 0x40004138
+    width_bits: 32
+    evidence: static_verified
+    description: 先解锁 CRG 0x40004008 后写入 0x40004138 触发软件全局复位
+    anchors: ["lk_bllk +0x00E0", "scp_blm0 +0x2180"]
+  - name: DW_WDT_FEED_KEY
+    value: 0x00000076
+    width_bits: 8
+    evidence: static_verified
+    description: SCP M0_WDT (0x40002000)、AP_WDT (0x48050000) 与 L1C_WDT (0x48052000) 喂狗寄存器的标准重载字 (+0x0C)
+    anchors: ["scp_blm0 +0x325C", "ap_bllk +0x2DF00", "l1c_bllk +0x46886/+0x46888"]
+
+ipc_and_shared_magics:
+  - name: IPC_DIRECTORY_MAGIC
+    value: 0xDEADBEEF
+    address: 0x61000000
+    evidence: static_verified
+    description: 共享通道目录头魔数
+    anchors: ["cp_bllk +0x1A260"]
+  - name: IPC_RING_MAGIC
+    value: 0xDEAD
+    width_bits: 16
+    evidence: static_verified
+    description: 核间通道环形队列控制块 +0x00 就绪魔数
+    anchors: ["ap_bllk +0x21860", "cp_bllk +0x29D2C", "l1c_bllk +0x466BC"]
+  - name: CP_OPS_READY_MAGIC
+    value: 0xBBEE3388
+    address: 0x61000400
+    evidence: static_verified
+    description: cp_ops 共享状态块核就绪标志魔数
+    anchors: ["ap_bllk +0xD5D2..+0xDB12"]
+  - name: MAC4_DESC_COMPLETION_MARKER
+    value: 0x12345678
+    evidence: static_verified
+    description: L1C MAC4 基带搬运描述符 +0x28 状态回写标记默认值
+    anchors: ["l1c_bllk +0x46354"]
