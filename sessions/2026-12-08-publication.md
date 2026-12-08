@@ -19,3 +19,5 @@
 提交前检查原始bin/容器SHA-256、派生数据哈希、相对链接、排除项、凭据模式、文本索引与函数地址视图。推送前再次核对private；正常push，不force。推送后从GitHub按commit回读README、STATUS、关键write-chain报告和材料索引并逐字节比对。
 
 本页所在commit代表本次已提交内容；是否已推送需以远端实际ref及外部回读核验回执为准，不能因为本页存在就声称远端更新。首次发布后的回读结果将保存在本地`.export-local/`并在最终交付中报告真实commit SHA。
+
+实际首次发布回读已通过，详见[验证记录](2026-12-08-remote-verification.md)。
