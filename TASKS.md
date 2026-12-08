@@ -6,7 +6,7 @@
 
 原任务8已完成当前可访问快照：[社区清单](sources/community.md)。fork API受限，名称搜索及归属验证有明确覆盖边界；不宣称取得所有删除/私有历史。
 
-在通用 SoC 文档维度（见 [docs/README.md](docs/README.md) 与 [2026-12-08-soc-docs-and-phase4-sync.md](sessions/2026-12-08-soc-docs-and-phase4-sync.md)），原任务 3、5、7 的部分静态证据边界已收窄：`N=25` 实配 IPC 目录与 19 个 CB 指针、L1C WDT 16 项阈值表、CP SysTick `0x0F`、以及 `0x73200000` 容器记录表与 `0x73340000` `0x520` B 启动桩均已完成静态归档；DSP 真实 ISA、全表分发、运行缓冲切换时点、`0x61001400` bit 7 写者与外挂 RFIC 映射仍保持未决。
+在通用 SoC 文档维度（见 [docs/README.md](docs/README.md) 与 [2026-12-09-phase5-probe234-and-w19-w22-sync.md](sessions/2026-12-09-phase5-probe234-and-w19-w22-sync.md)），原任务 3、5、7 的静态/实测边界已进一步收窄：`N=25` IPC 目录、引导核 `CPUID r1p2`、`0x40004018/20/28` PLL 与 `0x4114` 四半字节写者、MAC4 32 槽完成写回与 `TXDFE0` 归属、`0x50020000`/RXDFE 双环与 Band/NF 调谐表、`0x5200C000` 位图/RFC 窗口均已归档；DSP 真实 ISA（对照 `modem-dsp_1643/45000` 线索）、外挂 RFIC 完整寄存器映射、SPI/RFFE 与天线/FEM 逐线对应以及 `0x61001400` bit 6/7/8 写者仍待推进。
 
 | 顺序 | 任务 | 依赖/交付 | 纯离线可完成性 |
 |---|---|---|---|
