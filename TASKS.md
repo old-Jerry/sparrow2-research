@@ -6,7 +6,7 @@
 
 原任务8已完成当前可访问快照：[社区清单](sources/community.md)。fork API受限，名称搜索及归属验证有明确覆盖边界；不宣称取得所有删除/私有历史。
 
-在通用 SoC 文档维度（见 [docs/README.md](docs/README.md)、[Phase 6 交接](sessions/2026-12-09-phase6-rfic-dsp-subop-offline-deepdive.md)、[Phase 7 交接](sessions/2026-12-09-phase7-w26-dsp-encoding-and-probe5-sync.md)、[Phase 8 交接](sessions/2026-12-09-phase8-w27-probe5bc-rfic-11pages-sync.md) 与 [Phase 9 交接](sessions/2026-12-10-phase9-w28-pll-52mhz-5of5-lock-and-dual-dump-sync.md)），原任务 1、3、5、7 的静态/实测边界已进一步闭合或收窄：**`OQ-02` 与 `OQ-06` 已关闭**；**RFIC PLL 真实 `52 MHz/+64/2^21` 公式与双段 5/5 活体锁相已闭环**（AFC `0x02..0x14`）；`0x50081000/50082000` 完整 16 字硅片映射、`0x500D0000..0C` 边界及 `0x50020000` 双通道结构已定性；下一步优先定位 `0x50020000` 通道 1 触发门控以获取第一份真实基带 I/Q 样本、核实 RFFE 上电路径，并继续追查真实 DSP ISA 与 `0x50081/50082` 物理功能。
+在通用 SoC 文档维度（见 [docs/README.md](docs/README.md)、[Phase 6 交接](sessions/2026-12-09-phase6-rfic-dsp-subop-offline-deepdive.md)、[Phase 7 交接](sessions/2026-12-09-phase7-w26-dsp-encoding-and-probe5-sync.md)、[Phase 8 交接](sessions/2026-12-09-phase8-w27-probe5bc-rfic-11pages-sync.md)、[Phase 9 交接](sessions/2026-12-10-phase9-w28-pll-52mhz-5of5-lock-and-dual-dump-sync.md) 与 [Phase 10 交接](sessions/2026-12-10-phase10-w29-probe9ab-dual-rfic-sync-and-rffe-sync.md)），原任务 1、3、5、7 的静态/实测边界已进一步闭合或收窄：**`OQ-02` 与 `OQ-06` 已关闭**；**双路 RFIC (`p0` + `p1`) 真实 `52 MHz/+64/2^21` 公式与 5.8G/2.4G 全活体锁相已闭环**；`GPIO0 DDR=0x00000C02`、`Pinmux` 27 槽、`RXDFE_TOP`/`TXDFE_TOP` 与 `MAC4 +0x08/+0x0C` 已实证；下一步优先构造纯 RX-only TP 定时工作负载、排查 `0x50013120`/`0x73080000` 总线隔离与 `OQ-09` 剩余外设，继续推进真实 DSP ISA 与基带样本解码。
 
 | 顺序 | 任务 | 依赖/交付 | 纯离线可完成性 |
 |---|---|---|---|
