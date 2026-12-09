@@ -6,7 +6,7 @@
 
 原任务8已完成当前可访问快照：[社区清单](sources/community.md)。fork API受限，名称搜索及归属验证有明确覆盖边界；不宣称取得所有删除/私有历史。
 
-在通用 SoC 文档维度（见 [docs/README.md](docs/README.md) 与 [2026-12-09-phase6-rfic-dsp-subop-offline-deepdive.md](sessions/2026-12-09-phase6-rfic-dsp-subop-offline-deepdive.md)），原任务 1、3、5、7 的静态/实测边界已进一步闭合或收窄：**CP↔L1C (`0x13/0x14`)、`0x542→0x805F`、`0x11→0x73052980→0x50E` 与 `0xC003` 调用链已打通**（`AP 0x805F` 与 `CP 0x50E` 消费分支待追）；8-bit/12-bit RFIC 寄存器字典、`0x73000000..5060` 19 指针消费链、`RXDFE/TXDFE/0x52110000` 全表与 `0x09/0x55` 25 动作安全字典均已归档；DSP 16-bit 变长卡方检验已完成，仍缺真实 ISA 解码手册、外挂天线/FEM 逐线对应及 `0x61001400` bit 6/7/8 写者。
+在通用 SoC 文档维度（见 [docs/README.md](docs/README.md)、[Phase 6 交接](sessions/2026-12-09-phase6-rfic-dsp-subop-offline-deepdive.md) 与 [Phase 7 交接](sessions/2026-12-09-phase7-w26-dsp-encoding-and-probe5-sync.md)），原任务 1、3、5、7 的静态/实测边界已进一步闭合或收窄：**`OQ-02`（`0x00057000` 恒定静态块）与 `OQ-06`（`0x5FFEC000` 引导核 `busfault`）已关闭**；两套 32-bit DSP 地址编码公式（`B3B4/F3B4+F800` 与 `9Bxx/DBxx+F800`）已闭环并解出新 MMIO 候选 **`0x50081000/50082000/04`**、`0x52110020` 与 `0x73341000` 写者；**12 张 2D 表、`RX-R64/128` 上升半窗、`0x52124/25` `256×u10` LUT 与 SPI `p0/p1` 双 RFIC 控制器级残值**已实证；仍缺真实 DSP ISA 解码手册、`S` 搬运循环细节、RFIC 全页/RFFE 从机 ID 实时读回及板级天线逐线对应。
 
 | 顺序 | 任务 | 依赖/交付 | 纯离线可完成性 |
 |---|---|---|---|
