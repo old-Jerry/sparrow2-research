@@ -1,0 +1,1772 @@
+# Sparrow2 (S2) 片上外设与寄存器机器可读总表
+# Machine-readable MMIO peripheral, register, bitfield, and NVIC IRQ definitions
+# 基线 / Baseline: 01.00.1300 / 10.00.59.40
+# 证据级别 / Evidence tags: static_verified | hardware_measured | inferred | unresolved
+
+soc: Sparrow2 (S2)
+baseline: "01.00.1300 / 10.00.59.40"
+
+peripherals:
+  - name: SOC_INT_ROUTER
+    base: 0x40000000
+    size: 0x1000
+    group: AON
+    cores: [SCP]
+    evidence: static_verified
+    description: SoC interrupt router (32 sources per 0x18 bank) and sleep/WDT gating
+    interrupts:
+      - name: SCP_NSEC_IPCM
+        value: 14
+        description: SCP NVIC IRQ 14 (SoC source 71)
+      - name: SCP_PERI_WDT_AGG
+        value: 16
+        description: SCP NVIC IRQ 16 (SoC sources 78..81)
+      - name: SCP_GLB_RST_REQ
+        value: 17
+        description: SCP NVIC IRQ 17 (SoC source 82)
+    registers:
+      - name: BANK0_SET
+        offset: 0x04
+        access: read-write
+        description: Interrupt bank 0 set/enable
+      - name: BANK0_CLR
+        offset: 0x08
+        access: write-only
+        description: Interrupt bank 0 clear
+      - name: BANK0_STAT
+        offset: 0x10
+        access: read-only
+        description: Interrupt bank 0 status
+      - name: BANK0_MASK
+        offset: 0x14
+        access: read-write
+        description: Interrupt bank 0 mask/ack
+      - name: BANK1_WAKE
+        offset: 0x18
+        access: read-write
+        description: Wakeup source bank base (0x18*(src>>5))
+      - name: LOCK_UNLOCK
+        offset: 0x98
+        access: write-only
+        description: Write 0x00736867 ("ghs\0") to unlock protected router registers
+      - name: SLEEP_WDT_GATE
+        offset: 0x9C
+        access: read-write
+        description: Sleep / WDT clock gating (cleared bit0 before WFI)
+      - name: WAKE_CFG
+        offset: 0xA0
+        access: read-write
+        description: Sleep wakeup configuration (0x0401)
+
+  - name: PMCTRL
+    base: 0x40001000
+    size: 0x1000
+    group: AON
+    cores: [SCP, LK]
+    evidence: static_verified
+    description: Power domain controller managing MODEM_SUBSYS (bit0) and CP_DSP (bit1)
+    registers:
+      - name: LOCK_UNLOCK
+        offset: 0x04
+        access: write-only
+        description: Write 0x00736867 ("ghs\0") to unlock PMCTRL
+      - name: RST_ASSERT
+        offset: 0x08
+        access: write-only
+        description: Assert domain reset (power-down write 1)
+      - name: RST_RELEASE
+        offset: 0x0C
+        access: write-only
+        description: Release domain reset (power-up write 0)
+      - name: SW_ON
+        offset: 0x10
+        access: write-only
+        description: Power switch enable (CP_DSP)
+      - name: SW_OFF
+        offset: 0x14
+        access: read-write
+        description: Power switch off command write-only endpoint (reads 0 on status read)
+      - name: CLK_ENABLE
+        offset: 0x18
+        access: write-only
+        description: Domain clock enable
+      - name: CLK_DISABLE
+        offset: 0x1C
+        access: write-only
+        description: Domain clock disable
+      - name: ISO_ENABLE
+        offset: 0x20
+        access: write-only
+        description: Assert isolation
+      - name: ISO_RELEASE
+        offset: 0x24
+        access: write-only
+        description: Release isolation
+      - name: RST_STATUS
+        offset: 0x28
+        access: read-only
+        reset_value: 0x00000000
+        description: Domain reset status (0 = released)
+      - name: SW_STATUS
+        offset: 0x2C
+        access: read-only
+        description: Power switch status (CP_DSP)
+      - name: CLK_STATUS
+        offset: 0x30
+        access: read-only
+        description: Domain clock status
+      - name: ISO_STATUS
+        offset: 0x34
+        access: read-only
+        reset_value: 0x00000003
+        description: Isolation status (3 = both MODEM_SUBSYS and CP_DSP released)
+      - name: AUX_MODEM_CTRL
+        offset: 0x38
+        access: read-write
+        description: MODEM_SUBSYS auxiliary handshake control
+      - name: AUX_MODEM_STAT
+        offset: 0x3C
+        access: read-only
+        description: MODEM_SUBSYS auxiliary handshake status
+      - name: AUX_DSP_CTRL
+        offset: 0x40
+        access: read-write
+        description: CP_DSP auxiliary handshake control
+      - name: AUX_DSP_STAT
+        offset: 0x44
+        access: read-only
+        description: CP_DSP auxiliary handshake status
+      - name: MEM_CTL_64
+        offset: 0x64
+        access: read-write
+        description: Sub-core memory low-power control 0
+      - name: MEM_CTL_7C
+        offset: 0x7C
+        access: read-write
+        description: Sub-core memory low-power control 3
+      - name: M7_WFI_TIMEOUT
+        offset: 0x90
+        access: read-only
+        description: M7 WFI timeout diagnostic status
+      - name: M7_WFI_STAT
+        offset: 0xA0
+        access: read-only
+        description: M7 WFI state (non-zero indicates WFI reached)
+      - name: LP_EXIT
+        offset: 0xDC
+        access: write-only
+        description: Sleep resume exit write 0
+
+  - name: SCP_M0_WDT
+    base: 0x40002000
+    size: 0x1000
+    group: AON
+    cores: [SCP]
+    evidence: static_verified
+    description: DesignWare WDT for SCP Cortex-M0 (NV-IRQ 30 / SoC 128)
+    interrupts:
+      - name: SCP_M0_WDT
+        value: 30
+        description: SCP NVIC IRQ 30
+    registers:
+      - name: WDT_CR
+        offset: 0x00
+        access: read-write
+        description: WDT control register
+      - name: WDT_TORR
+        offset: 0x04
+        access: read-write
+        description: Timeout range register
+      - name: WDT_CRR
+        offset: 0x0C
+        access: write-only
+        description: Counter restart register (write 0x76 to kick)
+      - name: WDT_EOI
+        offset: 0x14
+        access: read-only
+        description: Interrupt clear on read
+
+  - name: SCP_M0_TIMER
+    base: 0x40003000
+    size: 0x1000
+    group: AON
+    cores: [SCP]
+    evidence: hardware_measured
+    description: SCP M0 timer (NVIC IRQ 28 / SoC 130; measured static 0x8000 in boot-core view)
+    interrupts:
+      - name: SCP_M0_TIMER
+        value: 28
+        description: SCP NVIC IRQ 28
+    registers:
+      - name: LOAD_COUNT
+        offset: 0x00
+        access: read-write
+        reset_value: 0x00008000
+        description: Timer load count
+      - name: CTRL
+        offset: 0x08
+        access: read-write
+        description: Timer control (write 2/3)
+      - name: STAT
+        offset: 0x0C
+        access: read-only
+        description: Timer status
+
+  - name: CRG
+    base: 0x40004000
+    size: 0x1000
+    group: AON
+    cores: [SCP, LK, AP, CP, L1C]
+    evidence: hardware_measured
+    description: Clock and Reset Generator. WARNING base +0x00 triggers BusFault on read in boot-core view.
+    registers:
+      - name: LOCK_UNLOCK
+        offset: 0x08
+        access: write-only
+        description: Write 0x00736867 ("ghs\0") to unlock CRG
+      - name: SYS_MODE
+        offset: 0x10
+        access: read-write
+        description: System mode bits[7:4]
+      - name: SCIMCTRL
+        offset: 0x14
+        access: read-write
+        description: Sleep/clear imstat control
+      - name: PLL1_CTRL
+        offset: 0x18
+        access: read-write
+        reset_value: 0x80242030
+        description: PLL #1 control ([11:0]=48 -> 26x48=1248 MHz, bit31=lock)
+      - name: PLL2_DSP_CTRL
+        offset: 0x20
+        access: read-write
+        reset_value: 0x8524203F
+        description: DSP PLL control (bit24 enable, bit31 lock)
+      - name: PLL3_L1C_CTRL
+        offset: 0x28
+        access: read-write
+        reset_value: 0x810128A0
+        description: L1C/PHY PLL control (bit24 enable, bit31 lock 0->1 post bringup)
+      - name: USB_CLK_REQ0
+        offset: 0x48
+        access: read-write
+        description: USB CRG handshake 0 (0x00F00078)
+      - name: USB_CLK_STAT0
+        offset: 0x50
+        access: read-only
+        description: USB CRG handshake status 0
+      - name: SCP_REL_0
+        offset: 0x6C
+        access: write-only
+        description: SCP release control 0 (write 2)
+      - name: SCP_REL_1
+        offset: 0x70
+        access: write-only
+        description: SCP release control 1 (write 2)
+      - name: CLK_MUX_SEL
+        offset: 0xFC
+        access: read-write
+        reset_value: 0x000000AA
+        description: L1C/DSP clock divider/mux selection (0x106A pre -> 0x00AA post)
+      - name: AP_DIV_100
+        offset: 0x100
+        access: read-write
+        reset_value: 0x00009249
+        description: AP divider config ([9:7]=4 -> 1248 MHz source)
+      - name: SCP_SLEEP_DIV
+        offset: 0x10C
+        access: read-write
+        reset_value: 0x00000152
+        description: SCP sleep/AP UART1/4 divider (1248/6/2=104 MHz)
+      - name: CORE_DIV_4114
+        offset: 0x114
+        access: read-write
+        description: Four-nibble core clock selector ([3:0]=AP,[7:4]=CP,[11:8]=L1C,[15:12]=DSP)
+      - name: L1C_DIV_4118
+        offset: 0x118
+        access: read-write
+        reset_value: 0x00000000
+        description: L1C divider word (0x0200 pre -> 0x0000 post)
+      - name: GLB_SW_RST
+        offset: 0x138
+        access: write-only
+        description: Global software reset trigger (write 0x31353133 after unlocking +0x08)
+      - name: RST_REQ_N_MASK
+        offset: 0x13C
+        access: read-write
+        description: Delayed reset mask
+      - name: RST_REQ_DLY_EN
+        offset: 0x140
+        access: read-write
+        description: Delayed reset enable (set 0x3D)
+      - name: RST_REASON
+        offset: 0x150
+        access: read-only
+        description: Reset cause word (& 0x7F; 0x00=cold_boot, 0x01=button/pin, bit1=sw, bit2=m0_wdt, [6:3]=peri_wdt0..3)
+        fields:
+          - name: BUTTON
+            bit_offset: 0
+            bit_width: 1
+            description: glb_rst_by_button
+          - name: GLB_SW
+            bit_offset: 1
+            bit_width: 1
+            description: glb_rst_by_glb_sw
+          - name: M0_WDT
+            bit_offset: 2
+            bit_width: 1
+            description: glb_rst_by_m0_wdt
+          - name: PERI_WDT
+            bit_offset: 3
+            bit_width: 4
+            description: glb_rst_by_peri_wdt0..3
+
+  - name: PINMUX
+    base: 0x40005000
+    size: 0x1000
+    group: AON
+    cores: [LK, L1C]
+    evidence: hardware_measured
+    description: Pad/Pinmux controller (4 B/pin; +0x4C + 4*(32*bank+pin))
+    registers:
+      - name: PAD_00
+        offset: 0x00
+        access: read-write
+        reset_value: 0x8D5E0000
+        description: Pinmux word 0
+      - name: PAD_GPIO0_PIN0
+        offset: 0x4C
+        access: read-write
+        reset_value: 0x00000067
+        description: Bank 0 pin 0 pad mux base
+
+  - name: I2C2
+    base: 0x40006000
+    size: 0x1000
+    group: AON
+    cores: [LK]
+    evidence: hardware_measured
+    description: DesignWare APB I2C2 (208 MHz; Campaign-03 112/112 NACK 0x08..0x77 in boot-core view)
+    registers:
+      - name: IC_CON
+        offset: 0x00
+        access: read-write
+        reset_value: 0x00000CF5
+        description: I2C Control register (initialized by LK 208 MHz path)
+      - name: IC_TAR
+        offset: 0x04
+        access: read-write
+        reset_value: 0x00001055
+        description: Target address register
+      - name: IC_DATA_CMD
+        offset: 0x10
+        access: read-write
+        description: Rx/Tx data buffer and command
+      - name: IC_RAW_INTR_STAT
+        offset: 0x34
+        access: read-only
+        description: Raw interrupt status
+      - name: IC_ENABLE
+        offset: 0x6C
+        access: read-write
+        description: I2C enable
+      - name: IC_STATUS
+        offset: 0x70
+        access: read-only
+        description: I2C status
+      - name: IC_TX_ABRT_SOURCE
+        offset: 0x80
+        access: read-only
+        description: Tx abort source (0x1 = 7-bit address NACK)
+
+  - name: SCP_UART1
+    base: 0x40008000
+    size: 0x1000
+    group: AON
+    cores: [SCP]
+    evidence: static_verified
+    description: DWAPB UART1 (208 MHz, 921600 8N1, vendor fractional DLF +0xC0)
+    interrupts:
+      - name: SCP_UART1
+        value: 27
+        description: SCP NVIC IRQ 27 (SoC source 138)
+    registers:
+      - name: RBR_THR_DLL
+        offset: 0x00
+        access: read-write
+        description: RX/TX FIFO or DLL
+      - name: IER_DLH
+        offset: 0x04
+        access: read-write
+        description: Interrupt enable or DLH
+      - name: IIR_FCR
+        offset: 0x08
+        access: read-write
+        description: Interrupt ID / FIFO control
+      - name: LCR
+        offset: 0x0C
+        access: read-write
+        description: Line control
+      - name: LSR
+        offset: 0x14
+        access: read-only
+        description: Line status
+      - name: DLF
+        offset: 0xC0
+        access: read-write
+        description: Vendor fractional divisor latch
+
+  - name: AP_EARLY_SYSCTL
+    base: 0x40009000
+    size: 0x1000
+    group: AON
+    cores: [AP]
+    evidence: static_verified
+    description: AP early protected control block
+    registers:
+      - name: LOCK_UNLOCK
+        offset: 0x0C
+        access: read-write
+        description: Write 0x00736867 ("ghs\0") to unlock
+      - name: CTL_30
+        offset: 0x30
+        access: read-write
+        description: Protected bitfield cleared during AP init
+
+  - name: UART0
+    base: 0x48020000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: DWAPB UART0 (52 MHz, AP IRQ 35)
+    interrupts:
+      - name: AP_UART0
+        value: 35
+        description: AP NVIC IRQ 35
+    registers:
+      - name: RBR_THR_DLL
+        offset: 0x00
+        access: read-write
+        description: RX/TX FIFO or DLL
+      - name: LCR
+        offset: 0x0C
+        access: read-write
+        description: Line control
+      - name: LSR
+        offset: 0x14
+        access: read-only
+        description: Line status
+      - name: DLF
+        offset: 0xC0
+        access: read-write
+        description: Vendor fractional divisor latch
+
+  - name: UART1
+    base: 0x48021000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: DWAPB UART1 (AP IRQ 36)
+    interrupts:
+      - name: AP_UART1
+        value: 36
+        description: AP NVIC IRQ 36
+    registers:
+      - name: RBR_THR_DLL
+        offset: 0x00
+        access: read-write
+        description: RX/TX FIFO or DLL
+      - name: LSR
+        offset: 0x14
+        access: read-only
+        description: Line status
+
+  - name: UART4
+    base: 0x48024000
+    size: 0x1000
+    group: PERIPH
+    cores: [AP]
+    evidence: static_verified
+    description: DWAPB UART4 (AP IRQ 39)
+    interrupts:
+      - name: AP_UART4
+        value: 39
+        description: AP NVIC IRQ 39
+    registers:
+      - name: RBR_THR_DLL
+        offset: 0x00
+        access: read-write
+        description: RX/TX FIFO or DLL
+      - name: LSR
+        offset: 0x14
+        access: read-only
+        description: Line status
+
+  - name: GPIO0
+    base: 0x48028000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP, L1C]
+    evidence: hardware_measured
+    description: DesignWare APB GPIO Bank 0 (32 pins, global 0..31; AP IRQ 63)
+    interrupts:
+      - name: AP_GPIO0
+        value: 63
+        description: AP NVIC IRQ 63
+    registers:
+      - name: SWPORTA_DR
+        offset: 0x00
+        access: read-write
+        description: Port A data output register (LK dummy_pmic uses pins 6/7; L1C clears pins 1/10/11)
+      - name: SWPORTA_DDR
+        offset: 0x04
+        access: read-write
+        reset_value: 0x00000C02
+        description: Port A data direction (1=output)
+      - name: INTEN
+        offset: 0x30
+        access: read-write
+        description: Interrupt enable
+      - name: INTSTATUS
+        offset: 0x40
+        access: read-only
+        description: Interrupt status
+      - name: EOI
+        offset: 0x4C
+        access: write-only
+        description: Interrupt clear
+      - name: EXT_PORTA
+        offset: 0x50
+        access: read-only
+        reset_value: 0xF800031D
+        description: External port A pin level readback
+
+  - name: GPIO1
+    base: 0x48029000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: hardware_measured
+    description: DesignWare APB GPIO Bank 1 (32 pins, global 32..63; AP IRQ 65)
+    interrupts:
+      - name: AP_GPIO1
+        value: 65
+        description: AP NVIC IRQ 65
+    registers:
+      - name: SWPORTA_DR
+        offset: 0x00
+        access: read-write
+        description: Port A data output register
+      - name: SWPORTA_DDR
+        offset: 0x04
+        access: read-write
+        description: Port A direction register
+      - name: EXT_PORTA
+        offset: 0x50
+        access: read-only
+        reset_value: 0x00000001
+        description: External pin state
+
+  - name: GPIO2
+    base: 0x4802A000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: hardware_measured
+    description: DesignWare APB GPIO Bank 2 (26 pins, global 64..89; AP IRQ 67)
+    interrupts:
+      - name: AP_GPIO2
+        value: 67
+        description: AP NVIC IRQ 67
+    registers:
+      - name: SWPORTA_DR
+        offset: 0x00
+        access: read-write
+        description: Port A data output register
+      - name: EXT_PORTA
+        offset: 0x50
+        access: read-only
+        description: External pin state
+
+  - name: I2C0
+    base: 0x48036000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK]
+    evidence: hardware_measured
+    description: DWAPB I2C0 (uninitialized IC_CON=0x7D in boot-core view)
+    registers:
+      - name: IC_CON
+        offset: 0x00
+        access: read-write
+        reset_value: 0x0000007D
+        description: Control register
+
+  - name: I2C1
+    base: 0x48037000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK]
+    evidence: hardware_measured
+    description: DWAPB I2C1 (uninitialized IC_CON=0x7D in boot-core view)
+    registers:
+      - name: IC_CON
+        offset: 0x00
+        access: read-write
+        reset_value: 0x0000007D
+        description: Control register
+
+  - name: TC_TIMER
+    base: 0x4803C000
+    size: 0x1000
+    group: PERIPH
+    cores: [AP]
+    evidence: hardware_measured
+    description: AP dual-channel TC Timer (AP IRQ 40/41; static 0 in boot-core view)
+    interrupts:
+      - name: AP_TC0
+        value: 40
+        description: AP NVIC IRQ 40
+      - name: AP_TC1
+        value: 41
+        description: AP NVIC IRQ 41
+    registers:
+      - name: CH0_CTRL
+        offset: 0x08
+        access: read-write
+        description: Channel 0 control
+      - name: CH0_VAL
+        offset: 0x0C
+        access: read-only
+        description: Channel 0 count/status
+
+  - name: AP_BOOT_HANDOFF
+    base: 0x48040000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK]
+    evidence: static_verified
+    description: AP boot handoff control block
+    registers:
+      - name: LOCK_UNLOCK
+        offset: 0x24
+        access: write-only
+        description: Write 0x00736867 ("ghs\0") to unlock
+      - name: HANDOFF_GO
+        offset: 0x28
+        access: read-write
+        description: Write 1 to release/commit AP chain handoff
+
+  - name: EFUSE
+    base: 0x48043000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK]
+    evidence: static_verified
+    description: eFuse read controller
+    registers:
+      - name: CTRL
+        offset: 0x08
+        access: read-write
+        description: Read trigger/control
+      - name: DATA
+        offset: 0x18
+        access: read-only
+        description: Read data word
+
+  - name: AADC
+    base: 0x48046000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: 17-channel 10-bit Auxiliary ADC (AP descriptor IRQ 58, polled in init)
+    interrupts:
+      - name: AP_AADC
+        value: 58
+        description: AP NVIC IRQ 58
+    registers:
+      - name: CH0_11_SEL
+        offset: 0x44
+        access: read-write
+        description: Select channels 0..11
+      - name: CH_DATA_BASE
+        offset: 0x58
+        access: read-only
+        description: 16-bit sample data array base (+0x58 + 2*ch for 0..11)
+      - name: CH12_16_SEL
+        offset: 0x84
+        access: read-write
+        description: Select channels 12..16
+
+  - name: AP_WDT
+    base: 0x48050000
+    size: 0x1000
+    group: PERIPH
+    cores: [AP]
+    evidence: static_verified
+    description: AP DesignWare WDT
+    registers:
+      - name: WDT_CR
+        offset: 0x00
+        access: read-write
+        description: Control register (bit0 enable)
+      - name: WDT_CRR
+        offset: 0x0C
+        access: write-only
+        description: Feed register (0x76)
+      - name: WDT_EOI
+        offset: 0x14
+        access: read-only
+        description: Interrupt clear on read
+
+  - name: L1C_WDT
+    base: 0x48052000
+    size: 0x1000
+    group: PERIPH
+    cores: [L1C]
+    evidence: hardware_measured
+    description: L1C DesignWare WDT (16-entry threshold LUT in L1C)
+    registers:
+      - name: WDT_CR
+        offset: 0x00
+        access: read-write
+        description: Control register
+      - name: WDT_TORR
+        offset: 0x04
+        access: read-write
+        reset_value: 0x00000000
+        description: Timeout range (0x08 pre -> 0x00 post)
+      - name: WDT_CRR
+        offset: 0x0C
+        access: write-only
+        description: Feed register (0x76)
+      - name: WDT_EOI
+        offset: 0x14
+        access: read-only
+        description: Interrupt clear on read
+      - name: WDT_COMP_PARAM_1
+        offset: 0xF4
+        access: read-only
+        reset_value: 0x10080282
+        description: DW-WDT component parameters
+
+  - name: L1C_PLL3_CAL
+    base: 0x48058000
+    size: 0x1000
+    group: PERIPH
+    cores: [L1C, LK]
+    evidence: hardware_measured
+    description: L1C init / baseband calibration block paired with CRG 0x40004028
+    registers:
+      - name: TRIGGER
+        offset: 0x100
+        access: read-write
+        reset_value: 0x00000001
+        description: Calibration start/enable
+      - name: PARAM_104
+        offset: 0x104
+        access: read-write
+        reset_value: 0x00000001
+        description: Calibration config word
+      - name: PARAM_120
+        offset: 0x120
+        access: read-write
+        reset_value: 0x00000025
+        description: Measured calibration ratio word from 226-entry LUT
+      - name: STATUS
+        offset: 0x180
+        access: read-only
+        reset_value: 0x00000011
+        description: Status word (bit0 polled before CRG PLL3 lock)
+
+  - name: AP_DMA
+    base: 0x48110000
+    size: 0x2000
+    group: PERIPH
+    cores: [AP]
+    evidence: static_verified
+    description: 16-channel general-purpose DMA controller (0x48110100 + 0x100*ch, AP IRQ 70..85)
+    interrupts:
+      - name: AP_DMA_CH0
+        value: 70
+        description: AP NVIC IRQ 70..85 (70 + ch)
+    registers:
+      - name: GLB_CFG
+        offset: 0x10
+        access: read-write
+        description: Global DMA config
+      - name: CH_EN
+        offset: 0x18
+        access: read-write
+        description: Channel enable mask
+      - name: GLB_RST
+        offset: 0x58
+        access: read-write
+        description: Global reset control (write 1/0, poll bit0)
+
+  - name: IPCM
+    base: 0x48112000
+    size: 0x1000
+    group: PERIPH
+    cores: [AP, CP, L1C, SCP]
+    evidence: static_verified
+    description: Shared hardware IPC mailbox controller (0x40 B/slot, Pending at +0x800 + 8*id; AP IRQ 89..91, CP 107..108, L1C 111..112)
+    interrupts:
+      - name: AP_IPCM_EP2
+        value: 89
+        description: AP NVIC IRQ 89
+      - name: AP_IPCM_EP3
+        value: 90
+        description: AP NVIC IRQ 90
+      - name: AP_IPCM_EP4
+        value: 91
+        description: AP NVIC IRQ 91
+      - name: CP_IPCM_EP6
+        value: 107
+        description: CP NVIC IRQ 107 (0x6B)
+      - name: CP_IPCM_EP7
+        value: 108
+        description: CP NVIC IRQ 108 (0x6C)
+      - name: L1C_IPCM_EP10
+        value: 111
+        description: L1C NVIC IRQ 111 (0x6F)
+      - name: L1C_IPCM_EP11
+        value: 112
+        description: L1C NVIC IRQ 112 (0x70)
+    registers:
+      - name: SLOT0_SRC
+        offset: 0x00
+        access: read-write
+        description: Slot source mask (1 << local_id)
+      - name: SLOT0_DST
+        offset: 0x04
+        access: read-write
+        description: Slot destination mask (1 << remote_id)
+      - name: SLOT0_IRQM
+        offset: 0x14
+        access: read-write
+        description: Interrupt routing mask
+      - name: SLOT0_SEND
+        offset: 0x20
+        access: read-write
+        description: Doorbell register (0 -> payload -> 1 trigger; 2 ack)
+      - name: SLOT0_DATA0
+        offset: 0x24
+        access: read-write
+        description: Payload word 0 (destination IPCM endpoint)
+      - name: SLOT0_DATA1
+        offset: 0x28
+        access: read-write
+        description: Payload word 1 (logical channel ID)
+      - name: PENDING_ID0
+        offset: 0x800
+        access: read-only
+        description: Pending interrupt status window base (+8 * id)
+
+  - name: USB0_DWC3
+    base: 0x49000000
+    size: 0x100000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: DesignWare USB3 DRD controller 0 (AP Device IRQ 8)
+    interrupts:
+      - name: AP_USB0_DEV
+        value: 8
+        description: AP NVIC IRQ 8
+    registers:
+      - name: GSNPSID
+        offset: 0xC120
+        access: read-only
+        description: Synopsys DWC3 core ID (0x5533xxxx)
+
+  - name: USB1_DWC3
+    base: 0x49100000
+    size: 0x100000
+    group: PERIPH
+    cores: [AP]
+    evidence: static_verified
+    description: DesignWare USB3 DRD controller 1 (AP Device IRQ 9)
+    interrupts:
+      - name: AP_USB1_DEV
+        value: 9
+        description: AP NVIC IRQ 9
+    registers:
+      - name: GSNPSID
+        offset: 0xC120
+        access: read-only
+        description: Synopsys DWC3 core ID
+
+  - name: USB0_WRAPPER
+    base: 0x49310000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: USB0 Wrapper / PHY control
+    registers:
+      - name: PHY_CTL_24
+        offset: 0x24
+        access: read-write
+        description: Wrapper control bit31
+
+  - name: USB1_WRAPPER
+    base: 0x49311000
+    size: 0x1000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: USB1 Wrapper / PHY control
+    registers:
+      - name: PHY_CTL_24
+        offset: 0x24
+        access: read-write
+        description: Wrapper control bit31
+
+  - name: CRYPT
+    base: 0x49318000
+    size: 0x2000
+    group: PERIPH
+    cores: [LK, AP]
+    evidence: static_verified
+    description: Hardware crypto engine (AP IRQ 10)
+    interrupts:
+      - name: AP_CRYPT
+        value: 10
+        description: AP NVIC IRQ 10
+    registers:
+      - name: CTRL_1044
+        offset: 0x1044
+        access: read-write
+        description: Crypto status/control
+      - name: ACK_104C
+        offset: 0x104C
+        access: read-write
+        description: Crypto interrupt/completion ack
+
+  - name: CORE_CTL
+    base: 0x50013000
+    size: 0x1000
+    group: MODEM_DSP
+    cores: [LK, AP, L1C]
+    evidence: hardware_measured
+    description: Sub-core gating/control matrix. WARNING holes (+0x0C, +0xE4, +0xF0, +0xF4, +0x120) fault on boot-core read.
+    registers:
+      - name: MAGIC_HEAD
+        offset: 0x00
+        access: read-only
+        reset_value: 0xBA750000
+        description: Block head marker 0xBA750000
+      - name: STATUS_04
+        offset: 0x04
+        access: read-only
+        reset_value: 0x000000FF
+        description: Readable control word
+      - name: LOCK_UNLOCK
+        offset: 0x08
+        access: read-write
+        reset_value: 0x00736867
+        description: Write 0x00736867 ("ghs\0") to unlock
+      - name: DSP_CFG_18
+        offset: 0x18
+        access: write-only
+        description: L1C writes 0x40 before DSP launch
+      - name: DSP_CFG_1C
+        offset: 0x1C
+        access: write-only
+        description: L1C writes 0x40 before DSP launch
+      - name: AP_GATE_48
+        offset: 0x48
+        access: write-only
+        description: AP sub-core gate control 0
+      - name: DSP_REL_90
+        offset: 0x90
+        access: write-only
+        description: L1C writes 3 during DSP launch
+      - name: DSP_REL_94
+        offset: 0x94
+        access: write-only
+        description: L1C writes 3 during DSP launch
+      - name: L1C_REL_138
+        offset: 0x138
+        access: read-write
+        description: L1C core release/gating bitmask
+      - name: L1C_REL_13C
+        offset: 0x13C
+        access: read-write
+        description: L1C core release/gating bitmask 2
+      - name: L1C_STAT_140
+        offset: 0x140
+        access: read-only
+        reset_value: 0xFFFFFFFF
+        description: L1C status readback
+      - name: CP_REL_150
+        offset: 0x150
+        access: read-write
+        description: CP core release/gating bitmask
+      - name: CP_REL_154
+        offset: 0x154
+        access: read-write
+        description: CP core release/gating bitmask 2
+      - name: CP_STAT_158
+        offset: 0x158
+        access: read-only
+        reset_value: 0xFFFFFFFF
+        description: CP status readback
+      - name: MAGIC_TAIL
+        offset: 0x19C
+        access: read-only
+        reset_value: 0xFFFFBA75
+        description: Block tail marker 0xFFFFBA75
+
+  - name: DUMP_CTL
+    base: 0x50020000
+    size: 0x1000
+    group: MODEM_DSP
+    cores: [L1C]
+    evidence: hardware_measured
+    description: Dual-channel RX/Baseband DUMP and SYNC_DUMP controller (Ch0 0x55AA ring; Ch1 DDR baseband buffer)
+    registers:
+      - name: CH1_SRC_MASK_L
+        offset: 0x0C
+        access: read-write
+        description: Ch1 source enable mask [31:0]
+      - name: CH1_SRC_MASK_H
+        offset: 0x10
+        access: read-write
+        description: Ch1 source enable mask high
+      - name: CH0_RING_LEN
+        offset: 0x14
+        access: read-write
+        reset_value: 0x00001000
+        description: Ch0 telemetry ring length
+      - name: CH0_RING_BASE
+        offset: 0x18
+        access: read-write
+        reset_value: 0x733C8610
+        description: Ch0 telemetry ring physical address
+      - name: CH0_FRAME_MAGIC
+        offset: 0x20
+        access: read-write
+        reset_value: 0x000055AA
+        description: Ch0 telemetry packet header magic (0x55AA)
+      - name: CH1_MODE_CTL
+        offset: 0x24
+        access: read-write
+        reset_value: 0x00130101
+        description: Ch1 mode/config control (bit1 is RO-0)
+      - name: CH1_BUF_LEN
+        offset: 0x28
+        access: read-write
+        reset_value: 0x001E8000
+        description: Ch1 DDR capture buffer size
+      - name: CH1_BUF_BASE
+        offset: 0x2C
+        access: read-write
+        reset_value: 0x731D8000
+        description: Ch1 DDR capture buffer base
+      - name: CH1_TRIG
+        offset: 0x30
+        access: read-write
+        description: Ch1 trigger pulse
+      - name: CH1_STOP_DIS
+        offset: 0x3C
+        access: write-only
+        description: Ch1 dump disable (write 1)
+      - name: CH0_WR_PTR
+        offset: 0x54
+        access: read-only
+        description: Ch0 current write pointer (measured 0x733C92B0 after TP B0 trigger)
+      - name: CH0_STAT
+        offset: 0x58
+        access: read-only
+        description: Ch0 status bits[2:0] (measured 4 after wrap)
+      - name: CH1_WR_PTR
+        offset: 0x5C
+        access: read-only
+        description: Ch1 current write pointer
+      - name: CH1_STAT
+        offset: 0x60
+        access: read-only
+        description: Ch1 status / wrap indicator (bit2)
+
+  - name: GICD
+    base: 0x50081000
+    size: 0x1000
+    group: MODEM_DSP
+    cores: [DSP]
+    evidence: hardware_measured
+    description: ARM CoreLink GIC-400 Distributor (DSP interrupt controller; verified by GICD_IIDR=0x0200143B and GICD_TYPER=0x0000FC08)
+    registers:
+      - name: GICD_CTLR
+        offset: 0x000
+        access: read-write
+        reset_value: 0x00000002
+        description: Distributor control (EnableGrp1=1)
+      - name: GICD_TYPER
+        offset: 0x004
+        access: read-only
+        reset_value: 0x0000FC08
+        description: Controller type (ITLinesNumber=8 -> 288 IRQs, CPUNumber=1, LSPI=31)
+        fields:
+          - name: IT_LINES_NUMBER
+            bit_offset: 0
+            bit_width: 5
+            description: Max IRQ count = 32*(N+1) = 288
+          - name: CPU_NUMBER
+            bit_offset: 5
+            bit_width: 3
+            description: Number of CPU interfaces minus 1 (=1)
+          - name: LSPI
+            bit_offset: 11
+            bit_width: 5
+            description: Lockable SPI count (=31)
+      - name: GICD_IIDR
+        offset: 0x008
+        access: read-only
+        reset_value: 0x0200143B
+        description: Implementer ID (Implementer=0x43B ARM Ltd, ProductID=0x02 GIC-400)
+        fields:
+          - name: IMPLEMENTER
+            bit_offset: 0
+            bit_width: 12
+            description: JEP106 code 0x43B = ARM Ltd
+          - name: REVISION
+            bit_offset: 12
+            bit_width: 4
+            description: Revision = 1
+          - name: VARIANT
+            bit_offset: 16
+            bit_width: 4
+            description: Variant = 0
+          - name: PRODUCT_ID
+            bit_offset: 24
+            bit_width: 8
+            description: ProductID = 0x02 (GIC-400)
+      - name: GICD_ISENABLER1
+        offset: 0x104
+        access: read-write
+        description: Set-enable bits for SPI 32..63 (accessed at DSP PA+0x0626E)
+      - name: GICD_ICENABLER1
+        offset: 0x184
+        access: read-write
+        description: Clear-enable bits for SPI 32..63 (DSP PA+0x062AE writes 0xFFFFFFFF)
+
+  - name: GICC
+    base: 0x50082000
+    size: 0x1000
+    group: MODEM_DSP
+    cores: [DSP]
+    evidence: hardware_measured
+    description: ARM CoreLink GIC-400 CPU Interface (DSP side; accessed by PA+0x0632E/0682C)
+    registers:
+      - name: GICC_CTLR
+        offset: 0x000
+        access: read-write
+        reset_value: 0x00000006
+        description: CPU interface control (EnableGrp1 | AckCtl)
+      - name: GICC_PMR
+        offset: 0x004
+        access: read-write
+        reset_value: 0x000000F8
+        description: Interrupt priority mask register
+      - name: GICC_BPR
+        offset: 0x008
+        access: read-write
+        reset_value: 0x00000002
+        description: Binary point register
+      - name: GICC_IAR
+        offset: 0x00C
+        access: read-only
+        reset_value: 0x000003FF
+        description: Interrupt acknowledge register (0x3FF spurious when idle)
+      - name: GICC_EOIR
+        offset: 0x010
+        access: write-only
+        description: End of interrupt register (written at DSP PA+0x0682C)
+      - name: GICC_RPR
+        offset: 0x014
+        access: read-only
+        reset_value: 0x000000FF
+        description: Running priority register
+      - name: GICC_HPPIR
+        offset: 0x018
+        access: read-only
+        reset_value: 0x000003FF
+        description: Highest priority pending interrupt register
+      - name: GICC_ABPR
+        offset: 0x01C
+        access: read-write
+        reset_value: 0x00000003
+        description: Aliased binary point register
+      - name: GICC_AIAR
+        offset: 0x020
+        access: read-only
+        reset_value: 0x000003FF
+        description: Aliased interrupt acknowledge register
+      - name: GICC_AHPPIR
+        offset: 0x028
+        access: read-only
+        reset_value: 0x000003FF
+        description: Aliased highest priority pending interrupt register
+
+  - name: DSP_LOADER
+    base: 0x500D0000
+    size: 0x0010
+    group: MODEM_DSP
+    cores: [L1C]
+    evidence: hardware_measured
+    description: DSP loader/boot control block (16-B wide only; +0x10 triggers BusFault)
+    registers:
+      - name: ID_00
+        offset: 0x00
+        access: read-only
+        reset_value: 0x4D370000
+        description: DSP loader ID/status word
+      - name: ENTRY_ADDR
+        offset: 0x04
+        access: read-write
+        reset_value: 0x73340000
+        description: DSP execution stub load address (0x73340000)
+      - name: RESET_PULSE
+        offset: 0x08
+        access: read-write
+        reset_value: 0x00000000
+        description: Toggled 1 -> 0 during launch
+      - name: LAUNCH_CTL
+        offset: 0x0C
+        access: read-write
+        reset_value: 0x00000020
+        description: Launch control (written 0x20 after reset release)
+
+  - name: TP_CTRL_0
+    base: 0x52000000
+    size: 0x8000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: Timing Processor global and B[0..15] slot control blocks (B[i] = 0x52000800 + 0x800*i)
+    registers:
+      - name: B0_TRIG
+        offset: 0x0810
+        access: read-write
+        description: TP slot B0 enable/self-clearing trigger (write 1)
+      - name: B0_CFG
+        offset: 0x0814
+        access: read-write
+        reset_value: 0x00000010
+        description: TP slot B0 configuration (cfg | 0x10)
+      - name: B0_CMP
+        offset: 0x0818
+        access: read-write
+        reset_value: 0xFFFFFFFF
+        description: TP slot B0 compare tick threshold
+
+  - name: SPI0
+    base: 0x52008800
+    size: 0x0800
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: Direct RF SPI controller port 0 (AJU2449 #0)
+    registers:
+      - name: MODE_CFG
+        offset: 0x10
+        access: read-write
+        description: Mode config (0x780 write / 0x00C00781 8-bit read)
+      - name: TX_WORD
+        offset: 0x14
+        access: read-write
+        description: Transmit (reg << 8 | val) word
+      - name: RX_WORD
+        offset: 0x18
+        access: read-only
+        description: Readback word ([7:0] register data)
+      - name: TRIG
+        offset: 0x1C
+        access: read-write
+        description: Transaction trigger (((0x52100000 + 0x1000*p) >> 8) << 1 | 1)
+      - name: STAT
+        offset: 0x44
+        access: read-only
+        description: Completion flags (bit1 write done, bit2 read done)
+      - name: ACK
+        offset: 0x50
+        access: write-only
+        description: Completion ack (write 2/4)
+
+  - name: SPI1
+    base: 0x52009000
+    size: 0x0800
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: Direct RF SPI controller port 1 (AJU2449 #1)
+    registers:
+      - name: MODE_CFG
+        offset: 0x10
+        access: read-write
+        description: Mode config (0x780 write / 0x00C00781 read)
+      - name: TX_WORD
+        offset: 0x14
+        access: read-write
+        description: Transmit word
+      - name: RX_WORD
+        offset: 0x18
+        access: read-only
+        description: Readback word
+      - name: TRIG
+        offset: 0x1C
+        access: read-write
+        description: Transaction trigger
+      - name: STAT
+        offset: 0x44
+        access: read-only
+        description: Completion flags
+      - name: ACK
+        offset: 0x50
+        access: write-only
+        description: Completion ack
+
+  - name: RFFE0
+    base: 0x5200A800
+    size: 0x0800
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: Direct RFFE master port 0 (ports 0..3 step 0x800)
+    registers:
+      - name: BLK_ID
+        offset: 0x000
+        access: read-only
+        reset_value: 0xC4680000
+        description: Block ID
+      - name: CTRL_10
+        offset: 0x010
+        access: read-write
+        description: Master config word
+      - name: TRIG_STAT
+        offset: 0x01C
+        access: read-write
+        description: Transaction trigger and completion poll (=3 done)
+      - name: RX_DATA
+        offset: 0x100
+        access: read-only
+        description: RFFE read data (0xFF on no slave response)
+      - name: ERR_STAT
+        offset: 0x104
+        access: read-only
+        description: RFFE error flag (bit0=1 on no response)
+
+  - name: L1C_INTC_RFC
+    base: 0x5200C000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: L1C subsystem IRQ bitmap, RFC normal/err status and headband/pin bitmap (also RFFE port 3 base)
+    interrupts:
+      - name: L1C_RFC_CORE2
+        value: 190
+        description: RFC core2 normal IRQ (0xBE)
+      - name: L1C_RFC_CORE2_ERR
+        value: 194
+        description: RFC core2 error IRQ (0xC2)
+    registers:
+      - name: PIN_BITMAP_0
+        offset: 0x810
+        access: read-write
+        description: Bitmask bank 0 (addr = 0x5200C000 + 0x810 + 4*(n>>3))
+      - name: PIN_BITMAP_1
+        offset: 0x814
+        access: read-write
+        description: Bitmask bank 1 (n=8..15)
+      - name: HB_PINS_BITMAP
+        offset: 0x818
+        access: read-write
+        description: Bitmask bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)
+      - name: ERR_STAT_0
+        offset: 0x878
+        access: read-only
+        description: Subsystem error status 0
+      - name: ERR_CLR_0
+        offset: 0x8A8
+        access: write-only
+        description: Subsystem error clear 0
+      - name: RFC_ACK_1
+        offset: 0xC30
+        access: write-only
+        description: RFC interrupt ack (write 0x01FFFFFF)
+      - name: TP_CTRL_CC50
+        offset: 0xC50
+        access: read-write
+        reset_value: 0x00000009
+        description: TP window control word 0
+      - name: TP_CTRL_CC64
+        offset: 0xC64
+        access: read-write
+        reset_value: 0x1014AAAA
+        description: TP timing/routing word
+
+  - name: RXDFE_TOP
+    base: 0x52040000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: RXDFE top-level status/interrupt controller (L1C IRQ 0xC5 = 197)
+    interrupts:
+      - name: L1C_RXDFE
+        value: 197
+        description: L1C rxdfe_int (0xC5)
+    registers:
+      - name: BLK_ID
+        offset: 0x00
+        access: read-only
+        reset_value: 0xC4680000
+        description: Block ID
+      - name: MASK_24
+        offset: 0x24
+        access: read-write
+        description: Interrupt enable/mask
+      - name: INT_CLR_28
+        offset: 0x28
+        access: write-only
+        description: Interrupt clear
+      - name: INT_STAT_34
+        offset: 0x34
+        access: read-only
+        description: Interrupt status
+      - name: BUF_5C
+        offset: 0x5C
+        access: read-write
+        reset_value: 0x733C9610
+        description: Shared capture ring pointer
+      - name: BUF_60
+        offset: 0x60
+        access: read-write
+        reset_value: 0x00000010
+        description: Capture entry count/config
+
+  - name: RXDFE0
+    base: 0x52041000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: RXDFE channel 0 (channels 1..3 at 0x52042000..44000)
+    registers:
+      - name: LIVE_CNT_18
+        offset: 0x18
+        access: read-only
+        description: Live baseband/sample counter A
+      - name: LIVE_CNT_1C
+        offset: 0x1C
+        access: read-only
+        description: Live baseband/sample counter B
+      - name: PWR_CTL_38
+        offset: 0x38
+        access: read-write
+        description: Channel enable/power control
+      - name: RING_EN_A0
+        offset: 0xA0
+        access: read-write
+        reset_value: 0x00000001
+        description: Descriptor ring enable
+      - name: D_RING_BASE
+        offset: 0xA4
+        access: read-write
+        reset_value: 0x71211480
+        description: Submit ring D base pointer (32 x 0xA0 B)
+      - name: D_RING_DEPTH
+        offset: 0xA8
+        access: read-write
+        reset_value: 0x00000020
+        description: Submit ring D depth
+      - name: E_RING_BASE
+        offset: 0xAC
+        access: read-write
+        reset_value: 0x71216480
+        description: Result ring E base pointer (16 x 0x90 B)
+      - name: E_RING_DEPTH
+        offset: 0xB0
+        access: read-write
+        reset_value: 0x00000010
+        description: Result ring E depth
+      - name: SUBMIT_DOORBELL
+        offset: 0xB4
+        access: read-write
+        description: 16-bit RW doorbell/submit counter (0xFFFFFFFF reads back 0x0000FFFF)
+      - name: HW_CONSUMED_TICKS
+        offset: 0xB8
+        access: read-only
+        description: Hardware queue/consumed counter (saturates at 4 in boot-core submit test)
+      - name: HW_DONE_CNT
+        offset: 0xBC
+        access: read-only
+        description: Hardware completion counter (requires active L1C/DSP runtime)
+
+  - name: RXDFE_CFG_52045000
+    base: 0x52045000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: RXDFE auxiliary engine (23/23 registers verified in Probe-10)
+    registers:
+      - name: BLK_ID
+        offset: 0x00
+        access: read-only
+        reset_value: 0xC4680000
+        description: Block ID
+      - name: PARAM_18
+        offset: 0x18
+        access: read-write
+        reset_value: 0x00002710
+        description: Period/threshold parameter
+      - name: PARAM_40
+        offset: 0x40
+        access: read-write
+        reset_value: 0x24002400
+        description: Paired gain/scaling word
+      - name: BUF_4C
+        offset: 0x4C
+        access: read-write
+        reset_value: 0x733C9600
+        description: Output/shared ring base
+
+  - name: TXDFE_TOP
+    base: 0x52080000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: TXDFE instance 0 top controller (L1C IRQ 0xB5 = 181)
+    interrupts:
+      - name: L1C_TXDFE0
+        value: 181
+        description: L1C txdfe_int0 (0xB5)
+    registers:
+      - name: INT_STAT_1C
+        offset: 0x1C
+        access: read-only
+        description: Interrupt status
+      - name: INT_CLR_28
+        offset: 0x28
+        access: write-only
+        description: Interrupt clear
+
+  - name: TXDFE_PORT0
+    base: 0x52081000
+    size: 0x3000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: TXDFE port 0 (ports 0..3 stride 0x3000; MAC4 writes to +0x1100/+0x2B00)
+    registers:
+      - name: RING0_PTR
+        offset: 0x54
+        access: read-write
+        reset_value: 0x7120E700
+        description: TX descriptor ring 0 pointer
+      - name: RING1_PTR
+        offset: 0x5C
+        access: read-write
+        reset_value: 0x7120F900
+        description: TX descriptor ring 1 pointer
+      - name: CMD_SUBMIT
+        offset: 0x64
+        access: write-only
+        description: TX command submit register
+
+  - name: TXDFE_CMD
+    base: 0x520B0000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: TXDFE command instance 1 (L1C IRQ 0xBB = 187)
+    interrupts:
+      - name: L1C_TXDFE1
+        value: 187
+        description: L1C txdfe_int1 (0xBB)
+    registers:
+      - name: STAT_128
+        offset: 0x128
+        access: read-only
+        description: Status bits[3:0]
+
+  - name: SYNC
+    base: 0x52110000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C, DSP]
+    evidence: hardware_measured
+    description: RX capture configuration controller (AP table name SYNC; DSP PA+0x065E4 polls +0x20)
+    registers:
+      - name: BLK_ID
+        offset: 0x00
+        access: read-only
+        reset_value: 0xC4680000
+        description: Block ID
+      - name: STAT_10
+        offset: 0x10
+        access: read-only
+        reset_value: 0x0000000F
+        description: Initial status flags
+      - name: DSP_CTL_18
+        offset: 0x18
+        access: read-write
+        description: Control register written by DSP PA+0x065CC
+      - name: DSP_POLL_20
+        offset: 0x20
+        access: read-only
+        description: Status polled by DSP PA+0x065E4 in ISR
+      - name: CAPTURE_MODE
+        offset: 0x24
+        access: read-write
+        reset_value: 0x04000010
+        description: Capture mode/channel flags
+      - name: DST_WORD_ADDR
+        offset: 0x28
+        access: read-write
+        description: Destination HARQRAM address >> 2
+      - name: DST_LEN
+        offset: 0x2C
+        access: read-write
+        description: Capture length
+      - name: TRIG_D0
+        offset: 0xD0
+        access: read-write
+        description: Self-clearing capture trigger (write 1)
+
+  - name: CCH0
+    base: 0x52140000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: Control Channel 0 controller (L1C IRQ 0xE4 = 228)
+    interrupts:
+      - name: L1C_CCH0
+        value: 228
+        description: L1C cch0_int (0xE4)
+    registers:
+      - name: CTL_24
+        offset: 0x24
+        access: read-write
+        description: Mode/enable bits[1:0]
+
+  - name: CCH1
+    base: 0x52141000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: Control Channel 1 controller (L1C IRQ 0xE5 = 229)
+    interrupts:
+      - name: L1C_CCH1
+        value: 229
+        description: L1C cch1_int (0xE5)
+    registers:
+      - name: CTL_24
+        offset: 0x24
+        access: read-write
+        description: Mode/enable bits[1:0]
+
+  - name: SCH0
+    base: 0x52142000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: static_verified
+    description: Shared Channel 0 controller (L1C IRQ 0xE6 = 230)
+    interrupts:
+      - name: L1C_SCH0
+        value: 230
+        description: L1C sch0_int (0xE6)
+    registers:
+      - name: RESP_RING_BASE
+        offset: 0x114
+        access: read-write
+        reset_value: 0x71225F80
+        description: Response ring global address
+      - name: RESP_RING_DEPTH
+        offset: 0x118
+        access: read-write
+        reset_value: 0x00000020
+        description: Response ring depth (32 entries)
+      - name: ACK_184
+        offset: 0x184
+        access: write-only
+        description: Interrupt ack
+      - name: STAT_18C
+        offset: 0x18C
+        access: read-only
+        description: Status register
+
+  - name: CP_AES0
+    base: 0x52150000
+    size: 0x1000
+    group: RF_DFE
+    cores: [CP]
+    evidence: static_verified
+    description: CP hardware AES engine 0 (instances 0..3 at 0x52150000..0x52153000)
+    registers:
+      - name: WIN_40
+        offset: 0x40
+        access: read-write
+        description: AES key/data window
+      - name: TRIG_60
+        offset: 0x60
+        access: read-write
+        description: AES control/trigger
+      - name: STAT_64
+        offset: 0x64
+        access: read-only
+        description: AES status (bit0 done)
+
+  - name: MAC4
+    base: 0x52154000
+    size: 0x1000
+    group: RF_DFE
+    cores: [L1C]
+    evidence: hardware_measured
+    description: 4-channel MAC4 baseband DMA engine (L1C IRQ 0xEE = 238; 32x64B ring at 0x731A1B80)
+    interrupts:
+      - name: L1C_MAC4
+        value: 238
+        description: L1C mac4_int (0xEE)
+    registers:
+      - name: MODE_04
+        offset: 0x04
+        access: read-write
+        description: Engine mode bits[2:0]
+      - name: CH0_RING_BASE
+        offset: 0x08
+        access: read-write
+        reset_value: 0x731A1B80
+        description: Channel 0 descriptor ring base (+0x0C*ch)
+      - name: CH0_IDX
+        offset: 0x0C
+        access: read-write
+        description: Channel 0 6-bit ring index (+0x0C*ch)
+      - name: CTRL_38
+        offset: 0x38
+        access: read-write
+        description: Control bit0
+      - name: CTRL_3C
+        offset: 0x3C
+        access: read-write
+        description: Config register (init 8)
+      - name: INT_STAT
+        offset: 0x9C
+        access: read-only
+        description: Channel interrupt status bits[3:0]
+      - name: INT_ACK
+        offset: 0xA0
+        access: write-only
+        description: Channel interrupt ack

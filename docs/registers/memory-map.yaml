@@ -1,0 +1,280 @@
+# Sparrow2 (S2) 全片 Memory Map、核间 4×4 别名与访问边界定义
+# Chip-level memory map, 4x4 core alias matrix, SHRAM layout, and boot-core BusFault boundaries
+# 基线 / Baseline: 01.00.1300 / 10.00.59.40
+
+soc: Sparrow2 (S2)
+baseline: "01.00.1300 / 10.00.59.40"
+
+cores:
+  - name: SCP
+    arch: Cortex-M0 class
+    local_code_base: 0x00000000
+    global_alias_base: 0x62000000
+    window_size: 0x00010000
+    evidence: static_verified
+    description: Always-on system control coprocessor (系统常驻协处理器)
+  - name: AP
+    arch: Cortex-M7 r1p2 (boot CPUID 0x411FC272; AP image also carries r0p1 checks)
+    local_code_base: 0x00000400
+    local_sram_base: 0x20000000
+    global_alias_base: 0x60200000
+    alias_idx: 0
+    evidence: hardware_measured
+    description: Application processor core (应用处理器核)
+  - name: CP
+    arch: Cortex-M7 class
+    local_code_base: 0x00000000
+    global_code_base: 0x70000000
+    local_sram_base: 0x20000000
+    global_alias_base: 0x70200000
+    alias_idx: 1
+    evidence: static_verified
+    description: Communication protocol core (通信协议核)
+  - name: L1C
+    arch: Cortex-M7 class
+    local_code_base: 0x00000000
+    global_code_base: 0x71000000
+    local_sram_base: 0x20000000
+    global_alias_base: 0x71200000
+    alias_idx: 2
+    evidence: static_verified
+    description: Layer-1 PHY controller core (物理层控制核)
+  - name: DSP
+    arch: CEVA-X/XC class
+    local_dtcm_base: 0x00000000
+    global_alias_base: 0x72000000
+    window_size: 0x00080000
+    load_target: 0x73340000
+    alias_idx: 3
+    evidence: static_verified
+    description: Baseband DSP core (基带数字信号处理器核)
+
+memory_regions:
+  - name: ITCM_LOCAL
+    base: 0x00000000
+    size: 0x00080000
+    evidence: static_verified
+    description: M7 local instruction space (AP starts at 0x00000400; CP/L1C at 0x00000000)
+  - name: DTCM_LOCAL
+    base: 0x20000000
+    size: 0x000A0000
+    evidence: static_verified
+    description: M7 local data SRAM / DTCM (640 KiB physical; MPU R1 caps 1 MiB)
+  - name: AON_PERIPH
+    base: 0x40000000
+    size: 0x0000A000
+    evidence: static_verified
+    description: Always-On / SCP system peripherals (INT router, PMCTRL, M0 WDT/Timer, CRG, Pinmux, I2C2, UART1)
+  - name: SHARED_PERIPH
+    base: 0x48020000
+    size: 0x01300000
+    evidence: static_verified
+    description: General shared peripheral bus (UART, GPIO, I2C, TC Timer, eFuse, AADC, WDT, DMA, IPCM, USB DWC3, crypt)
+  - name: MODEM_RF_PERIPH
+    base: 0x50013000
+    size: 0x02142000
+    evidence: static_verified
+    description: Sub-core control, DUMP, ARM GIC-400, DSP loader, TP/SPI/RFFE, RXDFE, TXDFE, SYNC, CCH, SCH0, AES, MAC4
+  - name: AP_SRAM_ALIAS
+    base: 0x60200000
+    size: 0x000A0000
+    evidence: static_verified
+    description: Global alias of AP local SRAM (4x4 index 0)
+  - name: SHRAM1
+    base: 0x61000000
+    size: 0x00200000
+    evidence: static_verified
+    description: On-chip Shared SRAM #1 (2 MiB; IPC directory, cp_ops, DSP handshake, SCMI, USB heap, pools)
+  - name: SCP_SRAM_ALIAS
+    base: 0x62000000
+    size: 0x00010000
+    evidence: static_verified
+    description: Global alias of SCP local SRAM (64 KiB)
+  - name: CP_ITCM_ALIAS
+    base: 0x70000000
+    size: 0x00080000
+    evidence: static_verified
+    description: Global alias of CP local instruction SRAM (512 KiB)
+  - name: CP_SRAM_ALIAS
+    base: 0x70200000
+    size: 0x000A0000
+    evidence: static_verified
+    description: Global alias of CP local SRAM (4x4 index 1)
+  - name: L1C_ITCM_ALIAS
+    base: 0x71000000
+    size: 0x00080000
+    evidence: static_verified
+    description: Global alias of L1C local instruction SRAM (512 KiB)
+  - name: L1C_SRAM_ALIAS
+    base: 0x71200000
+    size: 0x000A0000
+    evidence: static_verified
+    description: Global alias of L1C local SRAM (4x4 index 2)
+  - name: DSPDTCM
+    base: 0x72000000
+    size: 0x00080000
+    evidence: static_verified
+    description: Global alias of DSP local DTCM (512 KiB; 4x4 index 3)
+  - name: SHRAM2
+    base: 0x73000000
+    size: 0x00400000
+    evidence: static_verified
+    description: On-chip Shared SRAM #2 (4 MiB; L1C/CP seg1, HARQRAM0, HARQRAM1, shram)
+  - name: HARQRAM0
+    base: 0x73200000
+    size: 0x00100000
+    evidence: static_verified
+    description: HARQ RAM bank 0 (1 MiB; DSP image record table and RX capture buffers)
+  - name: HARQRAM1
+    base: 0x73300000
+    size: 0x00100000
+    evidence: static_verified
+    description: HARQ RAM bank 1 (1 MiB; 0x73340000 DSP boot stub S load target, 0x733C0000+ shram/telemetry)
+  - name: ARM_PPB
+    base: 0xE0000000
+    size: 0x00100000
+    evidence: static_verified
+    description: ARM Cortex-M Private Peripheral Bus (SysTick/NVIC/SCB/MPU/FPU/DWT)
+
+shram1_subregions:
+  - name: IPC_DIRECTORY
+    base: 0x61000000
+    size: 0x00000400
+    evidence: static_verified
+    description: 25 provisioned channel entries starting at 0x61000008 (step 0x14, magic 0xDEADBEEF)
+  - name: CP_OPS_BLOCK
+    base: 0x61000400
+    size: 0x00000400
+    evidence: static_verified
+    description: cp_ops shared state block (magic 0xBBEE3388; DSP ISR also touches 0x610005C0/C4)
+  - name: CP_NVRAM_WORK
+    base: 0x61000800
+    size: 0x00000200
+    evidence: static_verified
+    description: CP NVRAM working area
+  - name: AP_SECURITY_STAGE
+    base: 0x61000A00
+    size: 0x0000003C
+    evidence: static_verified
+    description: AP security import staging buffer (zeroed after copy)
+  - name: RF_NVRAM_COPY
+    base: 0x61000C00
+    size: 0x00000800
+    evidence: static_verified
+    description: Boot-stage RF NVRAM fixed copy area (SBHJ at 0x61000C00, BARG at 0x61001100)
+  - name: DSP_HANDSHAKE_WORD
+    base: 0x61001400
+    size: 0x00000010
+    evidence: hardware_measured
+    description: DSP/L1C shared handshake block (+0x00/+0x04 accessed by Stub S & PA; bit6/7/8 dynamic in runtime)
+  - name: SCMI_BUFFER
+    base: 0x61001600
+    size: 0x00000200
+    evidence: static_verified
+    description: SCP SERVICE_AP_RTOS SCMI transport buffer (AP client entry unresolved)
+  - name: AP_USB_HEAP
+    base: 0x61001800
+    size: 0x00030000
+    evidence: static_verified
+    description: AP usb_heap region
+  - name: AP_USB_ENUM_HEAP
+    base: 0x61031800
+    size: 0x00010000
+    evidence: static_verified
+    description: AP usb_enum region
+  - name: VIDEO_COM_POOL
+    base: 0x61041800
+    size: 0x0016AB50
+    evidence: static_verified
+    description: Video common pool com_pool (362 x 0x1008 B)
+  - name: VIDEO_HS_POOL
+    base: 0x611AC350
+    size: 0x00020100
+    evidence: static_verified
+    description: High-speed pool hs_pool (32 x 0x1008 B)
+
+shram2_subregions:
+  - name: L1C_PWR_TABLE
+    base: 0x73000000
+    size: 0x00002800
+    evidence: static_verified
+    description: Runtime power table (15 x 8 KiB blocks indexed at runtime)
+  - name: L1C_RF_CALI_NVRAM
+    base: 0x73002800
+    size: 0x00002860
+    evidence: static_verified
+    description: RF calibration parameter table (includes Band 0/4 17-entry RX gain tables at +0x354/+0x634)
+  - name: L1C_SEG1_BASELINE
+    base: 0x73018000
+    size: 0x00048100
+    evidence: static_verified
+    description: Baseline L1C seg1 XIP code and scatter compressed payload
+  - name: CP_SEG1
+    base: 0x73078000
+    size: 0x00008000
+    evidence: static_verified
+    description: CP seg1 code and CP/L1C 12-B step region at 0x7307F400
+  - name: MAC4_RING_BASELINE
+    base: 0x731A1B80
+    size: 0x00002000
+    evidence: static_verified
+    description: Baseline MAC4 4-channel x 32-slot x 64-B descriptor ring
+  - name: MAC4_STAT_BASELINE
+    base: 0x731A3F80
+    size: 0x00000200
+    evidence: static_verified
+    description: Baseline MAC4 4-channel x 32-slot x 4-B completion status array
+  - name: RXDFE_RUNTIME_PARAM
+    base: 0x731B6850
+    size: 0x00000118
+    evidence: hardware_measured
+    description: L1C runtime parameter block U (+0x04=0x731D8000, +0x08=0x001E8000, +0x68..+0x75 masks)
+  - name: RXDFE_P_ARRAY
+    base: 0x731D1B24
+    size: 0x00000200
+    evidence: hardware_measured
+    description: RXDFE 16 x 28-B P descriptor table
+  - name: DUMP_CH1_DDR_DEFAULT
+    base: 0x731D8000
+    size: 0x001E8000
+    evidence: static_verified
+    description: Default DUMP Channel 1 DDR baseband capture target
+  - name: DSP_STUB_S_TARGET
+    base: 0x73340000
+    size: 0x00000520
+    evidence: static_verified
+    description: DSP boot stub S execution target (shared across firmware configs)
+  - name: DUMP_CH0_TELEM_RING
+    base: 0x733C8610
+    size: 0x00001000
+    evidence: hardware_measured
+    description: DUMP Channel 0 4 KiB 0x55AA telemetry ring [0x733C8610, 0x733C9610)
+
+busfault_blacklist_boot_view:
+  - address: 0x40004000
+    evidence: hardware_measured
+    reason: CRG base +0x00 triggers hard/bus fault on single-word read in boot-core view
+  - address: 0x5001300C
+    evidence: hardware_measured
+    reason: Earliest BusFault hole in sub-core control block 0x50013000
+  - address: 0x500130E4
+    evidence: hardware_measured
+    reason: L1C per-channel control hole triggers BusFault in boot-core view
+  - address: 0x500130F0
+    evidence: hardware_measured
+    reason: L1C per-channel control hole triggers BusFault in boot-core view
+  - address: 0x500130F4
+    evidence: hardware_measured
+    reason: L1C per-channel control hole triggers BusFault in boot-core view
+  - address: 0x50013120
+    evidence: hardware_measured
+    reason: Triggers BusFault on read in boot-core view
+  - address: 0x500D0010
+    evidence: hardware_measured
+    reason: Hole immediately after 16-B DSP loader window 0x500D0000..0x0C
+  - address: 0x5FFEC000
+    evidence: hardware_measured
+    reason: Triggers BusFault and reset in boot-core view (not a readable SRAM window)
+  - address: 0x73080000
+    evidence: hardware_measured
+    reason: Open upper bound beyond 0x73078000 cp_seg1; triggers BusFault even with MPU_CTRL=0

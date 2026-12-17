@@ -1,0 +1,2846 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" schemaVersion="1.3" xs:noNamespaceSchemaLocation="CMSIS-SVD.xsd">
+  <vendor>Sparrow2-Research</vendor>
+  <vendorID>SPARROW2</vendorID>
+  <name>Sparrow2</name>
+  <series>S2</series>
+  <version>0.1</version>
+  <description>Sparrow2 (S2) 5-core wireless baseband SoC peripheral definitions (Baseline 01.00.1300 / 10.00.59.40)</description>
+  <addressUnitBits>8</addressUnitBits>
+  <width>32</width>
+  <size>32</size>
+  <access>read-write</access>
+  <resetValue>0x00000000</resetValue>
+  <resetMask>0xFFFFFFFF</resetMask>
+  <cpu>
+    <name>CM7</name>
+    <revision>r1p2</revision>
+    <endian>little</endian>
+    <mpuPresent>true</mpuPresent>
+    <fpuPresent>true</fpuPresent>
+    <nvicPrioBits>4</nvicPrioBits>
+    <vendorSystickConfig>false</vendorSystickConfig>
+  </cpu>
+  <peripherals>
+    <peripheral>
+      <name>SOC_INT_ROUTER</name>
+      <description>[static_verified] [SCP] SoC interrupt router (32 sources per 0x18 bank) and sleep/WDT gating</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40000000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>SCP_NSEC_IPCM</name>
+        <value>14</value>
+        <description>SCP NVIC IRQ 14 (SoC source 71)</description>
+      </interrupt>
+      <interrupt>
+        <name>SCP_PERI_WDT_AGG</name>
+        <value>16</value>
+        <description>SCP NVIC IRQ 16 (SoC sources 78..81)</description>
+      </interrupt>
+      <interrupt>
+        <name>SCP_GLB_RST_REQ</name>
+        <value>17</value>
+        <description>SCP NVIC IRQ 17 (SoC source 82)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>BANK0_SET</name>
+          <description>Interrupt bank 0 set/enable</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>BANK0_CLR</name>
+          <description>Interrupt bank 0 clear</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>BANK0_STAT</name>
+          <description>Interrupt bank 0 status</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>BANK0_MASK</name>
+          <description>Interrupt bank 0 mask/ack</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>BANK1_WAKE</name>
+          <description>Wakeup source bank base (0x18*(src&gt;&gt;5))</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock protected router registers</description>
+          <addressOffset>0x98</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>SLEEP_WDT_GATE</name>
+          <description>Sleep / WDT clock gating (cleared bit0 before WFI)</description>
+          <addressOffset>0x9C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>WAKE_CFG</name>
+          <description>Sleep wakeup configuration (0x0401)</description>
+          <addressOffset>0xA0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>PMCTRL</name>
+      <description>[static_verified] [SCP,LK] Power domain controller managing MODEM_SUBSYS (bit0) and CP_DSP (bit1)</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40001000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock PMCTRL</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RST_ASSERT</name>
+          <description>Assert domain reset (power-down write 1)</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RST_RELEASE</name>
+          <description>Release domain reset (power-up write 0)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>SW_ON</name>
+          <description>Power switch enable (CP_DSP)</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>SW_OFF</name>
+          <description>Power switch off command write-only endpoint (reads 0 on status read)</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CLK_ENABLE</name>
+          <description>Domain clock enable</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>CLK_DISABLE</name>
+          <description>Domain clock disable</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>ISO_ENABLE</name>
+          <description>Assert isolation</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>ISO_RELEASE</name>
+          <description>Release isolation</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RST_STATUS</name>
+          <description>Domain reset status (0 = released)</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x00000000</resetValue>
+        </register>
+        <register>
+          <name>SW_STATUS</name>
+          <description>Power switch status (CP_DSP)</description>
+          <addressOffset>0x2C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CLK_STATUS</name>
+          <description>Domain clock status</description>
+          <addressOffset>0x30</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>ISO_STATUS</name>
+          <description>Isolation status (3 = both MODEM_SUBSYS and CP_DSP released)</description>
+          <addressOffset>0x34</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x00000003</resetValue>
+        </register>
+        <register>
+          <name>AUX_MODEM_CTRL</name>
+          <description>MODEM_SUBSYS auxiliary handshake control</description>
+          <addressOffset>0x38</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>AUX_MODEM_STAT</name>
+          <description>MODEM_SUBSYS auxiliary handshake status</description>
+          <addressOffset>0x3C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>AUX_DSP_CTRL</name>
+          <description>CP_DSP auxiliary handshake control</description>
+          <addressOffset>0x40</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>AUX_DSP_STAT</name>
+          <description>CP_DSP auxiliary handshake status</description>
+          <addressOffset>0x44</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>MEM_CTL_64</name>
+          <description>Sub-core memory low-power control 0</description>
+          <addressOffset>0x64</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>MEM_CTL_7C</name>
+          <description>Sub-core memory low-power control 3</description>
+          <addressOffset>0x7C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>M7_WFI_TIMEOUT</name>
+          <description>M7 WFI timeout diagnostic status</description>
+          <addressOffset>0x90</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>M7_WFI_STAT</name>
+          <description>M7 WFI state (non-zero indicates WFI reached)</description>
+          <addressOffset>0xA0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>LP_EXIT</name>
+          <description>Sleep resume exit write 0</description>
+          <addressOffset>0xDC</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SCP_M0_WDT</name>
+      <description>[static_verified] [SCP] DesignWare WDT for SCP Cortex-M0 (NV-IRQ 30 / SoC 128)</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40002000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>SCP_M0_WDT</name>
+        <value>30</value>
+        <description>SCP NVIC IRQ 30</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>WDT_CR</name>
+          <description>WDT control register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>WDT_TORR</name>
+          <description>Timeout range register</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>WDT_CRR</name>
+          <description>Counter restart register (write 0x76 to kick)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>WDT_EOI</name>
+          <description>Interrupt clear on read</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SCP_M0_TIMER</name>
+      <description>[hardware_measured] [SCP] SCP M0 timer (NVIC IRQ 28 / SoC 130; measured static 0x8000 in boot-core view)</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40003000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>SCP_M0_TIMER</name>
+        <value>28</value>
+        <description>SCP NVIC IRQ 28</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>LOAD_COUNT</name>
+          <description>Timer load count</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00008000</resetValue>
+        </register>
+        <register>
+          <name>CTRL</name>
+          <description>Timer control (write 2/3)</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>STAT</name>
+          <description>Timer status</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CRG</name>
+      <description>[hardware_measured] [SCP,LK,AP,CP,L1C] Clock and Reset Generator. WARNING base +0x00 triggers BusFault on read in boot-core view.</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40004000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock CRG</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>SYS_MODE</name>
+          <description>System mode bits[7:4]</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SCIMCTRL</name>
+          <description>Sleep/clear imstat control</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>PLL1_CTRL</name>
+          <description>PLL</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x80242030</resetValue>
+        </register>
+        <register>
+          <name>PLL2_DSP_CTRL</name>
+          <description>DSP PLL control (bit24 enable, bit31 lock)</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x8524203F</resetValue>
+        </register>
+        <register>
+          <name>PLL3_L1C_CTRL</name>
+          <description>L1C/PHY PLL control (bit24 enable, bit31 lock 0-&gt;1 post bringup)</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x810128A0</resetValue>
+        </register>
+        <register>
+          <name>USB_CLK_REQ0</name>
+          <description>USB CRG handshake 0 (0x00F00078)</description>
+          <addressOffset>0x48</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>USB_CLK_STAT0</name>
+          <description>USB CRG handshake status 0</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>SCP_REL_0</name>
+          <description>SCP release control 0 (write 2)</description>
+          <addressOffset>0x6C</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>SCP_REL_1</name>
+          <description>SCP release control 1 (write 2)</description>
+          <addressOffset>0x70</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>CLK_MUX_SEL</name>
+          <description>L1C/DSP clock divider/mux selection (0x106A pre -&gt; 0x00AA post)</description>
+          <addressOffset>0xFC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x000000AA</resetValue>
+        </register>
+        <register>
+          <name>AP_DIV_100</name>
+          <description>AP divider config ([9:7]=4 -&gt; 1248 MHz source)</description>
+          <addressOffset>0x100</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00009249</resetValue>
+        </register>
+        <register>
+          <name>SCP_SLEEP_DIV</name>
+          <description>SCP sleep/AP UART1/4 divider (1248/6/2=104 MHz)</description>
+          <addressOffset>0x10C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000152</resetValue>
+        </register>
+        <register>
+          <name>CORE_DIV_4114</name>
+          <description>Four-nibble core clock selector ([3:0]=AP,[7:4]=CP,[11:8]=L1C,[15:12]=DSP)</description>
+          <addressOffset>0x114</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>L1C_DIV_4118</name>
+          <description>L1C divider word (0x0200 pre -&gt; 0x0000 post)</description>
+          <addressOffset>0x118</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000000</resetValue>
+        </register>
+        <register>
+          <name>GLB_SW_RST</name>
+          <description>Global software reset trigger (write 0x31353133 after unlocking +0x08)</description>
+          <addressOffset>0x138</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RST_REQ_N_MASK</name>
+          <description>Delayed reset mask</description>
+          <addressOffset>0x13C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RST_REQ_DLY_EN</name>
+          <description>Delayed reset enable (set 0x3D)</description>
+          <addressOffset>0x140</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RST_REASON</name>
+          <description>Reset cause word (&amp; 0x7F; 0x00=cold_boot, 0x01=button/pin, bit1=sw, bit2=m0_wdt, [6:3]=peri_wdt0..3)</description>
+          <addressOffset>0x150</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <fields>
+            <field>
+              <name>BUTTON</name>
+              <description>glb_rst_by_button</description>
+              <bitOffset>0</bitOffset>
+              <bitWidth>1</bitWidth>
+            </field>
+            <field>
+              <name>GLB_SW</name>
+              <description>glb_rst_by_glb_sw</description>
+              <bitOffset>1</bitOffset>
+              <bitWidth>1</bitWidth>
+            </field>
+            <field>
+              <name>M0_WDT</name>
+              <description>glb_rst_by_m0_wdt</description>
+              <bitOffset>2</bitOffset>
+              <bitWidth>1</bitWidth>
+            </field>
+            <field>
+              <name>PERI_WDT</name>
+              <description>glb_rst_by_peri_wdt0..3</description>
+              <bitOffset>3</bitOffset>
+              <bitWidth>4</bitWidth>
+            </field>
+          </fields>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>PINMUX</name>
+      <description>[hardware_measured] [LK,L1C] Pad/Pinmux controller (4 B/pin; +0x4C + 4*(32*bank+pin))</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40005000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>PAD_00</name>
+          <description>Pinmux word 0</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x8D5E0000</resetValue>
+        </register>
+        <register>
+          <name>PAD_GPIO0_PIN0</name>
+          <description>Bank 0 pin 0 pad mux base</description>
+          <addressOffset>0x4C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000067</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>I2C2</name>
+      <description>[hardware_measured] [LK] DesignWare APB I2C2 (208 MHz; Campaign-03 112/112 NACK 0x08..0x77 in boot-core view)</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40006000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>IC_CON</name>
+          <description>I2C Control register (initialized by LK 208 MHz path)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000CF5</resetValue>
+        </register>
+        <register>
+          <name>IC_TAR</name>
+          <description>Target address register</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00001055</resetValue>
+        </register>
+        <register>
+          <name>IC_DATA_CMD</name>
+          <description>Rx/Tx data buffer and command</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>IC_RAW_INTR_STAT</name>
+          <description>Raw interrupt status</description>
+          <addressOffset>0x34</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>IC_ENABLE</name>
+          <description>I2C enable</description>
+          <addressOffset>0x6C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>IC_STATUS</name>
+          <description>I2C status</description>
+          <addressOffset>0x70</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>IC_TX_ABRT_SOURCE</name>
+          <description>Tx abort source (0x1 = 7-bit address NACK)</description>
+          <addressOffset>0x80</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SCP_UART1</name>
+      <description>[static_verified] [SCP] DWAPB UART1 (208 MHz, 921600 8N1, vendor fractional DLF +0xC0)</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40008000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>SCP_UART1</name>
+        <value>27</value>
+        <description>SCP NVIC IRQ 27 (SoC source 138)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>RBR_THR_DLL</name>
+          <description>RX/TX FIFO or DLL</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>IER_DLH</name>
+          <description>Interrupt enable or DLH</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>IIR_FCR</name>
+          <description>Interrupt ID / FIFO control</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LCR</name>
+          <description>Line control</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LSR</name>
+          <description>Line status</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>DLF</name>
+          <description>Vendor fractional divisor latch</description>
+          <addressOffset>0xC0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>AP_EARLY_SYSCTL</name>
+      <description>[static_verified] [AP] AP early protected control block</description>
+      <groupName>AON</groupName>
+      <baseAddress>0x40009000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CTL_30</name>
+          <description>Protected bitfield cleared during AP init</description>
+          <addressOffset>0x30</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>UART0</name>
+      <description>[static_verified] [LK,AP] DWAPB UART0 (52 MHz, AP IRQ 35)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48020000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_UART0</name>
+        <value>35</value>
+        <description>AP NVIC IRQ 35</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>RBR_THR_DLL</name>
+          <description>RX/TX FIFO or DLL</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LCR</name>
+          <description>Line control</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LSR</name>
+          <description>Line status</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>DLF</name>
+          <description>Vendor fractional divisor latch</description>
+          <addressOffset>0xC0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>UART1</name>
+      <description>[static_verified] [LK,AP] DWAPB UART1 (AP IRQ 36)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48021000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_UART1</name>
+        <value>36</value>
+        <description>AP NVIC IRQ 36</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>RBR_THR_DLL</name>
+          <description>RX/TX FIFO or DLL</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LSR</name>
+          <description>Line status</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>UART4</name>
+      <description>[static_verified] [AP] DWAPB UART4 (AP IRQ 39)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48024000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_UART4</name>
+        <value>39</value>
+        <description>AP NVIC IRQ 39</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>RBR_THR_DLL</name>
+          <description>RX/TX FIFO or DLL</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>LSR</name>
+          <description>Line status</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>GPIO0</name>
+      <description>[hardware_measured] [LK,AP,L1C] DesignWare APB GPIO Bank 0 (32 pins, global 0..31; AP IRQ 63)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48028000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_GPIO0</name>
+        <value>63</value>
+        <description>AP NVIC IRQ 63</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>SWPORTA_DR</name>
+          <description>Port A data output register (LK dummy_pmic uses pins 6/7; L1C clears pins 1/10/11)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SWPORTA_DDR</name>
+          <description>Port A data direction (1=output)</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000C02</resetValue>
+        </register>
+        <register>
+          <name>INTEN</name>
+          <description>Interrupt enable</description>
+          <addressOffset>0x30</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>INTSTATUS</name>
+          <description>Interrupt status</description>
+          <addressOffset>0x40</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>EOI</name>
+          <description>Interrupt clear</description>
+          <addressOffset>0x4C</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>EXT_PORTA</name>
+          <description>External port A pin level readback</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xF800031D</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>GPIO1</name>
+      <description>[hardware_measured] [LK,AP] DesignWare APB GPIO Bank 1 (32 pins, global 32..63; AP IRQ 65)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48029000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_GPIO1</name>
+        <value>65</value>
+        <description>AP NVIC IRQ 65</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>SWPORTA_DR</name>
+          <description>Port A data output register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SWPORTA_DDR</name>
+          <description>Port A direction register</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>EXT_PORTA</name>
+          <description>External pin state</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x00000001</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>GPIO2</name>
+      <description>[hardware_measured] [LK,AP] DesignWare APB GPIO Bank 2 (26 pins, global 64..89; AP IRQ 67)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x4802A000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_GPIO2</name>
+        <value>67</value>
+        <description>AP NVIC IRQ 67</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>SWPORTA_DR</name>
+          <description>Port A data output register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>EXT_PORTA</name>
+          <description>External pin state</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>I2C0</name>
+      <description>[hardware_measured] [LK] DWAPB I2C0 (uninitialized IC_CON=0x7D in boot-core view)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48036000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>IC_CON</name>
+          <description>Control register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x0000007D</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>I2C1</name>
+      <description>[hardware_measured] [LK] DWAPB I2C1 (uninitialized IC_CON=0x7D in boot-core view)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48037000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>IC_CON</name>
+          <description>Control register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x0000007D</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>TC_TIMER</name>
+      <description>[hardware_measured] [AP] AP dual-channel TC Timer (AP IRQ 40/41; static 0 in boot-core view)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x4803C000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_TC0</name>
+        <value>40</value>
+        <description>AP NVIC IRQ 40</description>
+      </interrupt>
+      <interrupt>
+        <name>AP_TC1</name>
+        <value>41</value>
+        <description>AP NVIC IRQ 41</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>CH0_CTRL</name>
+          <description>Channel 0 control</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH0_VAL</name>
+          <description>Channel 0 count/status</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>AP_BOOT_HANDOFF</name>
+      <description>[static_verified] [LK] AP boot handoff control block</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48040000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>HANDOFF_GO</name>
+          <description>Write 1 to release/commit AP chain handoff</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>EFUSE</name>
+      <description>[static_verified] [LK] eFuse read controller</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48043000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>CTRL</name>
+          <description>Read trigger/control</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>DATA</name>
+          <description>Read data word</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>AADC</name>
+      <description>[static_verified] [LK,AP] 17-channel 10-bit Auxiliary ADC (AP descriptor IRQ 58, polled in init)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48046000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_AADC</name>
+        <value>58</value>
+        <description>AP NVIC IRQ 58</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>CH0_11_SEL</name>
+          <description>Select channels 0..11</description>
+          <addressOffset>0x44</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH_DATA_BASE</name>
+          <description>16-bit sample data array base (+0x58 + 2*ch for 0..11)</description>
+          <addressOffset>0x58</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CH12_16_SEL</name>
+          <description>Select channels 12..16</description>
+          <addressOffset>0x84</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>AP_WDT</name>
+      <description>[static_verified] [AP] AP DesignWare WDT</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48050000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>WDT_CR</name>
+          <description>Control register (bit0 enable)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>WDT_CRR</name>
+          <description>Feed register (0x76)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>WDT_EOI</name>
+          <description>Interrupt clear on read</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>L1C_WDT</name>
+      <description>[hardware_measured] [L1C] L1C DesignWare WDT (16-entry threshold LUT in L1C)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48052000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>WDT_CR</name>
+          <description>Control register</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>WDT_TORR</name>
+          <description>Timeout range (0x08 pre -&gt; 0x00 post)</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000000</resetValue>
+        </register>
+        <register>
+          <name>WDT_CRR</name>
+          <description>Feed register (0x76)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>WDT_EOI</name>
+          <description>Interrupt clear on read</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>WDT_COMP_PARAM_1</name>
+          <description>DW-WDT component parameters</description>
+          <addressOffset>0xF4</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x10080282</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>L1C_PLL3_CAL</name>
+      <description>[hardware_measured] [L1C,LK] L1C init / baseband calibration block paired with CRG 0x40004028</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48058000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>TRIGGER</name>
+          <description>Calibration start/enable</description>
+          <addressOffset>0x100</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000001</resetValue>
+        </register>
+        <register>
+          <name>PARAM_104</name>
+          <description>Calibration config word</description>
+          <addressOffset>0x104</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000001</resetValue>
+        </register>
+        <register>
+          <name>PARAM_120</name>
+          <description>Measured calibration ratio word from 226-entry LUT</description>
+          <addressOffset>0x120</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000025</resetValue>
+        </register>
+        <register>
+          <name>STATUS</name>
+          <description>Status word (bit0 polled before CRG PLL3 lock)</description>
+          <addressOffset>0x180</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x00000011</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>AP_DMA</name>
+      <description>[static_verified] [AP] 16-channel general-purpose DMA controller (0x48110100 + 0x100*ch, AP IRQ 70..85)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48110000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x2000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_DMA_CH0</name>
+        <value>70</value>
+        <description>AP NVIC IRQ 70..85 (70 + ch)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>GLB_CFG</name>
+          <description>Global DMA config</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH_EN</name>
+          <description>Channel enable mask</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>GLB_RST</name>
+          <description>Global reset control (write 1/0, poll bit0)</description>
+          <addressOffset>0x58</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>IPCM</name>
+      <description>[static_verified] [AP,CP,L1C,SCP] Shared hardware IPC mailbox controller (0x40 B/slot, Pending at +0x800 + 8*id; AP IRQ 89..91, CP 107..108, L1C 111..112)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x48112000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_IPCM_EP2</name>
+        <value>89</value>
+        <description>AP NVIC IRQ 89</description>
+      </interrupt>
+      <interrupt>
+        <name>AP_IPCM_EP3</name>
+        <value>90</value>
+        <description>AP NVIC IRQ 90</description>
+      </interrupt>
+      <interrupt>
+        <name>AP_IPCM_EP4</name>
+        <value>91</value>
+        <description>AP NVIC IRQ 91</description>
+      </interrupt>
+      <interrupt>
+        <name>CP_IPCM_EP6</name>
+        <value>107</value>
+        <description>CP NVIC IRQ 107 (0x6B)</description>
+      </interrupt>
+      <interrupt>
+        <name>CP_IPCM_EP7</name>
+        <value>108</value>
+        <description>CP NVIC IRQ 108 (0x6C)</description>
+      </interrupt>
+      <interrupt>
+        <name>L1C_IPCM_EP10</name>
+        <value>111</value>
+        <description>L1C NVIC IRQ 111 (0x6F)</description>
+      </interrupt>
+      <interrupt>
+        <name>L1C_IPCM_EP11</name>
+        <value>112</value>
+        <description>L1C NVIC IRQ 112 (0x70)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>SLOT0_SRC</name>
+          <description>Slot source mask (1 &lt;&lt; local_id)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SLOT0_DST</name>
+          <description>Slot destination mask (1 &lt;&lt; remote_id)</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SLOT0_IRQM</name>
+          <description>Interrupt routing mask</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SLOT0_SEND</name>
+          <description>Doorbell register (0 -&gt; payload -&gt; 1 trigger; 2 ack)</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SLOT0_DATA0</name>
+          <description>Payload word 0 (destination IPCM endpoint)</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>SLOT0_DATA1</name>
+          <description>Payload word 1 (logical channel ID)</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>PENDING_ID0</name>
+          <description>Pending interrupt status window base (+8 * id)</description>
+          <addressOffset>0x800</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>USB0_DWC3</name>
+      <description>[static_verified] [LK,AP] DesignWare USB3 DRD controller 0 (AP Device IRQ 8)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x49000000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x100000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_USB0_DEV</name>
+        <value>8</value>
+        <description>AP NVIC IRQ 8</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>GSNPSID</name>
+          <description>Synopsys DWC3 core ID (0x5533xxxx)</description>
+          <addressOffset>0xC120</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>USB1_DWC3</name>
+      <description>[static_verified] [AP] DesignWare USB3 DRD controller 1 (AP Device IRQ 9)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x49100000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x100000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_USB1_DEV</name>
+        <value>9</value>
+        <description>AP NVIC IRQ 9</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>GSNPSID</name>
+          <description>Synopsys DWC3 core ID</description>
+          <addressOffset>0xC120</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>USB0_WRAPPER</name>
+      <description>[static_verified] [LK,AP] USB0 Wrapper / PHY control</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x49310000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>PHY_CTL_24</name>
+          <description>Wrapper control bit31</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>USB1_WRAPPER</name>
+      <description>[static_verified] [LK,AP] USB1 Wrapper / PHY control</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x49311000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>PHY_CTL_24</name>
+          <description>Wrapper control bit31</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CRYPT</name>
+      <description>[static_verified] [LK,AP] Hardware crypto engine (AP IRQ 10)</description>
+      <groupName>PERIPH</groupName>
+      <baseAddress>0x49318000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x2000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>AP_CRYPT</name>
+        <value>10</value>
+        <description>AP NVIC IRQ 10</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>CTRL_1044</name>
+          <description>Crypto status/control</description>
+          <addressOffset>0x1044</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>ACK_104C</name>
+          <description>Crypto interrupt/completion ack</description>
+          <addressOffset>0x104C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CORE_CTL</name>
+      <description>[hardware_measured] [LK,AP,L1C] Sub-core gating/control matrix. WARNING holes (+0x0C, +0xE4, +0xF0, +0xF4, +0x120) fault on boot-core read.</description>
+      <groupName>MODEM_DSP</groupName>
+      <baseAddress>0x50013000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>MAGIC_HEAD</name>
+          <description>Block head marker 0xBA750000</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xBA750000</resetValue>
+        </register>
+        <register>
+          <name>STATUS_04</name>
+          <description>Readable control word</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000000FF</resetValue>
+        </register>
+        <register>
+          <name>LOCK_UNLOCK</name>
+          <description>Write 0x00736867 (&quot;ghs\0&quot;) to unlock</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00736867</resetValue>
+        </register>
+        <register>
+          <name>DSP_CFG_18</name>
+          <description>L1C writes 0x40 before DSP launch</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>DSP_CFG_1C</name>
+          <description>L1C writes 0x40 before DSP launch</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>AP_GATE_48</name>
+          <description>AP sub-core gate control 0</description>
+          <addressOffset>0x48</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>DSP_REL_90</name>
+          <description>L1C writes 3 during DSP launch</description>
+          <addressOffset>0x90</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>DSP_REL_94</name>
+          <description>L1C writes 3 during DSP launch</description>
+          <addressOffset>0x94</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>L1C_REL_138</name>
+          <description>L1C core release/gating bitmask</description>
+          <addressOffset>0x138</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>L1C_REL_13C</name>
+          <description>L1C core release/gating bitmask 2</description>
+          <addressOffset>0x13C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>L1C_STAT_140</name>
+          <description>L1C status readback</description>
+          <addressOffset>0x140</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xFFFFFFFF</resetValue>
+        </register>
+        <register>
+          <name>CP_REL_150</name>
+          <description>CP core release/gating bitmask</description>
+          <addressOffset>0x150</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CP_REL_154</name>
+          <description>CP core release/gating bitmask 2</description>
+          <addressOffset>0x154</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CP_STAT_158</name>
+          <description>CP status readback</description>
+          <addressOffset>0x158</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xFFFFFFFF</resetValue>
+        </register>
+        <register>
+          <name>MAGIC_TAIL</name>
+          <description>Block tail marker 0xFFFFBA75</description>
+          <addressOffset>0x19C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xFFFFBA75</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>DUMP_CTL</name>
+      <description>[hardware_measured] [L1C] Dual-channel RX/Baseband DUMP and SYNC_DUMP controller (Ch0 0x55AA ring; Ch1 DDR baseband buffer)</description>
+      <groupName>MODEM_DSP</groupName>
+      <baseAddress>0x50020000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>CH1_SRC_MASK_L</name>
+          <description>Ch1 source enable mask [31:0]</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH1_SRC_MASK_H</name>
+          <description>Ch1 source enable mask high</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH0_RING_LEN</name>
+          <description>Ch0 telemetry ring length</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00001000</resetValue>
+        </register>
+        <register>
+          <name>CH0_RING_BASE</name>
+          <description>Ch0 telemetry ring physical address</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x733C8610</resetValue>
+        </register>
+        <register>
+          <name>CH0_FRAME_MAGIC</name>
+          <description>Ch0 telemetry packet header magic (0x55AA)</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x000055AA</resetValue>
+        </register>
+        <register>
+          <name>CH1_MODE_CTL</name>
+          <description>Ch1 mode/config control (bit1 is RO-0)</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00130101</resetValue>
+        </register>
+        <register>
+          <name>CH1_BUF_LEN</name>
+          <description>Ch1 DDR capture buffer size</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x001E8000</resetValue>
+        </register>
+        <register>
+          <name>CH1_BUF_BASE</name>
+          <description>Ch1 DDR capture buffer base</description>
+          <addressOffset>0x2C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x731D8000</resetValue>
+        </register>
+        <register>
+          <name>CH1_TRIG</name>
+          <description>Ch1 trigger pulse</description>
+          <addressOffset>0x30</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH1_STOP_DIS</name>
+          <description>Ch1 dump disable (write 1)</description>
+          <addressOffset>0x3C</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>CH0_WR_PTR</name>
+          <description>Ch0 current write pointer (measured 0x733C92B0 after TP B0 trigger)</description>
+          <addressOffset>0x54</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CH0_STAT</name>
+          <description>Ch0 status bits[2:0] (measured 4 after wrap)</description>
+          <addressOffset>0x58</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CH1_WR_PTR</name>
+          <description>Ch1 current write pointer</description>
+          <addressOffset>0x5C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CH1_STAT</name>
+          <description>Ch1 status / wrap indicator (bit2)</description>
+          <addressOffset>0x60</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>GICD</name>
+      <description>[hardware_measured] [DSP] ARM CoreLink GIC-400 Distributor (DSP interrupt controller; verified by GICD_IIDR=0x0200143B and GICD_TYPER=0x0000FC08)</description>
+      <groupName>MODEM_DSP</groupName>
+      <baseAddress>0x50081000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>GICD_CTLR</name>
+          <description>Distributor control (EnableGrp1=1)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000002</resetValue>
+        </register>
+        <register>
+          <name>GICD_TYPER</name>
+          <description>Controller type (ITLinesNumber=8 -&gt; 288 IRQs, CPUNumber=1, LSPI=31)</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x0000FC08</resetValue>
+          <fields>
+            <field>
+              <name>IT_LINES_NUMBER</name>
+              <description>Max IRQ count = 32*(N+1) = 288</description>
+              <bitOffset>0</bitOffset>
+              <bitWidth>5</bitWidth>
+            </field>
+            <field>
+              <name>CPU_NUMBER</name>
+              <description>Number of CPU interfaces minus 1 (=1)</description>
+              <bitOffset>5</bitOffset>
+              <bitWidth>3</bitWidth>
+            </field>
+            <field>
+              <name>LSPI</name>
+              <description>Lockable SPI count (=31)</description>
+              <bitOffset>11</bitOffset>
+              <bitWidth>5</bitWidth>
+            </field>
+          </fields>
+        </register>
+        <register>
+          <name>GICD_IIDR</name>
+          <description>Implementer ID (Implementer=0x43B ARM Ltd, ProductID=0x02 GIC-400)</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x0200143B</resetValue>
+          <fields>
+            <field>
+              <name>IMPLEMENTER</name>
+              <description>JEP106 code 0x43B = ARM Ltd</description>
+              <bitOffset>0</bitOffset>
+              <bitWidth>12</bitWidth>
+            </field>
+            <field>
+              <name>REVISION</name>
+              <description>Revision = 1</description>
+              <bitOffset>12</bitOffset>
+              <bitWidth>4</bitWidth>
+            </field>
+            <field>
+              <name>VARIANT</name>
+              <description>Variant = 0</description>
+              <bitOffset>16</bitOffset>
+              <bitWidth>4</bitWidth>
+            </field>
+            <field>
+              <name>PRODUCT_ID</name>
+              <description>ProductID = 0x02 (GIC-400)</description>
+              <bitOffset>24</bitOffset>
+              <bitWidth>8</bitWidth>
+            </field>
+          </fields>
+        </register>
+        <register>
+          <name>GICD_ISENABLER1</name>
+          <description>Set-enable bits for SPI 32..63 (accessed at DSP PA+0x0626E)</description>
+          <addressOffset>0x104</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>GICD_ICENABLER1</name>
+          <description>Clear-enable bits for SPI 32..63 (DSP PA+0x062AE writes 0xFFFFFFFF)</description>
+          <addressOffset>0x184</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>GICC</name>
+      <description>[hardware_measured] [DSP] ARM CoreLink GIC-400 CPU Interface (DSP side; accessed by PA+0x0632E/0682C)</description>
+      <groupName>MODEM_DSP</groupName>
+      <baseAddress>0x50082000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>GICC_CTLR</name>
+          <description>CPU interface control (EnableGrp1 | AckCtl)</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000006</resetValue>
+        </register>
+        <register>
+          <name>GICC_PMR</name>
+          <description>Interrupt priority mask register</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x000000F8</resetValue>
+        </register>
+        <register>
+          <name>GICC_BPR</name>
+          <description>Binary point register</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000002</resetValue>
+        </register>
+        <register>
+          <name>GICC_IAR</name>
+          <description>Interrupt acknowledge register (0x3FF spurious when idle)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000003FF</resetValue>
+        </register>
+        <register>
+          <name>GICC_EOIR</name>
+          <description>End of interrupt register (written at DSP PA+0x0682C)</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>GICC_RPR</name>
+          <description>Running priority register</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000000FF</resetValue>
+        </register>
+        <register>
+          <name>GICC_HPPIR</name>
+          <description>Highest priority pending interrupt register</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000003FF</resetValue>
+        </register>
+        <register>
+          <name>GICC_ABPR</name>
+          <description>Aliased binary point register</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000003</resetValue>
+        </register>
+        <register>
+          <name>GICC_AIAR</name>
+          <description>Aliased interrupt acknowledge register</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000003FF</resetValue>
+        </register>
+        <register>
+          <name>GICC_AHPPIR</name>
+          <description>Aliased highest priority pending interrupt register</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x000003FF</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>DSP_LOADER</name>
+      <description>[hardware_measured] [L1C] DSP loader/boot control block (16-B wide only; +0x10 triggers BusFault)</description>
+      <groupName>MODEM_DSP</groupName>
+      <baseAddress>0x500D0000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x10</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>ID_00</name>
+          <description>DSP loader ID/status word</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x4D370000</resetValue>
+        </register>
+        <register>
+          <name>ENTRY_ADDR</name>
+          <description>DSP execution stub load address (0x73340000)</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x73340000</resetValue>
+        </register>
+        <register>
+          <name>RESET_PULSE</name>
+          <description>Toggled 1 -&gt; 0 during launch</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000000</resetValue>
+        </register>
+        <register>
+          <name>LAUNCH_CTL</name>
+          <description>Launch control (written 0x20 after reset release)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000020</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>TP_CTRL_0</name>
+      <description>[hardware_measured] [L1C] Timing Processor global and B[0..15] slot control blocks (B[i] = 0x52000800 + 0x800*i)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52000000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x8000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>B0_TRIG</name>
+          <description>TP slot B0 enable/self-clearing trigger (write 1)</description>
+          <addressOffset>0x810</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>B0_CFG</name>
+          <description>TP slot B0 configuration (cfg | 0x10)</description>
+          <addressOffset>0x814</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000010</resetValue>
+        </register>
+        <register>
+          <name>B0_CMP</name>
+          <description>TP slot B0 compare tick threshold</description>
+          <addressOffset>0x818</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0xFFFFFFFF</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SPI0</name>
+      <description>[hardware_measured] [L1C] Direct RF SPI controller port 0 (AJU2449</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52008800</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x800</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>MODE_CFG</name>
+          <description>Mode config (0x780 write / 0x00C00781 8-bit read)</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TX_WORD</name>
+          <description>Transmit (reg &lt;&lt; 8 | val) word</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RX_WORD</name>
+          <description>Readback word ([7:0] register data)</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>TRIG</name>
+          <description>Transaction trigger (((0x52100000 + 0x1000*p) &gt;&gt; 8) &lt;&lt; 1 | 1)</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>STAT</name>
+          <description>Completion flags (bit1 write done, bit2 read done)</description>
+          <addressOffset>0x44</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>ACK</name>
+          <description>Completion ack (write 2/4)</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SPI1</name>
+      <description>[hardware_measured] [L1C] Direct RF SPI controller port 1 (AJU2449</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52009000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x800</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>MODE_CFG</name>
+          <description>Mode config (0x780 write / 0x00C00781 read)</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TX_WORD</name>
+          <description>Transmit word</description>
+          <addressOffset>0x14</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RX_WORD</name>
+          <description>Readback word</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>TRIG</name>
+          <description>Transaction trigger</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>STAT</name>
+          <description>Completion flags</description>
+          <addressOffset>0x44</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>ACK</name>
+          <description>Completion ack</description>
+          <addressOffset>0x50</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>RFFE0</name>
+      <description>[hardware_measured] [L1C] Direct RFFE master port 0 (ports 0..3 step 0x800)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x5200A800</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x800</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>BLK_ID</name>
+          <description>Block ID</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xC4680000</resetValue>
+        </register>
+        <register>
+          <name>CTRL_10</name>
+          <description>Master config word</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TRIG_STAT</name>
+          <description>Transaction trigger and completion poll (=3 done)</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RX_DATA</name>
+          <description>RFFE read data (0xFF on no slave response)</description>
+          <addressOffset>0x100</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>ERR_STAT</name>
+          <description>RFFE error flag (bit0=1 on no response)</description>
+          <addressOffset>0x104</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>L1C_INTC_RFC</name>
+      <description>[static_verified] [L1C] L1C subsystem IRQ bitmap, RFC normal/err status and headband/pin bitmap (also RFFE port 3 base)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x5200C000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_RFC_CORE2</name>
+        <value>190</value>
+        <description>RFC core2 normal IRQ (0xBE)</description>
+      </interrupt>
+      <interrupt>
+        <name>L1C_RFC_CORE2_ERR</name>
+        <value>194</value>
+        <description>RFC core2 error IRQ (0xC2)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>PIN_BITMAP_0</name>
+          <description>Bitmask bank 0 (addr = 0x5200C000 + 0x810 + 4*(n&gt;&gt;3))</description>
+          <addressOffset>0x810</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>PIN_BITMAP_1</name>
+          <description>Bitmask bank 1 (n=8..15)</description>
+          <addressOffset>0x814</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>HB_PINS_BITMAP</name>
+          <description>Bitmask bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)</description>
+          <addressOffset>0x818</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>ERR_STAT_0</name>
+          <description>Subsystem error status 0</description>
+          <addressOffset>0x878</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>ERR_CLR_0</name>
+          <description>Subsystem error clear 0</description>
+          <addressOffset>0x8A8</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RFC_ACK_1</name>
+          <description>RFC interrupt ack (write 0x01FFFFFF)</description>
+          <addressOffset>0xC30</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>TP_CTRL_CC50</name>
+          <description>TP window control word 0</description>
+          <addressOffset>0xC50</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000009</resetValue>
+        </register>
+        <register>
+          <name>TP_CTRL_CC64</name>
+          <description>TP timing/routing word</description>
+          <addressOffset>0xC64</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x1014AAAA</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>RXDFE_TOP</name>
+      <description>[hardware_measured] [L1C] RXDFE top-level status/interrupt controller (L1C IRQ 0xC5 = 197)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52040000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_RXDFE</name>
+        <value>197</value>
+        <description>L1C rxdfe_int (0xC5)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>BLK_ID</name>
+          <description>Block ID</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xC4680000</resetValue>
+        </register>
+        <register>
+          <name>MASK_24</name>
+          <description>Interrupt enable/mask</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>INT_CLR_28</name>
+          <description>Interrupt clear</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>INT_STAT_34</name>
+          <description>Interrupt status</description>
+          <addressOffset>0x34</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>BUF_5C</name>
+          <description>Shared capture ring pointer</description>
+          <addressOffset>0x5C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x733C9610</resetValue>
+        </register>
+        <register>
+          <name>BUF_60</name>
+          <description>Capture entry count/config</description>
+          <addressOffset>0x60</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000010</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>RXDFE0</name>
+      <description>[hardware_measured] [L1C] RXDFE channel 0 (channels 1..3 at 0x52042000..44000)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52041000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>LIVE_CNT_18</name>
+          <description>Live baseband/sample counter A</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>LIVE_CNT_1C</name>
+          <description>Live baseband/sample counter B</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>PWR_CTL_38</name>
+          <description>Channel enable/power control</description>
+          <addressOffset>0x38</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RING_EN_A0</name>
+          <description>Descriptor ring enable</description>
+          <addressOffset>0xA0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000001</resetValue>
+        </register>
+        <register>
+          <name>D_RING_BASE</name>
+          <description>Submit ring D base pointer (32 x 0xA0 B)</description>
+          <addressOffset>0xA4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x71211480</resetValue>
+        </register>
+        <register>
+          <name>D_RING_DEPTH</name>
+          <description>Submit ring D depth</description>
+          <addressOffset>0xA8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000020</resetValue>
+        </register>
+        <register>
+          <name>E_RING_BASE</name>
+          <description>Result ring E base pointer (16 x 0x90 B)</description>
+          <addressOffset>0xAC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x71216480</resetValue>
+        </register>
+        <register>
+          <name>E_RING_DEPTH</name>
+          <description>Result ring E depth</description>
+          <addressOffset>0xB0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000010</resetValue>
+        </register>
+        <register>
+          <name>SUBMIT_DOORBELL</name>
+          <description>16-bit RW doorbell/submit counter (0xFFFFFFFF reads back 0x0000FFFF)</description>
+          <addressOffset>0xB4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>HW_CONSUMED_TICKS</name>
+          <description>Hardware queue/consumed counter (saturates at 4 in boot-core submit test)</description>
+          <addressOffset>0xB8</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>HW_DONE_CNT</name>
+          <description>Hardware completion counter (requires active L1C/DSP runtime)</description>
+          <addressOffset>0xBC</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>RXDFE_CFG_52045000</name>
+      <description>[hardware_measured] [L1C] RXDFE auxiliary engine (23/23 registers verified in Probe-10)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52045000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>BLK_ID</name>
+          <description>Block ID</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xC4680000</resetValue>
+        </register>
+        <register>
+          <name>PARAM_18</name>
+          <description>Period/threshold parameter</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00002710</resetValue>
+        </register>
+        <register>
+          <name>PARAM_40</name>
+          <description>Paired gain/scaling word</description>
+          <addressOffset>0x40</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x24002400</resetValue>
+        </register>
+        <register>
+          <name>BUF_4C</name>
+          <description>Output/shared ring base</description>
+          <addressOffset>0x4C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x733C9600</resetValue>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>TXDFE_TOP</name>
+      <description>[static_verified] [L1C] TXDFE instance 0 top controller (L1C IRQ 0xB5 = 181)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52080000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_TXDFE0</name>
+        <value>181</value>
+        <description>L1C txdfe_int0 (0xB5)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>INT_STAT_1C</name>
+          <description>Interrupt status</description>
+          <addressOffset>0x1C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>INT_CLR_28</name>
+          <description>Interrupt clear</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>TXDFE_PORT0</name>
+      <description>[hardware_measured] [L1C] TXDFE port 0 (ports 0..3 stride 0x3000; MAC4 writes to +0x1100/+0x2B00)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52081000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x3000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>RING0_PTR</name>
+          <description>TX descriptor ring 0 pointer</description>
+          <addressOffset>0x54</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x7120E700</resetValue>
+        </register>
+        <register>
+          <name>RING1_PTR</name>
+          <description>TX descriptor ring 1 pointer</description>
+          <addressOffset>0x5C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x7120F900</resetValue>
+        </register>
+        <register>
+          <name>CMD_SUBMIT</name>
+          <description>TX command submit register</description>
+          <addressOffset>0x64</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>TXDFE_CMD</name>
+      <description>[static_verified] [L1C] TXDFE command instance 1 (L1C IRQ 0xBB = 187)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x520B0000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_TXDFE1</name>
+        <value>187</value>
+        <description>L1C txdfe_int1 (0xBB)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>STAT_128</name>
+          <description>Status bits[3:0]</description>
+          <addressOffset>0x128</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SYNC</name>
+      <description>[hardware_measured] [L1C,DSP] RX capture configuration controller (AP table name SYNC; DSP PA+0x065E4 polls +0x20)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52110000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>BLK_ID</name>
+          <description>Block ID</description>
+          <addressOffset>0x0</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0xC4680000</resetValue>
+        </register>
+        <register>
+          <name>STAT_10</name>
+          <description>Initial status flags</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+          <resetValue>0x0000000F</resetValue>
+        </register>
+        <register>
+          <name>DSP_CTL_18</name>
+          <description>Control register written by DSP PA+0x065CC</description>
+          <addressOffset>0x18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>DSP_POLL_20</name>
+          <description>Status polled by DSP PA+0x065E4 in ISR</description>
+          <addressOffset>0x20</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>CAPTURE_MODE</name>
+          <description>Capture mode/channel flags</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x04000010</resetValue>
+        </register>
+        <register>
+          <name>DST_WORD_ADDR</name>
+          <description>Destination HARQRAM address &gt;&gt; 2</description>
+          <addressOffset>0x28</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>DST_LEN</name>
+          <description>Capture length</description>
+          <addressOffset>0x2C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TRIG_D0</name>
+          <description>Self-clearing capture trigger (write 1)</description>
+          <addressOffset>0xD0</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CCH0</name>
+      <description>[static_verified] [L1C] Control Channel 0 controller (L1C IRQ 0xE4 = 228)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52140000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_CCH0</name>
+        <value>228</value>
+        <description>L1C cch0_int (0xE4)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>CTL_24</name>
+          <description>Mode/enable bits[1:0]</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CCH1</name>
+      <description>[static_verified] [L1C] Control Channel 1 controller (L1C IRQ 0xE5 = 229)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52141000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_CCH1</name>
+        <value>229</value>
+        <description>L1C cch1_int (0xE5)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>CTL_24</name>
+          <description>Mode/enable bits[1:0]</description>
+          <addressOffset>0x24</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>SCH0</name>
+      <description>[static_verified] [L1C] Shared Channel 0 controller (L1C IRQ 0xE6 = 230)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52142000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_SCH0</name>
+        <value>230</value>
+        <description>L1C sch0_int (0xE6)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>RESP_RING_BASE</name>
+          <description>Response ring global address</description>
+          <addressOffset>0x114</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x71225F80</resetValue>
+        </register>
+        <register>
+          <name>RESP_RING_DEPTH</name>
+          <description>Response ring depth (32 entries)</description>
+          <addressOffset>0x118</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x00000020</resetValue>
+        </register>
+        <register>
+          <name>ACK_184</name>
+          <description>Interrupt ack</description>
+          <addressOffset>0x184</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>STAT_18C</name>
+          <description>Status register</description>
+          <addressOffset>0x18C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>CP_AES0</name>
+      <description>[static_verified] [CP] CP hardware AES engine 0 (instances 0..3 at 0x52150000..0x52153000)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52150000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <registers>
+        <register>
+          <name>WIN_40</name>
+          <description>AES key/data window</description>
+          <addressOffset>0x40</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TRIG_60</name>
+          <description>AES control/trigger</description>
+          <addressOffset>0x60</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>STAT_64</name>
+          <description>AES status (bit0 done)</description>
+          <addressOffset>0x64</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+      </registers>
+    </peripheral>
+    <peripheral>
+      <name>MAC4</name>
+      <description>[hardware_measured] [L1C] 4-channel MAC4 baseband DMA engine (L1C IRQ 0xEE = 238; 32x64B ring at 0x731A1B80)</description>
+      <groupName>RF_DFE</groupName>
+      <baseAddress>0x52154000</baseAddress>
+      <addressBlock>
+        <offset>0x0</offset>
+        <size>0x1000</size>
+        <usage>registers</usage>
+      </addressBlock>
+      <interrupt>
+        <name>L1C_MAC4</name>
+        <value>238</value>
+        <description>L1C mac4_int (0xEE)</description>
+      </interrupt>
+      <registers>
+        <register>
+          <name>MODE_04</name>
+          <description>Engine mode bits[2:0]</description>
+          <addressOffset>0x4</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CH0_RING_BASE</name>
+          <description>Channel 0 descriptor ring base (+0x0C*ch)</description>
+          <addressOffset>0x8</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+          <resetValue>0x731A1B80</resetValue>
+        </register>
+        <register>
+          <name>CH0_IDX</name>
+          <description>Channel 0 6-bit ring index (+0x0C*ch)</description>
+          <addressOffset>0xC</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CTRL_38</name>
+          <description>Control bit0</description>
+          <addressOffset>0x38</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>CTRL_3C</name>
+          <description>Config register (init 8)</description>
+          <addressOffset>0x3C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>INT_STAT</name>
+          <description>Channel interrupt status bits[3:0]</description>
+          <addressOffset>0x9C</addressOffset>
+          <size>32</size>
+          <access>read-only</access>
+        </register>
+        <register>
+          <name>INT_ACK</name>
+          <description>Channel interrupt ack</description>
+          <addressOffset>0xA0</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+      </registers>
+    </peripheral>
+  </peripherals>
+</device>

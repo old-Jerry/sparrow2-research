@@ -1,0 +1,110 @@
+# Sparrow2 跨固件符号映射：Goggles 3 01.00.1300 (10.00.59.40) vs 01.00.1600 (tinkerglass PR #84 参考)
+# Cross-firmware symbol anchor matrix (Baseline 01.00.1300 verified vs 01.00.1600 community lead)
+
+target_pair: "01.00.1300 <-> 01.00.1600"
+note: "01.00.1300 addresses are verified directly on the 9-segment baseline; 01.00.1600 values are community reference leads."
+
+ap_symbols:
+  - symbol: START_SLOT
+    core: AP
+    addr_1300: 0x00000888
+    addr_1600: 0x00000888
+    evidence: static_verified
+    note: Slot at 0x00000888 holds 0x0000A439 on 1300 (adjacent 0x88C = omc_init)
+  - symbol: STOCK_OMC_INIT
+    core: AP
+    addr_1300: 0x0000A439
+    addr_1600: 0x0000A625
+    evidence: static_verified
+  - symbol: KAL_TASK_CREATE
+    core: AP
+    addr_1300: 0x00023A15
+    addr_1600: 0x0001E3D1
+    evidence: static_verified
+  - symbol: VTASK_DELAY
+    core: AP
+    addr_1300: 0x0003A425
+    addr_1600: 0x00031809
+    evidence: static_verified
+  - symbol: XTASK_GET_TICK
+    core: AP
+    addr_1300: 0x0003F11D
+    addr_1600: 0x000350ED
+    evidence: static_verified
+  - symbol: DEV_FIND_NAME
+    core: AP
+    addr_1300: 0x0000F8B1
+    addr_1600: 0x0000E311
+    evidence: static_verified
+  - symbol: DEV_OPEN_ID
+    core: AP
+    addr_1300: 0x0000F90D
+    addr_1600: 0x0000E36D
+    evidence: static_verified
+  - symbol: DEV_READ
+    core: AP
+    addr_1300: 0x0000F939
+    addr_1600: 0x0000E399
+    evidence: static_verified
+  - symbol: DEV_WRITE
+    core: AP
+    addr_1300: 0x0000F9C5
+    addr_1600: 0x0000E425
+    evidence: static_verified
+
+l1c_symbols:
+  - symbol: L1C_DUMP_BASE_PTR
+    core: L1C
+    addr_1300: 0x71202474
+    addr_1600: 0x71202780
+    evidence: static_verified
+    note: Points to DUMP_CTL 0x50020000
+  - symbol: L1C_RXDFE_DUMP_CTL
+    core: L1C
+    addr_1300: 0x71203464
+    addr_1600: 0x71203634
+    evidence: static_verified
+    note: Referenced 12x in l1c_bllk + 10x in l1c_seg1
+  - symbol: L1C_RX_COUNT_LIMIT
+    core: L1C
+    addr_1300: 0x7302A785
+    evidence: static_verified
+    note: Called at 0x730305F4 / 0x73030EA4 / 0x730522C6
+  - symbol: BAND0_LOHI
+    core: L1C
+    addr_1300: 0x71047CB0
+    addr_1600: 0x71047078
+    value_1300: 0x09EA08EC
+    evidence: static_verified
+  - symbol: BAND_PLUS_10_FREQ
+    core: L1C
+    addr_1300: 0x71047CC0
+    addr_1600: 0x71047088
+    value_1300: 0x00575D3C
+    evidence: static_verified
+  - symbol: BAND2_0
+    core: L1C
+    addr_1300: 0x7104AED4
+    addr_1600: 0x710493F4
+    value_1300: 0x08EC0888
+    evidence: static_verified
+  - symbol: RXDFE_P_ARRAY
+    core: L1C
+    addr_1300: 0x731D1B24
+    addr_1600: 0x7120EB50
+    evidence: hardware_measured
+    note: 16 x 28-B P descriptor table (stride g*0x70 + a*0x1C)
+  - symbol: HB_PINS_BITMAP
+    core: L1C
+    addr_1300: 0x5200C818
+    addr_1600: 0x5200C818
+    evidence: static_verified
+    note: Manipulated by L+0x1165C / L+0x11684 via 0x5200C000 + 0x810 + 4*(n>>3)
+  - symbol: G3_SCAN_SLOT0_1
+    core: L1C
+    evidence: unresolved
+    note: Static candidates exist in 0x20086xxx; requires live L1C state capture on 1300
+  - symbol: SEARCH_STATE_AND_GAIN_DC
+    core: L1C
+    evidence: unresolved
+    note: Located in zeroinit BSS [0x20008BC4, 0x2008C478); requires runtime capture on 1300

@@ -1,0 +1,236 @@
+# Sparrow2 (S2) 外部射频芯片 AJU2449 寄存器模型与锁相公式定义
+# External dual RFIC (AJU2449 on SPI port 0 / port 1) register map and 52 MHz PLL math
+# 基线 / Baseline: 01.00.1300 / 10.00.59.40
+
+device: AJU2449
+spi_ports: [0, 1]
+evidence: hardware_measured
+description: Dual external RF transceivers attached to S2 direct SPI ports 0 and 1 (ports 2/3 unused).
+
+pll_formula:
+  f_ref_mhz: 52
+  f_if_mhz: 10
+  n_int_offset: 64
+  frac_bits: 21
+  frac_lsb_force_one: true
+  firmware_recip_constants:
+    recip_52000_q40: 0x0142A386
+    recip_52mhz_q40_hi: 0x5298
+  bands:
+    band_5g8:
+      vco_multiplier: 1
+      equation: "f_VCO = f_RF + 10 MHz"
+      evidence: hardware_measured
+    band_2g4:
+      vco_multiplier: 2
+      equation: "f_VCO = 2 * (f_RF + 10 MHz)"
+      evidence: hardware_measured
+  lock_sequence:
+    - "Write Page 0 reg 0x00 = 0x00"
+    - "Write Page 0 reg 0x07 = Nint_reg[7:0]"
+    - "Write Page 0 reg 0x06 = ((Nfrac[20:16] & 0x1F) << 2) | ((Nint_reg >> 8) & 0x03)"
+    - "Write Page 0 reg 0x05 = Nfrac[15:8]"
+    - "Write Page 0 reg 0x04 = Nfrac[7:0]"
+    - "Write Page 0 reg 0x01 = 0x1F, delay 5 ms"
+    - "Write Page 0 reg 0x00 = 0x1F, delay 30 ms"
+    - "Read  Page 0 reg 0x03: bit7 == 1 indicates PLL locked; [4:0] is VCO AFC sub-band"
+
+paging_8bit:
+  page_select_reg: 0x7C
+  ctrl_regs:
+    - offset: 0x7C
+      name: PAGE_SEL
+      default_val: 0x00
+      description: 8-bit active register page selector (observed active pages 0..9, 0x0F)
+    - offset: 0x7D
+      name: PAGE_CTRL_7D
+      description: Paging auxiliary control word (set to 1 in probed configs)
+  mirror_rule:
+    pages: "0x01..0x0F"
+    stride: 0x40
+    description: Pages 1..0x0F implement 6-bit intra-page addresses mirrored at +0x40.
+
+registers_page0:
+  - offset: 0x00
+    name: PLL_TRIG_00
+    access: read-write
+    evidence: hardware_measured
+    description: PLL trigger register; 0x00 -> 0x1F transition triggers VCO calibration & lock
+  - offset: 0x01
+    name: PLL_LATCH_01
+    access: read-write
+    evidence: hardware_measured
+    description: Latch/cal enable (0x1F in standard lock sequence; 0xDD in legacy probe sequence)
+  - offset: 0x02
+    name: STATUS_CHIP_02
+    access: read-only
+    evidence: hardware_measured
+    description: Volatile status/GPADC byte (differs by chip and GPADC readout, low bits jitter 0xEF..0xF2)
+  - offset: 0x03
+    name: PLL_LOCK_AFC_03
+    access: read-only
+    evidence: hardware_measured
+    description: "bit7: PLL lock flag (1=locked, 0=unlocked); [4:0]: VCO AFC sub-band code (port0=0xE3/E4 default, port1=0x63 default); bit5/6 static chip/port flags"
+  - offset: 0x04
+    name: PLL_NFRAC_L
+    access: read-write
+    evidence: hardware_measured
+    description: Fractional divider Nfrac[7:0] (LSB forced to 1 by firmware)
+  - offset: 0x05
+    name: PLL_NFRAC_M
+    access: read-write
+    evidence: hardware_measured
+    description: Fractional divider Nfrac[15:8]
+  - offset: 0x06
+    name: PLL_NFRAC_H_NINT_H
+    access: read-write
+    evidence: hardware_measured
+    description: "bits[6:2]=Nfrac[20:16], bits[1:0]=Nint_reg[9:8]"
+  - offset: 0x07
+    name: PLL_NINT_L
+    access: read-write
+    evidence: hardware_measured
+    description: Integer divider Nint_reg[7:0] (actual Nint = Nint_reg + 64)
+  - offset: 0x0C
+    name: CHIP_CAL_ID_0C
+    access: read-only
+    evidence: hardware_measured
+    description: Per-chip calibration/ID byte (port0=0xE0/E2 vs port1=0x0C/0E)
+  - offset: 0x0D
+    name: CHIP_CAL_ID_0D
+    access: read-only
+    evidence: hardware_measured
+    description: Per-chip calibration/ID byte (port0=0xF4 vs port1=0xFC)
+  - offset: 0x18
+    name: CH_BLOCK_0
+    access: read-write
+    evidence: hardware_measured
+    description: "4-channel isomorphic block [0x18..0x37] ch0 (+0x08/ch); +1=0x72/7C, +5=0x05, +6/+7 cal"
+  - offset: 0x3A
+    name: SCRATCH_3A
+    access: read-only
+    evidence: hardware_measured
+    description: Boot residual readback anchor (0x70 matching SPI P+0x18=0xBA70)
+  - offset: 0x78
+    name: RFFE_OR_FE_GATE_78
+    access: read-write
+    evidence: hardware_measured
+    description: Tested states 0xC3/0x3C/0x24/0x18 in Campaign-01 (no RFFE response observed on S2)
+
+registers_page1:
+  - offset: 0x41
+    name: P1_CTRL_41
+    access: read-write
+    default_val: 0x30
+    evidence: static_verified
+    description: Page 1 control register (mirrored at 0x01)
+  - offset: 0x43
+    name: P1_BASELINE_43
+    access: read-write
+    default_val: 0x59
+    evidence: hardware_measured
+    description: Baseline config writes 0x59 (mirrored at 0x03; compatible config skips with NOP)
+  - offset: 0x46
+    name: P1_BAND_46
+    access: read-write
+    default_val: 0x81
+    evidence: hardware_measured
+    description: Band configuration word 0 (5.8G compatible alt 0x85; default 0x81 covers both 2.4G & 5.8G)
+  - offset: 0x48
+    name: P1_BAND_48
+    access: read-write
+    default_val: 0x01
+    evidence: hardware_measured
+    description: Band configuration word 1
+  - offset: 0x49
+    name: P1_BAND_49
+    access: read-write
+    default_val: 0x12
+    evidence: hardware_measured
+    description: Band configuration word 2 (compatible config 0x52)
+  - offset: 0x4D
+    name: P1_CAL_4D
+    access: read-write
+    default_val: 0x45
+    evidence: hardware_measured
+    description: Calibration/mode byte (0x4D | 0x45, mirrored at 0x0D)
+  - offset: 0x56
+    name: P1_BAND_56
+    access: read-write
+    default_val: 0x03
+    evidence: hardware_measured
+    description: Band configuration word 3 (compatible config 0x27)
+  - offset: 0x58
+    name: P1_BAND_58
+    access: read-write
+    default_val: 0x00
+    evidence: hardware_measured
+    description: Band configuration word 4 (compatible config 0x3C)
+  - offset: 0x5C
+    name: P1_PROBE_5C
+    access: read-write
+    default_val: 0xBB
+    evidence: hardware_measured
+    description: SPI multi-page verification anchor (Page 0=0x00 vs Page 1 0x5C=0xBB, mirrored at 0x1C)
+
+measured_lock_points:
+  - name: BOOT_DEFAULT_BAND4
+    rf_mhz: 5776.5
+    band: 5g8
+    regs_04_07: [0x41, 0xEC, 0x20, 0x2F]
+    reg_03: 0xE4
+    afc: 4
+    evidence: hardware_measured
+  - name: FPV_R1
+    rf_mhz: 5658.0
+    band: 5g8
+    regs_04_07: [0xF3, 0xFF, 0x7C, 0x2C]
+    reg_03: 0xE6
+    afc: 6
+    evidence: hardware_measured
+  - name: FPV_F4
+    rf_mhz: 5800.0
+    band: 5g8
+    regs_04_07: [0x69, 0x62, 0x5C, 0x2F]
+    reg_03: 0xE3
+    afc: 3
+    evidence: hardware_measured
+  - name: FPV_R8
+    rf_mhz: 5865.0
+    band: 5g8
+    regs_04_07: [0x69, 0x62, 0x7C, 0x30]
+    reg_03: 0xE2
+    afc: 2
+    evidence: hardware_measured
+  - name: ISM_2G4
+    rf_mhz: 2451.5
+    band: 2g4
+    regs_04_07: [0xC3, 0x89, 0x54, 0x1E]
+    reg_03: 0xF4
+    afc: 20
+    evidence: hardware_measured
+
+indirect_12bit_domain:
+  page_reg: 0x0FF0
+  known_regs:
+    - address: 0x0000
+      width_bytes: 4
+      description: 4-byte device ID (0x0000..0x0003)
+    - address: 0x000C
+      width_bytes: 14
+      description: 14-byte calibration verify window compared against 0x73005224
+    - address: 0x07FC
+      width_bytes: 1
+      description: Control transition 0 -> 1
+    - address: 0x0F00
+      width_bytes: 1
+      description: Initial mode write = 3
+    - address: 0x0F40
+      width_bytes: 1
+      description: Ready poll expected == 2
+    - address: 0x20000000
+      width_bytes: 4
+      description: Indirect register magic = 0x87654321
+    - address: 0x20000004
+      width_bytes: 4
+      description: Indirect register check == 0x123

@@ -1,0 +1,86 @@
+name: Sparrow2 Clean-Room & Hardware Defs CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install PyYAML
+        run: python3 -m pip install pyyaml
+
+      - name: Run repository integrity & cleanroom checks
+        run: |
+          python3 tools/verify_export.py
+          python3 tools/check_docs_cleanroom.py
+          python3 tools/gen_hw_defs.py --check
+
+      - name: Validate CMSIS-SVD XML structure
+        run: |
+          python3 - << 'EOF'
+          import xml.etree.ElementTree as ET
+          tree = ET.parse("svd/sparrow2.svd")
+          root = tree.getroot()
+          periphs = root.findall("./peripherals/peripheral")
+          names = [p.findtext("name") for p in periphs]
+          assert len(periphs) >= 35, len(periphs)
+          assert len(names) == len(set(names)), "Duplicate peripheral name in SVD"
+          for p in periphs:
+              int(p.findtext("baseAddress"), 16)
+          print(f"SVD OK: {len(periphs)} peripherals verified")
+          EOF
+
+      - name: Compile and test C99 headers (-Wall -Wextra -Werror)
+        run: |
+          cat << 'EOF' > /tmp/test_sparrow2_ci.c
+          #include <assert.h>
+          #include <math.h>
+          #include <stdint.h>
+          #include <stdio.h>
+          #include "sparrow2/sparrow2.h"
+
+          static void check_freq(uint32_t rf_khz, int is_2g4, uint32_t expected_nint_reg) {
+              uint8_t r[4];
+              s2_aju2449_calc_pll(rf_khz, is_2g4, r);
+              uint32_t n_int_reg = ((uint32_t)(r[2] & 0x03U) << 8) | r[3];
+              uint32_t n_frac = ((uint32_t)(r[2] >> 2) << 16) | ((uint32_t)r[1] << 8) | r[0];
+              assert(n_int_reg == expected_nint_reg);
+              double f_vco = 52000.0 * ((double)(n_int_reg + 64U) + (double)n_frac / (double)(1U << 21));
+              double f_rf = (is_2g4 ? f_vco / 2.0 : f_vco) - 10000.0;
+              assert(fabs(f_rf - (double)rf_khz) < 1.0);
+          }
+
+          int main(void) {
+              assert(s2_local_to_global(S2_CORE_AP, 0x20001000U) == 0x60201000U);
+              assert(s2_local_to_global(S2_CORE_CP, 0x20000BA8U) == 0x70200BA8U);
+              assert(s2_local_to_global(S2_CORE_L1C, 0x20025F80U) == 0x71225F80U);
+              assert(s2_local_to_global(S2_CORE_DSP, 0x00004D48U) == 0x72004D48U);
+              assert(s2_is_boot_busfault_addr(0x5001300CU) == 1);
+              assert(s2_is_boot_busfault_addr(0x50081000U) == 0);
+              assert(S2_GICD_IIDR_IMPLEMENTER(S2_GICD_IIDR_EXPECTED) == S2_GICD_IIDR_IMPLEMENTER_ARM);
+              assert(S2_GICD_IIDR_PRODUCT_ID(S2_GICD_IIDR_EXPECTED) == S2_GICD_IIDR_PRODUCT_GIC400);
+              assert(S2_GICD_TYPER_MAX_IRQS(S2_GICD_TYPER_EXPECTED) == 288U);
+              check_freq(5776500U, 0, 0x2FU);
+              check_freq(5658000U, 0, 0x2DU);
+              check_freq(5800000U, 0, 0x2FU);
+              check_freq(5865000U, 0, 0x30U);
+              check_freq(2451500U, 1, 0x1EU);
+              printf("C99 header & PLL check PASS\n");
+              return 0;
+          }
+          EOF
+          cc -std=c99 -Wall -Wextra -Werror -Iinclude /tmp/test_sparrow2_ci.c -lm -o /tmp/test_sparrow2_ci
+          /tmp/test_sparrow2_ci
+          rm -f /tmp/test_sparrow2_ci.c /tmp/test_sparrow2_ci
