@@ -72,6 +72,13 @@ jobs:
               assert(S2_GICD_IIDR_IMPLEMENTER(S2_GICD_IIDR_EXPECTED) == S2_GICD_IIDR_IMPLEMENTER_ARM);
               assert(S2_GICD_IIDR_PRODUCT_ID(S2_GICD_IIDR_EXPECTED) == S2_GICD_IIDR_PRODUCT_GIC400);
               assert(S2_GICD_TYPER_MAX_IRQS(S2_GICD_TYPER_EXPECTED) == 288U);
+              assert(S2_BB_TICK_HZ == 122880000UL);
+              assert(S2_BB_TICKS_PER_MS == 122880UL);
+              assert(S2_DSP_CPM_DDMA_CTRL == 0x24U);
+              assert(S2_DSP_L1OS_TASK0_PTR == 0x733F0D9CUL);
+              assert(S2_DSP_L1OS_TASK0_VAL == 0x00003E92UL);
+              assert(S2_RFC_GATE_RX(0xFU, 40U) == 0x383C0028UL);
+              assert(S2_RFC_TXDFE_START(1U, 0x0A8CU) == 0x30050A8CUL);
               check_freq(5776500U, 0, 0x2FU);
               check_freq(5658000U, 0, 0x2DU);
               check_freq(5800000U, 0, 0x2FU);

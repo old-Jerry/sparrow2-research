@@ -239,6 +239,11 @@ shram2_subregions:
     size: 0x001E8000
     evidence: static_verified
     description: Default DUMP Channel 1 DDR baseband capture target
+  - name: RXDFE_IQ_RING_SAFE
+    base: 0x73280000
+    size: 0x00138000
+    evidence: hardware_measured
+    description: Collision-free 1,248 KiB RXDFE circular I/Q ring window (community verified live on Goggles 3)
   - name: DSP_STUB_S_TARGET
     base: 0x73340000
     size: 0x00000520
@@ -249,6 +254,11 @@ shram2_subregions:
     size: 0x00001000
     evidence: hardware_measured
     description: DUMP Channel 0 4 KiB 0x55AA telemetry ring [0x733C8610, 0x733C9610)
+  - name: DSP_L1OS_TASK0_ENTRY
+    base: 0x733F0D9C
+    size: 0x00000004
+    evidence: static_verified
+    description: DSP L1OS Task 0 entry pointer (stock value 0x00003E92 verified in both 01.00.1300 rec[58] and 01.00.1600)
 
 busfault_blacklist_boot_view:
   - address: 0x40004000

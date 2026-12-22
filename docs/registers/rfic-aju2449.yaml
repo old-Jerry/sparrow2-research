@@ -117,6 +117,15 @@ registers_page0:
     evidence: hardware_measured
     description: Tested states 0xC3/0x3C/0x24/0x18 in Campaign-01 (no RFFE response observed on S2)
 
+wideband_and_tx_leads:
+  evidence: static_verified
+  rx_lpf_bw5_stock_mult: 0x0002127F
+  rx_lpf_bw5_wide_mult: 0x00014000
+  rx_lpf_wide_cap: 0x74
+  note: "Stock multiplier 0x0002127F verified in 01.00.1300 l1c_bllk+0x12690 & l1c_seg1+0x349C; community wideband ~33 MHz LPF uses 0x00014000/cap=0x74"
+  tx_lpf_bw_bank4_reg: 0x77
+  tx_gain_bank5_6_regs: [0x25, 0x2D]
+
 registers_page1:
   - offset: 0x41
     name: P1_CTRL_41

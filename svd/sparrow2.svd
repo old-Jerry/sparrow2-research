@@ -411,7 +411,7 @@
         </register>
         <register>
           <name>PLL3_L1C_CTRL</name>
-          <description>L1C/PHY PLL control (bit24 enable, bit31 lock 0-&gt;1 post bringup)</description>
+          <description>PMU_AFE_HANDSHAKE (247 MHz AFE PLL handshake; bit24 enable, bit31 lock 0-&gt;1 post bringup)</description>
           <addressOffset>0x28</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -1222,18 +1222,25 @@
     </peripheral>
     <peripheral>
       <name>L1C_PLL3_CAL</name>
-      <description>[hardware_measured] [L1C,LK] L1C init / baseband calibration block paired with CRG 0x40004028</description>
+      <description>[hardware_measured] [L1C,LK] On-chip AFE controller (247 MHz PLL + global bias/clock gates + 4x RX ADC @ +0x1000 + 4x TX DAC @ +0x1400; paired with CRG 0x40004028 PMU_AFE_HANDSHAKE)</description>
       <groupName>PERIPH</groupName>
       <baseAddress>0x48058000</baseAddress>
       <addressBlock>
         <offset>0x0</offset>
-        <size>0x1000</size>
+        <size>0x2000</size>
         <usage>registers</usage>
       </addressBlock>
       <registers>
         <register>
+          <name>RX_CH_EN_80</name>
+          <description>RX ADC channel enable base (+4*ch, write 1)</description>
+          <addressOffset>0x80</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
           <name>TRIGGER</name>
-          <description>Calibration start/enable</description>
+          <description>AFE_PLL_EN calibration/PLL start</description>
           <addressOffset>0x100</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -1241,7 +1248,7 @@
         </register>
         <register>
           <name>PARAM_104</name>
-          <description>Calibration config word</description>
+          <description>AFE PLL config word</description>
           <addressOffset>0x104</addressOffset>
           <size>32</size>
           <access>read-write</access>
@@ -1257,11 +1264,39 @@
         </register>
         <register>
           <name>STATUS</name>
-          <description>Status word (bit0 polled before CRG PLL3 lock)</description>
+          <description>AFE_LOCK status word (bit0 polled before CRG 0x40004028 handshake)</description>
           <addressOffset>0x180</addressOffset>
           <size>32</size>
           <access>read-only</access>
           <resetValue>0x00000011</resetValue>
+        </register>
+        <register>
+          <name>GLB_BIAS_200</name>
+          <description>Global AFE bias/clock gate 0 (write 0x0001; community_verified)</description>
+          <addressOffset>0x200</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>GLB_BIAS_204</name>
+          <description>Global AFE bias/clock gate 1 (write 0x0008; community_verified)</description>
+          <addressOffset>0x204</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RX_ADC0_BASE</name>
+          <description>4x RX ADC sub-blocks (0x48059000..0x480593FF, stride 0x100; community_verified)</description>
+          <addressOffset>0x1000</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>TX_DAC0_BASE</name>
+          <description>4x TX DAC sub-blocks (0x48059400..0x480597FF, stride 0x100; community_verified)</description>
+          <addressOffset>0x1400</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
         </register>
       </registers>
     </peripheral>
@@ -1599,6 +1634,20 @@
           <addressOffset>0x138</addressOffset>
           <size>32</size>
           <access>read-write</access>
+        </register>
+        <register>
+          <name>RXDFE_LANE_RST0</name>
+          <description>Per-lane RXDFE reset pulse 0 (1 &lt;&lt; (hw_lane + 1); faults on boot-core read; community_verified)</description>
+          <addressOffset>0xF0</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
+        </register>
+        <register>
+          <name>RXDFE_LANE_RST1</name>
+          <description>Per-lane RXDFE reset pulse 1 (1 &lt;&lt; (hw_lane + 1); faults on boot-core read; community_verified)</description>
+          <addressOffset>0xF4</addressOffset>
+          <size>32</size>
+          <access>write-only</access>
         </register>
         <register>
           <name>L1C_REL_13C</name>
@@ -2195,7 +2244,7 @@
     </peripheral>
     <peripheral>
       <name>L1C_INTC_RFC</name>
-      <description>[static_verified] [L1C] L1C subsystem IRQ bitmap, RFC normal/err status and headband/pin bitmap (also RFFE port 3 base)</description>
+      <description>[static_verified] [L1C] L1C subsystem IRQ bitmap, RFC normal/err status and RF GPIO controller (0x5200C810 + (pin&gt;&gt;3)*4; also RFFE port 3 base)</description>
       <groupName>RF_DFE</groupName>
       <baseAddress>0x5200C000</baseAddress>
       <addressBlock>
@@ -2216,22 +2265,64 @@
       <registers>
         <register>
           <name>PIN_BITMAP_0</name>
-          <description>Bitmask bank 0 (addr = 0x5200C000 + 0x810 + 4*(n&gt;&gt;3))</description>
+          <description>RF GPIO bank 0 (addr = 0x5200C000 + 0x810 + 4*(n&gt;&gt;3))</description>
           <addressOffset>0x810</addressOffset>
           <size>32</size>
           <access>read-write</access>
         </register>
         <register>
           <name>PIN_BITMAP_1</name>
-          <description>Bitmask bank 1 (n=8..15)</description>
+          <description>RF GPIO bank 1 (n=8..15)</description>
           <addressOffset>0x814</addressOffset>
           <size>32</size>
           <access>read-write</access>
         </register>
         <register>
           <name>HB_PINS_BITMAP</name>
-          <description>Bitmask bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)</description>
+          <description>RF GPIO bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)</description>
           <addressOffset>0x818</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_82C</name>
+          <description>Active RF GPIO config (live stock reference 0xF0; community_verified)</description>
+          <addressOffset>0x82C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_834</name>
+          <description>Active RF GPIO config (live stock reference 0x0C; community_verified)</description>
+          <addressOffset>0x834</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_838</name>
+          <description>Active RF GPIO config (live stock reference 0x00; community_verified)</description>
+          <addressOffset>0x838</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_868</name>
+          <description>RF GPIO init clear register 0 (community_verified)</description>
+          <addressOffset>0x868</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_86C</name>
+          <description>RF GPIO init clear register 1 (community_verified)</description>
+          <addressOffset>0x86C</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
+          <name>RF_GPIO_870</name>
+          <description>RF GPIO init clear register 2 (community_verified)</description>
+          <addressOffset>0x870</addressOffset>
           <size>32</size>
           <access>read-write</access>
         </register>
@@ -2250,11 +2341,25 @@
           <access>write-only</access>
         </register>
         <register>
+          <name>RFC_CTL_C18</name>
+          <description>RFC init control register cleared to 0 (community_verified)</description>
+          <addressOffset>0xC18</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
           <name>RFC_ACK_1</name>
           <description>RFC interrupt ack (write 0x01FFFFFF)</description>
           <addressOffset>0xC30</addressOffset>
           <size>32</size>
           <access>write-only</access>
+        </register>
+        <register>
+          <name>RFC_CTL_C38</name>
+          <description>RFC init control register cleared to 0 (community_verified)</description>
+          <addressOffset>0xC38</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
         </register>
         <register>
           <name>TP_CTRL_CC50</name>
@@ -2339,7 +2444,7 @@
     </peripheral>
     <peripheral>
       <name>RXDFE0</name>
-      <description>[hardware_measured] [L1C] RXDFE channel 0 (channels 1..3 at 0x52042000..44000)</description>
+      <description>[hardware_measured] [L1C] RXDFE channel 0 (channels 1..3 at 0x52042000..44000; desc[+0x18].bit3 enables ChFIR bypass for 15.36/17/27/30.72 MS/s wideband RX, community_verified)</description>
       <groupName>RF_DFE</groupName>
       <baseAddress>0x52041000</baseAddress>
       <addressBlock>
@@ -2494,6 +2599,13 @@
       </interrupt>
       <registers>
         <register>
+          <name>INT_MASK_10</name>
+          <description>Interrupt mask (stock writes 0 to unmask all TXDFE error IRQs; community_verified)</description>
+          <addressOffset>0x10</addressOffset>
+          <size>32</size>
+          <access>read-write</access>
+        </register>
+        <register>
           <name>INT_STAT_1C</name>
           <description>Interrupt status</description>
           <addressOffset>0x1C</addressOffset>
@@ -2547,7 +2659,7 @@
     </peripheral>
     <peripheral>
       <name>TXDFE_CMD</name>
-      <description>[static_verified] [L1C] TXDFE command instance 1 (L1C IRQ 0xBB = 187)</description>
+      <description>[static_verified] [L1C] TXDFE upstream OFDM symbol streamer / command instance 1 (unused when dma_en=1; L1C IRQ 0xBB = 187)</description>
       <groupName>RF_DFE</groupName>
       <baseAddress>0x520B0000</baseAddress>
       <addressBlock>

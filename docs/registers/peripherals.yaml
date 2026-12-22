@@ -246,7 +246,7 @@ peripherals:
         offset: 0x28
         access: read-write
         reset_value: 0x810128A0
-        description: L1C/PHY PLL control (bit24 enable, bit31 lock 0->1 post bringup)
+        description: PMU_AFE_HANDSHAKE (247 MHz AFE PLL handshake; bit24 enable, bit31 lock 0->1 post bringup)
       - name: USB_CLK_REQ0
         offset: 0x48
         access: read-write
@@ -755,22 +755,26 @@ peripherals:
 
   - name: L1C_PLL3_CAL
     base: 0x48058000
-    size: 0x1000
+    size: 0x2000
     group: PERIPH
     cores: [L1C, LK]
     evidence: hardware_measured
-    description: L1C init / baseband calibration block paired with CRG 0x40004028
+    description: On-chip AFE controller (247 MHz PLL + global bias/clock gates + 4x RX ADC @ +0x1000 + 4x TX DAC @ +0x1400; paired with CRG 0x40004028 PMU_AFE_HANDSHAKE)
     registers:
+      - name: RX_CH_EN_80
+        offset: 0x080
+        access: read-write
+        description: RX ADC channel enable base (+4*ch, write 1)
       - name: TRIGGER
         offset: 0x100
         access: read-write
         reset_value: 0x00000001
-        description: Calibration start/enable
+        description: AFE_PLL_EN calibration/PLL start
       - name: PARAM_104
         offset: 0x104
         access: read-write
         reset_value: 0x00000001
-        description: Calibration config word
+        description: AFE PLL config word
       - name: PARAM_120
         offset: 0x120
         access: read-write
@@ -780,7 +784,23 @@ peripherals:
         offset: 0x180
         access: read-only
         reset_value: 0x00000011
-        description: Status word (bit0 polled before CRG PLL3 lock)
+        description: AFE_LOCK status word (bit0 polled before CRG 0x40004028 handshake)
+      - name: GLB_BIAS_200
+        offset: 0x200
+        access: read-write
+        description: Global AFE bias/clock gate 0 (write 0x0001; community_verified)
+      - name: GLB_BIAS_204
+        offset: 0x204
+        access: read-write
+        description: Global AFE bias/clock gate 1 (write 0x0008; community_verified)
+      - name: RX_ADC0_BASE
+        offset: 0x1000
+        access: read-write
+        description: 4x RX ADC sub-blocks (0x48059000..0x480593FF, stride 0x100; community_verified)
+      - name: TX_DAC0_BASE
+        offset: 0x1400
+        access: read-write
+        description: 4x TX DAC sub-blocks (0x48059400..0x480597FF, stride 0x100; community_verified)
 
   - name: AP_DMA
     base: 0x48110000
@@ -994,6 +1014,14 @@ peripherals:
         offset: 0x138
         access: read-write
         description: L1C core release/gating bitmask
+      - name: RXDFE_LANE_RST0
+        offset: 0x0F0
+        access: write-only
+        description: Per-lane RXDFE reset pulse 0 (1 << (hw_lane + 1); faults on boot-core read; community_verified)
+      - name: RXDFE_LANE_RST1
+        offset: 0x0F4
+        access: write-only
+        description: Per-lane RXDFE reset pulse 1 (1 << (hw_lane + 1); faults on boot-core read; community_verified)
       - name: L1C_REL_13C
         offset: 0x13C
         access: read-write
@@ -1367,7 +1395,7 @@ peripherals:
     group: RF_DFE
     cores: [L1C]
     evidence: static_verified
-    description: L1C subsystem IRQ bitmap, RFC normal/err status and headband/pin bitmap (also RFFE port 3 base)
+    description: L1C subsystem IRQ bitmap, RFC normal/err status and RF GPIO controller (0x5200C810 + (pin>>3)*4; also RFFE port 3 base)
     interrupts:
       - name: L1C_RFC_CORE2
         value: 190
@@ -1379,15 +1407,39 @@ peripherals:
       - name: PIN_BITMAP_0
         offset: 0x810
         access: read-write
-        description: Bitmask bank 0 (addr = 0x5200C000 + 0x810 + 4*(n>>3))
+        description: RF GPIO bank 0 (addr = 0x5200C000 + 0x810 + 4*(n>>3))
       - name: PIN_BITMAP_1
         offset: 0x814
         access: read-write
-        description: Bitmask bank 1 (n=8..15)
+        description: RF GPIO bank 1 (n=8..15)
       - name: HB_PINS_BITMAP
         offset: 0x818
         access: read-write
-        description: Bitmask bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)
+        description: RF GPIO bank 2 (n=16..23; L+1165C/11684 bitops match community HB_PINS 0x5200C818)
+      - name: RF_GPIO_82C
+        offset: 0x82C
+        access: read-write
+        description: Active RF GPIO config (live stock reference 0xF0; community_verified)
+      - name: RF_GPIO_834
+        offset: 0x834
+        access: read-write
+        description: Active RF GPIO config (live stock reference 0x0C; community_verified)
+      - name: RF_GPIO_838
+        offset: 0x838
+        access: read-write
+        description: Active RF GPIO config (live stock reference 0x00; community_verified)
+      - name: RF_GPIO_868
+        offset: 0x868
+        access: read-write
+        description: RF GPIO init clear register 0 (community_verified)
+      - name: RF_GPIO_86C
+        offset: 0x86C
+        access: read-write
+        description: RF GPIO init clear register 1 (community_verified)
+      - name: RF_GPIO_870
+        offset: 0x870
+        access: read-write
+        description: RF GPIO init clear register 2 (community_verified)
       - name: ERR_STAT_0
         offset: 0x878
         access: read-only
@@ -1396,10 +1448,18 @@ peripherals:
         offset: 0x8A8
         access: write-only
         description: Subsystem error clear 0
+      - name: RFC_CTL_C18
+        offset: 0xC18
+        access: read-write
+        description: RFC init control register cleared to 0 (community_verified)
       - name: RFC_ACK_1
         offset: 0xC30
         access: write-only
         description: RFC interrupt ack (write 0x01FFFFFF)
+      - name: RFC_CTL_C38
+        offset: 0xC38
+        access: read-write
+        description: RFC init control register cleared to 0 (community_verified)
       - name: TP_CTRL_CC50
         offset: 0xC50
         access: read-write
@@ -1457,7 +1517,7 @@ peripherals:
     group: RF_DFE
     cores: [L1C]
     evidence: hardware_measured
-    description: RXDFE channel 0 (channels 1..3 at 0x52042000..44000)
+    description: RXDFE channel 0 (channels 1..3 at 0x52042000..44000; desc[+0x18].bit3 enables ChFIR bypass for 15.36/17/27/30.72 MS/s wideband RX, community_verified)
     registers:
       - name: LIVE_CNT_18
         offset: 0x18
@@ -1550,6 +1610,10 @@ peripherals:
         value: 181
         description: L1C txdfe_int0 (0xB5)
     registers:
+      - name: INT_MASK_10
+        offset: 0x10
+        access: read-write
+        description: Interrupt mask (stock writes 0 to unmask all TXDFE error IRQs; community_verified)
       - name: INT_STAT_1C
         offset: 0x1C
         access: read-only
@@ -1588,7 +1652,7 @@ peripherals:
     group: RF_DFE
     cores: [L1C]
     evidence: static_verified
-    description: TXDFE command instance 1 (L1C IRQ 0xBB = 187)
+    description: TXDFE upstream OFDM symbol streamer / command instance 1 (unused when dma_en=1; L1C IRQ 0xBB = 187)
     interrupts:
       - name: L1C_TXDFE1
         value: 187

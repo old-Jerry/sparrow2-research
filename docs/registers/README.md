@@ -9,7 +9,8 @@
 | [unlock-keys.yaml](unlock-keys.yaml) | 系统写保护解锁口令与全局魔数 | 汇集 6 块统一解锁字 `0x00736867`、全局复位 `0x31353133`、WDT `0x76` 与 `0xDEADBEEF`/`0xDEAD`/`0xBBEE3388`/`0x12345678` |
 | [memory-map.yaml](memory-map.yaml) | 全片 4 GiB Memory Map 与边界 | 四核全局别名映射、SHRAM1/2 分区及 9 项引导核实测 BusFault 黑名单 |
 | [peripherals.yaml](peripherals.yaml) | 全片已核实 MMIO 外设与 NVIC IRQ | 覆盖 AON/PMCTRL/CRG/Pinmux/IPCM/GIC-400 (`0x50081000/2000`)/DUMP/RXDFE/TXDFE/TP/SPI/RFFE/SYNC/MAC4 |
-| [rfic-aju2449.yaml](rfic-aju2449.yaml) | 外部双 RFIC (`AJU2449`) | 8-bit `0x7C` 分页与 `0x40` 镜像规律、真实 `52 MHz / +64 / 2^21 / +10 MHz IF` 公式及 5 个实测锁相频点 |
+| [rfic-aju2449.yaml](rfic-aju2449.yaml) | 外部双 RFIC (`AJU2449`) | 8-bit `0x7C` 分页与 `0x40` 镜像规律、真实 `52 MHz / +64 / 2^21 / +10 MHz IF` 公式、5 个实测锁相频点及宽带 LPF / TX 增益线索 |
+| [dsp-ceva-xc.yaml](dsp-ceva-xc.yaml) | CEVA-XC 基带 DSP 与统一时钟 | `122.88 MHz` 基带时钟、PMEM/DMEM 布局、512-bit 双向量单元、CPM PDMA/DDMA、L1OS Task 0 `0x733F0D9C` 与 RFC `0x3xxxxxxx` 门控字 |
 
 ## 2. 自动生成与漂移校验
 

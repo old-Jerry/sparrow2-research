@@ -36,6 +36,7 @@ def load_yaml_sources():
     memmap = yaml.safe_load((REG_DIR / "memory-map.yaml").read_text(encoding="utf-8"))
     periph = yaml.safe_load((REG_DIR / "peripherals.yaml").read_text(encoding="utf-8"))
     rfic = yaml.safe_load((REG_DIR / "rfic-aju2449.yaml").read_text(encoding="utf-8"))
+    dsp = yaml.safe_load((REG_DIR / "dsp-ceva-xc.yaml").read_text(encoding="utf-8"))
 
     # 校验外设名唯一性、偏移不越界、寄存器无重名或地址冲突
     seen_periphs = set()
@@ -54,7 +55,7 @@ def load_yaml_sources():
             assert 0 <= roff < psize, f"{pname}.{rname} 偏移 0x{roff:x} 超出 size 0x{psize:x}"
             seen_regs.add(rname)
             seen_offs.add(roff)
-    return unlock, memmap, periph, rfic
+    return unlock, memmap, periph, rfic, dsp
 
 
 def render_svd(periph_data) -> str:
@@ -306,6 +307,57 @@ def render_rfic_h(rfic) -> str:
     return "".join(out)
 
 
+def render_dsp_h(dsp) -> str:
+    """生成 s2_dsp_cevaxc.h（CEVA-XC 内存布局、CPM DMA、统一基带时钟与 RFC 门控字宏）。"""
+    m = dsp["memories"]
+    ddma = dsp["ddma_flags"]
+    irqs = dsp["interrupts"]
+    rfc = dsp["rfc_dfe_strobe_opcodes"]
+    out = [HEADER_BANNER, "#ifndef S2_DSP_CEVAXC_H\n#define S2_DSP_CEVAXC_H\n\n#include <stdint.h>\n\n"]
+    out.append("/* 统一基带定时时钟 / Shared baseband tick clock */\n")
+    out.append(f"#define S2_BB_TICK_HZ          {int(dsp['baseband_tick_hz'])}UL\n")
+    out.append(f"#define S2_BB_TICKS_PER_MS     {int(dsp['baseband_ticks_per_ms'])}UL\n\n")
+    out.append("/* CEVA-XC 核内 PMEM / DMEM 边界与 L1OS Task 0 入口 */\n")
+    out.append(f"#define S2_DSP_PMEM_BASE       0x{int(m['pmem_base']):08X}UL\n")
+    out.append(f"#define S2_DSP_PMEM_SIZE       0x{int(m['pmem_size']):08X}UL\n")
+    out.append(f"#define S2_DSP_PMEM_STOCK_END  0x{int(m['pmem_stock_end']):08X}UL\n")
+    out.append(f"#define S2_DSP_PMEM_FREE_START 0x{int(m['pmem_free_start']):08X}UL\n")
+    out.append(f"#define S2_DSP_DMEM_BASE       0x{int(m['dmem_base']):08X}UL\n")
+    out.append(f"#define S2_DSP_DMEM_SIZE       0x{int(m['dmem_size']):08X}UL\n")
+    out.append(f"#define S2_DSP_DMEM_SCRATCH_LO 0x{int(m['dmem_quiet_scratch_start']):08X}UL\n")
+    out.append(f"#define S2_DSP_DMEM_SCRATCH_HI 0x{int(m['dmem_quiet_scratch_end']):08X}UL\n")
+    out.append(f"#define S2_DSP_L1OS_TASK0_PTR  0x{int(m['l1os_task0_entry_ptr']):08X}UL\n")
+    out.append(f"#define S2_DSP_L1OS_TASK0_VAL  0x{int(m['l1os_task0_stock_val']):08X}UL\n\n")
+    out.append("/* CPM 核心寄存器与 DMA 控制位 */\n")
+    for r in dsp["cpm_registers"]:
+        out.append(f"#define S2_DSP_CPM_{r['name']}  0x{int(r['address']):04X}U  /* {r['description']} */\n")
+    out.append(f"#define S2_DSP_DDMA_EXT_TO_INT 0x{int(ddma['ext_to_int']):08X}UL\n")
+    out.append(f"#define S2_DSP_DDMA_INT_TO_EXT 0x{int(ddma['int_to_ext']):08X}UL\n")
+    out.append(f"#define S2_DSP_DMA_BUSY_BIT    {int(ddma['busy_bit'])}U\n\n")
+    out.append("/* DSP 中断向量入口 */\n")
+    out.append(f"#define S2_DSP_VEC_IRQ_PMEM    0x{int(irqs['irq_vector_pmem']):04X}U\n")
+    out.append(f"#define S2_DSP_VEC_TRAP3_PMEM  0x{int(irqs['trap3_vector_pmem']):04X}U\n\n")
+    out.append("/* RFC 0x3xxxxxxx 定时 DFE 门控字构造宏 (wait: 1..65535 @ 122.88 MHz) */\n")
+    out.append(
+        f"#define S2_RFC_GATE_TX(lane_mask, wait) "
+        f"(0x{int(rfc['gate_tx_prefix']):08X}UL | (((uint32_t)(lane_mask) & 0xFU) << 18) | ((uint32_t)(wait) & 0xFFFFU))\n"
+    )
+    out.append(
+        f"#define S2_RFC_GATE_RX(lane_mask, wait) "
+        f"(0x{int(rfc['gate_rx_prefix']):08X}UL | (((uint32_t)(lane_mask) & 0xFU) << 18) | ((uint32_t)(wait) & 0xFFFFU))\n"
+    )
+    out.append(
+        f"#define S2_RFC_TXDFE_START(lane_mask, wait) "
+        f"(0x{int(rfc['txdfe_start_prefix']):08X}UL | (((uint32_t)(lane_mask) & 0xFU) << 18) | ((uint32_t)(wait) & 0xFFFFU))\n"
+    )
+    out.append(
+        f"#define S2_RFC_TXDFE_STOP(lane_mask, wait) "
+        f"(0x{int(rfc['txdfe_stop_prefix']):08X}UL | (((uint32_t)(lane_mask) & 0xFU) << 18) | ((uint32_t)(wait) & 0xFFFFU))\n"
+    )
+    out.append("\n#endif /* S2_DSP_CEVAXC_H */\n")
+    return "".join(out)
+
+
 def render_umbrella_h() -> str:
     """生成总入口头文件 sparrow2.h。"""
     return (
@@ -315,14 +367,15 @@ def render_umbrella_h() -> str:
         + "#include \"s2_mmio.h\"\n"
         + "#include \"s2_gic400.h\"\n"
         + "#include \"s2_irq.h\"\n"
-        + "#include \"s2_rfic_aju2449.h\"\n\n"
+        + "#include \"s2_rfic_aju2449.h\"\n"
+        + "#include \"s2_dsp_cevaxc.h\"\n\n"
         + "#endif /* SPARROW2_H */\n"
     )
 
 
 def build_outputs():
     """生成全部目标文件内容的字典 {Path: content}。"""
-    unlock, memmap, periph, rfic = load_yaml_sources()
+    unlock, memmap, periph, rfic, dsp = load_yaml_sources()
     return {
         SVD_PATH: render_svd(periph),
         INC_DIR / "s2_memory_map.h": render_memory_map_h(memmap),
@@ -330,6 +383,7 @@ def build_outputs():
         INC_DIR / "s2_gic400.h": render_gic400_h(periph),
         INC_DIR / "s2_irq.h": render_irq_h(periph),
         INC_DIR / "s2_rfic_aju2449.h": render_rfic_h(rfic),
+        INC_DIR / "s2_dsp_cevaxc.h": render_dsp_h(dsp),
         INC_DIR / "sparrow2.h": render_umbrella_h(),
     }
 

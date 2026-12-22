@@ -35,6 +35,9 @@
 - **Phase 16（根仓库基础设施：YAML 真相源 + `sparrow2.svd` + C99 头文件 + CI）合入（[Phase 16 交接](sessions/2026-12-17-phase16-svd-headers-and-root-repo-infra.md)）**：
   - 将全部已证实硬件定义结构化沉淀为 `docs/registers/{memory-map,peripherals,rfic-aju2449}.yaml`，保留 `unlock-keys.yaml`，并通过 [gen_hw_defs.py](tools/gen_hw_defs.py) 确定性生成 [svd/sparrow2.svd](svd/sparrow2.svd) 与零依赖 [C99 头文件](include/sparrow2/sparrow2.h)（含 `s2_local_to_global()` 与纯整数 `s2_aju2449_calc_pll()`）。
   - 补齐跨固件矩阵 `firmware-matrix/`（含 `01.00.1300 <-> 01.00.1600` 锚点对照）、中英双语 [CONTRIBUTING.md](CONTRIBUTING.md) 与 GitHub Actions CI（`.github/workflows/ci.yml`：校验完整度、净室边界、SVD XML、YAML/生成物零漂移及 `-std=c99 -Wall -Wextra -Werror` 编译单测）。
+- **Phase 17（W52 社区新实证洁净室同步：`0x48058000` 片上 AFE、`122.88 MHz` 基带时钟、宽带 RF/RFC 门控与 CEVA-XC DSP 规格）合入（[Phase 17 交接](sessions/2026-12-22-phase17-w52-afe-rfc-dsp-cleanroom-sync.md)）**：
+  - 经 `01.00.1300` 明文交叉验证并洁净室吸收：`0x48058000` 闭合为片上 AFE（247 MHz PLL / 4× RX ADC / 4× TX DAC），`0x40004028` 闭合为 `PMU_AFE_HANDSHAKE`，统一基带时钟 `122.88 MHz`（`122880` ticks/ms），`0x0002127F` 宽带 LPF 锚点与 `0x733F0D9C=0x00003E92`（L1OS Task 0，与 `1600` 逐字节同址）。
+  - 新增 [dsp-ceva-xc.yaml](docs/registers/dsp-ceva-xc.yaml) 与生成头文件 [s2_dsp_cevaxc.h](include/sparrow2/s2_dsp_cevaxc.h)（含 RFC `0x3xxxxxxx` 门控字宏与 CPM PDMA/DDMA），并更新 `svd/sparrow2.svd` 与 CI 断言。
 
 ## 仍然未决
 

@@ -100,6 +100,21 @@ l1c_symbols:
     addr_1600: 0x5200C818
     evidence: static_verified
     note: Manipulated by L+0x1165C / L+0x11684 via 0x5200C000 + 0x810 + 4*(n>>3)
+  - symbol: RX_LPF_BW5_STOCK_MULT
+    core: L1C
+    addr_1300: 0x71012690
+    value_1300: 0x0002127F
+    value_1600: 0x0002127F
+    evidence: static_verified
+    note: Verified at l1c_bllk+0x12690 and l1c_seg1+0x349C (VA 0x7301B49C); wideband override is 0x00014000
+  - symbol: DSP_L1OS_TASK0_ENTRY
+    core: DSP
+    addr_1300: 0x733F0D9C
+    addr_1600: 0x733F0D9C
+    value_1300: 0x00003E92
+    value_1600: 0x00003E92
+    evidence: static_verified
+    note: Verified in 01.00.1300 dsp_raw_pre_l1c rec[58] (+0x3813C) identical to 01.00.1600
   - symbol: G3_SCAN_SLOT0_1
     core: L1C
     evidence: unresolved

@@ -10,5 +10,6 @@
 #include "s2_gic400.h"
 #include "s2_irq.h"
 #include "s2_rfic_aju2449.h"
+#include "s2_dsp_cevaxc.h"
 
 #endif /* SPARROW2_H */

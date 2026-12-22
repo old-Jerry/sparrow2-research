@@ -1,0 +1,78 @@
+# Sparrow2 (S2) CEVA-X/XC 基带 DSP 架构、CPM DMA 与统一基带时钟定义
+# Clean-room hardware specification for Sparrow2 CEVA-XC DSP, CPM registers, and RFC strobe opcodes
+# 基线 / Baseline: 01.00.1300 / 10.00.59.40 (+ community silicon-verified specs 2026-12)
+
+dsp_family: CEVA-X/XC class
+evidence: static_verified
+baseband_tick_hz: 122880000
+baseband_ticks_per_ms: 122880
+
+memories:
+  pmem_base: 0x00000000
+  pmem_size: 0x00040000
+  pmem_stock_end: 0x000290E0
+  pmem_free_start: 0x0002C000
+  dmem_base: 0x00000000
+  dmem_size: 0x00080000
+  dmem_quiet_scratch_start: 0x00064000
+  dmem_quiet_scratch_end: 0x0006703F
+  dmem_volatile_avoid:
+    - "0x00014..0x0003C"
+    - "0x00220"
+    - "0x00228"
+    - "0x00420..0x00428"
+    - "0x00620"
+  l1os_task0_entry_ptr: 0x733F0D9C
+  l1os_task0_stock_val: 0x00003E92
+
+vector_units:
+  count: 2
+  lanes_per_unit: 8
+  lane_width_bits: 32
+  register_bytes: 64
+  registers: ["vi0..vi11", "vo0..vo3", "vc0..vc3", "vpr0..vpr2", "modv0..modv2"]
+  exec_units: ["VA (mul/mac)", "VB (alu/shift/mode)", "LS0 (load/store)", "LS1 (load)"]
+
+cpm_registers:
+  - address: 0x0008
+    name: PDMA_SRC
+    description: Program DMA external bus source address
+  - address: 0x000C
+    name: PDMA_DST
+    description: Program DMA internal PMEM destination address
+  - address: 0x0010
+    name: PDMA_CTRL
+    description: Program DMA byte size (write starts copy; bit 29 reads 1 while busy)
+  - address: 0x001C
+    name: DDMA_EXT
+    description: Data DMA external bus address
+  - address: 0x0020
+    name: DDMA_INT
+    description: Data DMA internal DMEM address (0x00000..0x7FFFF)
+  - address: 0x0024
+    name: DDMA_CTRL
+    description: Data DMA control|size (0x1C000000=ext->int, 0x5C000000=int->ext; bit 29 busy; poll requires 6 NOPs after SC.in in pack layout)
+  - address: 0x0250
+    name: PWR_MODE
+    description: Power mode register (bits[1:0]; DO NOT set to 3 without a working wake source)
+
+ddma_flags:
+  ext_to_int: 0x1C000000
+  int_to_ext: 0x5C000000
+  busy_bit: 29
+
+interrupts:
+  irq_vector_pmem: 0x0080
+  trap3_vector_pmem: 0x02C0
+  gic_dist_base: 0x50081000
+  gic_cpu_base: 0x50082000
+  modp_imask_bits: "13:8"
+  modpb_imaskt_bits: "7:4"
+  modpb_ipendt_bits: "3:0"
+
+rfc_dfe_strobe_opcodes:
+  gate_tx_prefix: 0x38800000
+  gate_rx_prefix: 0x38000000
+  txdfe_start_prefix: 0x30010000
+  txdfe_stop_prefix: 0x30000000
+  note: "bits[15:0] = 122.88 MHz wait_ticks (1..65535; 0 illegal); lane_mask shifted left by 18"
