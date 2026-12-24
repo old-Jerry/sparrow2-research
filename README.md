@@ -1,6 +1,6 @@
 # Sparrow2 共享研究库
 
-面向 DJI Goggles 3 `e3t_zv902 / 10.00.59.40` 的固件与启动链研究。这里保存可定位的样本、文本证据、离线分析和交接材料，供后续聊天持续读取和回写。**资料已入库不代表整个 Sparrow2 已经还原。** 仓库应始终保持 private。
+面向 DJI Goggles 3 `e3t_zv902 / 10.00.59.40` 的固件与启动链研究。这里保存可定位的样本、文本证据、离线分析和交接材料，供后续研究持续读取和回写。**资料已入库不代表整个 Sparrow2 已经还原。** 现已公开作为 Sparrow2 (S2) 通用芯片架构、CMSIS-SVD 与 C99 头文件研究参考仓库，欢迎社区协作（见 [CONTRIBUTING.md](CONTRIBUTING.md)）。
 
 ## 新聊天从这里读
 
@@ -17,7 +17,11 @@
 
 ## 内容组织
 
-- `docs/`：Sparrow2 通用 SoC 净室硬件架构参考手册与 OQ-01~OQ-14 未决项路线图（`[docs/README.md](docs/README.md)`）。
+- `docs/`：Sparrow2 通用 SoC 净室硬件架构参考手册与 OQ-01~OQ-14 未决项路线图（`[docs/README.md](docs/README.md)`），单一真相源 YAML 位于 `docs/registers/`。
+- `svd/` & `include/sparrow2/`：由 `tools/gen_hw_defs.py` 自动生成的 ARM CMSIS-SVD v1.3 (`svd/sparrow2.svd`，可直接导入 Ghidra/IDA) 与零依赖 C99 头文件 (`include/sparrow2/sparrow2.h`)。
+- `firmware-matrix/`：跨固件/跨机型符号与硬件锚点对照表（含 `01.00.1300 <-> 01.00.1600`）。
+- `CONTRIBUTING.md`：中英双语贡献指南与 `OQ-01..OQ-14` 社区协作课题。
+- `.github/workflows/ci.yml`：CI 自动校验（完整性、洁净室规则、SVD XML、YAML/生成物零漂移与 C99 `-Werror` 编译单测）。
 - `cases/g3-s2-20261207/`：本机样本及证据快照，保留case内部相对结构。
 - `_snapshots/`：被现有分析实际使用的六个库存IM*H容器，不是整套设备文件系统。
 - `materials/`：SHA-256、原工作区路径→仓库路径、文本分片索引、排除说明。
